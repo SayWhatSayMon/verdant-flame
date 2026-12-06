@@ -1,0 +1,6 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"vegandelight:tofu"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"vegandelight:cooked_tofu_slices"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"farmersdelight:barbecue_stick","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
+]

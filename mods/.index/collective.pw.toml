@@ -1,0 +1,17 @@
+filename = 'collective-1.21.1-8.88.jar'
+name = 'Collective'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '[Fabric/Forge/Neo] 1.21.1-8.88 | Collective'
+
+[download]
+hash = '5cd4ac6351641a06f70190af91c3d55a0f946c2a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9754866
+project-id = 342584

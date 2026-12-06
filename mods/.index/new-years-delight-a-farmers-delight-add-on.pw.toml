@@ -1,0 +1,17 @@
+filename = 'nydelight-1.21.1-2.0.2.jar'
+name = "New Year's Delight (A Farmer's Delight Add-on)"
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'nydelight-1.21.1-2.0.2.jar'
+
+[download]
+hash = '7bc65287ffbd5c0939374a1b9bd252b427f9b10c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9551236
+project-id = 1451118

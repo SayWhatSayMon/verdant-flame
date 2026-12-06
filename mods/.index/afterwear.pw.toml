@@ -1,0 +1,17 @@
+filename = 'afterwear-1.2.1+1.21.1-neoforge.jar'
+name = 'Afterwear'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Afterwear 1.2.1'
+
+[download]
+hash = '04cc472e582d2a51033665d99ef74211bb781bd0'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9194662
+project-id = 1740524

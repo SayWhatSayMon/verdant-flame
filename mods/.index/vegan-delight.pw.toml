@@ -1,0 +1,17 @@
+filename = 'vegandelight-neoforge-1.21.1-2.0.0-beta4.jar'
+name = 'Vegan Delight'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'Vegan Delight 2.0.0-beta4 1.21.1 neoforge'
+
+[download]
+hash = '5d662083be39f33b68a8240f4af2a16f6a6c5b44'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7196142
+project-id = 928290

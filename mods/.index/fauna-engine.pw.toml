@@ -1,0 +1,17 @@
+filename = 'faunaengine-1.3-1.21.1-neoforge.jar'
+name = 'FAUNA Engine'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'faunaengine-1.3+1.21.1-neoforge.jar'
+
+[download]
+hash = '6895a5e4324930dd9538cff249fde2e434f67e58'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9692240
+project-id = 1766276

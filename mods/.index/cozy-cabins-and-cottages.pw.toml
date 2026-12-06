@@ -1,0 +1,17 @@
+filename = 'cozy_cabins_and_cottages-1.0.0-neoforge-1.21.1.jar'
+name = 'Cozy Cabins and Cottages'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'cozy_cabins_and_cottages-1.0.0-neoforge-1.21.1.jar'
+
+[download]
+hash = 'b4ef9bde94683fd8f6d65f8c76c7c1b4186d903f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6609318
+project-id = 1279039

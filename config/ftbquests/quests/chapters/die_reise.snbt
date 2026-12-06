@@ -1,0 +1,255 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "die_reise"
+	group: ""
+	id: "49604FB090D3DAA9"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["538F6CA030C21875"]
+			id: "2F827F54E8E3809F"
+			rewards: [
+				{
+					count: 8
+					id: "232AFDB3C94971CD"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					type: "item"
+				}
+				{
+					id: "2D4D6B928C46391D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [{
+				id: "29865BFFECC39A6F"
+				item: { count: 1, id: "minecraft:map" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2F827F54E8E3809F"]
+			id: "4D4D55A311093614"
+			rewards: [
+				{
+					count: 4
+					id: "7C8D8C88F88CA06F"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3686F9D6EEB52EF8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [{
+				id: "773ED7240A2238F3"
+				item: { count: 1, id: "minecraft:spyglass" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2F827F54E8E3809F"]
+			id: "62097A97D77D63AF"
+			rewards: [
+				{
+					count: 8
+					id: "039B31323BCF5B56"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					type: "item"
+				}
+				{
+					id: "032563D89E752611"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [{
+				id: "5D09F2BEECC16E60"
+				item: { count: 1, id: "minecraft:shield" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2F827F54E8E3809F"]
+			id: "3A6548BEC2C8CB9A"
+			rewards: [
+				{
+					count: 8
+					id: "6317774FA4052B33"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "230E030356422C28"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "3243CC22A25AACF2"
+				item: { count: 1, id: "minecraft:baked_potato" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4D4D55A311093614"]
+			id: "057A66FE192A5337"
+			rewards: [
+				{
+					count: 8
+					id: "610B85DE70E6CAF3"
+					item: {
+						count: 1
+						id: "minecraft:iron_nugget"
+					}
+					type: "item"
+				}
+				{
+					id: "12D5DE7983916D02"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "3BC856924A9BA297"
+				item: { count: 1, id: "minecraft:copper_ingot" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["62097A97D77D63AF"]
+			id: "322D989419616538"
+			rewards: [
+				{
+					count: 4
+					id: "03D73599DD86FCF6"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "7AEEBEE6A615AA2D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "24BD96A55FCB0BDB"
+				item: { count: 1, id: "minecraft:iron_chestplate" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["057A66FE192A5337"]
+			id: "57C5C2ACD5C917B0"
+			rewards: [
+				{
+					count: 4
+					id: "74493EC0F59FB8EF"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "5EEA6CD39244C63A"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "5A36DC351117F4E8"
+				item: { count: 1, id: "minecraft:amethyst_shard" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["57C5C2ACD5C917B0"]
+			id: "2FA5A7D95FB0C55B"
+			rewards: [
+				{
+					id: "669E11194CB78203"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "05BACB25363C4288"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				id: "4E8CA76648C6F00A"
+				item: { count: 1, id: "minecraft:clock" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2FA5A7D95FB0C55B"]
+			id: "221F41C6CA6757AC"
+			rewards: [
+				{
+					id: "4F15EEEC11E38A1F"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "1589117B9E6ADE9A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "37A1C35F18D230A7"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+	]
+}

@@ -1,0 +1,17 @@
+filename = 'FramedBlocks-10.6.3.jar'
+name = 'FramedBlocks'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'FramedBlocks-10.6.3.jar'
+
+[download]
+hash = '4e3d28804fdc2c0be4d71d444f18b85d2c863b01'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9137677
+project-id = 441647

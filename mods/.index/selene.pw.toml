@@ -1,0 +1,17 @@
+filename = 'moonlight-1.21.1-3.8.5-neoforge.jar'
+name = 'Moonlight Lib'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'moonlight-1.21.1-3.8.5-neoforge'
+
+[download]
+hash = '81ba27c2eb618870937ecb6b344e16931617914b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9780727
+project-id = 499980

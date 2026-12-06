@@ -1,0 +1,17 @@
+filename = 'LivingWind-NeoForge-1.21.1-v1.4.1.jar'
+name = 'Living Wind'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'v1.4.1 - [NeoForge 1.21.1]'
+
+[download]
+hash = '47b0d17a2c15c68b891559702f5622c0d92de745'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9734233
+project-id = 1743716

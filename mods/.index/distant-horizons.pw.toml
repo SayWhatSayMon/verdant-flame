@@ -1,0 +1,17 @@
+filename = 'DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar'
+name = 'Distant Horizons: A Level of Detail mod'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '3.3.3 - 1.21.1 neo/fabric'
+
+[download]
+hash = '4357b4d19fab818780c94f0e43dad1cc931634b2'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9004764
+project-id = 508933
