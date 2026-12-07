@@ -1,0 +1,82 @@
+quest.B1E0000000000001.title: "Der Kern des Netzes"
+quest.B1E0000000000001.quest_desc: [
+	"Der Controller hält das Refined-Storage-Netz zusammen."
+	"Er sieht unscheinbar aus, nimmt seine Aufgabe aber sehr ernst."
+]
+task.B1F0000000000001.title: "Baue einen Controller"
+
+quest.B1E0000000000002.title: "Leitungen für Gedanken"
+quest.B1E0000000000002.quest_desc: [
+	"Kabel verbinden die Geräte. Ohne sie bleibt das Netz eine Ansammlung teurer Einzelstücke."
+]
+task.B1F0000000000002.title: "Fertige 8 Kabel"
+
+quest.B1E0000000000003.title: "Ein Fenster ins Lager"
+quest.B1E0000000000003.quest_desc: [
+	"Ein Grid zeigt, was im Netz liegt."
+	"Die Verdant Flame betrachtet es lange. Vielleicht sucht sie nach einem freien Platz."
+]
+task.B1F0000000000003.title: "Baue ein Grid"
+
+quest.B1E0000000000004.title: "Ein bisschen Platz"
+quest.B1E0000000000004.quest_desc: [
+	"Ein 1k-Speicherteil ist klein, aber es schlägt lose Kisten."
+	"Die Kisten stimmen zu, solange niemand sie abschafft."
+]
+task.B1F0000000000004.title: "Fertige ein 1k-Speicherteil"
+
+quest.B1E0000000000005.title: "Platten mit Gedächtnis"
+quest.B1E0000000000005.quest_desc: [
+	"Ein Disk Drive nimmt die Speicherplatten auf und hält sie griffbereit."
+]
+task.B1F0000000000005.title: "Baue ein Disk Drive"
+
+quest.B1E0000000000006.title: "Es kommt etwas herein"
+quest.B1E0000000000006.quest_desc: [
+	"Der Importer zieht Gegenstände ins Netz."
+	"Endlich muss niemand mehr jede Kiste persönlich ausleeren."
+]
+task.B1F0000000000006.title: "Baue einen Importer"
+
+quest.B1E0000000000007.title: "Und wieder hinaus"
+quest.B1E0000000000007.quest_desc: [
+	"Der Exporter schickt Dinge an den richtigen Ort."
+	"Die Wanderer wünschen sich so etwas für schmutzige Wäsche."
+]
+task.B1F0000000000007.title: "Baue einen Exporter"
+
+quest.B1E0000000000008.title: "Lager und Werkbank in einem"
+quest.B1E0000000000008.quest_desc: [
+	"Das Crafting Grid vereint Zugriff und Handwerk."
+	"Ein kleiner Schritt für die Werkstatt, ein großer Schritt weg von Kisten-Tetris."
+]
+task.B1F0000000000008.title: "Baue ein Crafting Grid"
+
+quest.B1E0000000000009.title: "Ein Muster für später"
+quest.B1E0000000000009.quest_desc: [
+	"Patterns erklären dem Netz, wie Dinge hergestellt werden."
+	"Die Verdant Flame wirft einen grünen Schein darauf. Hoffentlich liest sie nicht mit."
+]
+task.B1F0000000000009.title: "Fertige ein Pattern"
+
+quest.B1E000000000000A.title: "Das Netz lernt basteln"
+quest.B1E000000000000A.quest_desc: [
+	"Der Autocrafter setzt gespeicherte Muster um."
+	"Er ist fleißig, braucht aber klare Anweisungen. Also wie die meisten von uns."
+]
+task.B1F000000000000A.title: "Baue einen Autocrafter"
+
+quest.B1E000000000000B.title: "Das Lager kommt mit"
+quest.B1E000000000000B.quest_desc: [
+	"Mit dem Wireless Grid reicht das Netz bis in die Hosentasche."
+	"Die Hosentasche sollte allerdings nicht voller Kies sein."
+]
+task.B1F000000000000B.title: "Baue ein Wireless Grid"
+
+quest.B1E000000000000C.title: "Ein Weg zwischen zwei Orten"
+quest.B1E000000000000C.quest_desc: [
+	"Transmitter und Receiver verbinden getrennte Netze."
+	"Für einen Herzschlag zieht ein grüner Faden zwischen ihnen auf. Die Verdant Flame scheint die Verbindung zu segnen."
+]
+task.B1F000000000000C.title: "Baue einen Network Transmitter"
+task.B1F000000000000D.title: "Baue einen Network Receiver"

@@ -1,0 +1,81 @@
+quest.A2E0000000000001.title: "Ein Splitter mit WLAN-Ambitionen"
+quest.A2E0000000000001.quest_desc: [
+	"Im Fels glitzert Certus-Quarz. Ein Splitter behauptet, er könne Gedanken speichern."
+	"Das ist vermutlich übertrieben. Sammle trotzdem ein paar Kristalle."
+]
+task.A2F0000000000001.title: "Sammle 4 Certus-Quarzkristalle"
+
+quest.A2E0000000000002.title: "Fluix, nicht Flux"
+quest.A2E0000000000002.quest_desc: [
+	"Die Kristalle reagieren aufeinander und bilden Fluix. Die Verdant Flame flackert kurz auf."
+	"Vielleicht ist das ein gutes Zeichen. Vielleicht mag sie einfach violett."
+]
+task.A2F0000000000002.title: "Sammle 4 Fluixkristalle"
+
+quest.A2E0000000000003.title: "Ladestation für Kristalle"
+quest.A2E0000000000003.quest_desc: [
+	"Ein Charger gibt den Kristallen den nötigen Schubs. Endlich ein Gerät, das zugibt, Energie zu brauchen."
+]
+task.A2F0000000000003.title: "Baue einen Charger"
+
+quest.A2E0000000000004.title: "Bitte hier einprägen"
+quest.A2E0000000000004.quest_desc: [
+	"Der Inscriber presst Muster in Prozessoren. Er ist laut, präzise und nimmt keine Ratschläge an."
+]
+task.A2F0000000000004.title: "Baue einen Inscriber"
+
+quest.A2E0000000000005.title: "Drei Prozessoren und kein Kaffee"
+quest.A2E0000000000005.quest_desc: [
+	"Logik, Berechnung und Engineering: drei Prozessoren, die sich für unentbehrlich halten."
+	"Die Verdant Flame scheint zufrieden. Sie hat allerdings auch noch nie einen Rechner benutzt."
+]
+task.A2F0000000000005.title: "Fertige einen Logikprozessor"
+task.A2F0000000000006.title: "Fertige einen Berechnungsprozessor"
+task.A2F0000000000007.title: "Fertige einen Engineering-Prozessor"
+
+quest.A2E0000000000006.title: "Das Netz bekommt einen Eingang"
+quest.A2E0000000000006.quest_desc: [
+	"Der Energy Acceptor verbindet das Netzwerk mit einer Energiequelle."
+	"Ohne Strom bleibt selbst die beste Idee ein sehr hübscher Briefbeschwerer."
+]
+task.A2F0000000000008.title: "Baue einen Energy Acceptor"
+
+quest.A2E0000000000007.title: "Ein Regal für Daten"
+quest.A2E0000000000007.quest_desc: [
+	"Der Drive hält Zellen und ihre Inhalte beisammen. Ordnung im Lager – die wahre Magie."
+]
+task.A2F0000000000009.title: "Baue einen Drive"
+
+quest.A2E0000000000008.title: "Klein anfangen"
+quest.A2E0000000000008.quest_desc: [
+	"Eine 1k-Zelle ist kein unendlicher Speicher, aber ein guter Anfang."
+	"Auch die Reise der Wanderer begann nicht mit einer fertigen Karte."
+]
+task.A2F000000000000A.title: "Baue eine 1k-Speicherzelle"
+
+quest.A2E0000000000009.title: "Ein Terminal für die Werkstatt"
+quest.A2E0000000000009.quest_desc: [
+	"Das Crafting Terminal vereint Lager und Werkbank. Es spart Wege und vermutlich auch einige Flüche."
+]
+task.A2F000000000000B.title: "Baue ein Crafting Terminal"
+
+quest.A2E000000000000A.title: "Autocrafting? Automatisch!"
+quest.A2E000000000000A.quest_desc: [
+	"Ein Encoding Terminal und ein Molecular Assembler bringen dem Netzwerk das Basteln bei."
+	"Die Verdant Flame beobachtet das Ganze mit dem Gesichtsausdruck eines sehr alten Lehrmeisters."
+]
+task.A2F000000000000C.title: "Baue ein Pattern Encoding Terminal"
+task.A2F000000000000D.title: "Baue einen Molecular Assembler"
+
+quest.A2E000000000000B.title: "WLAN, aber magisch"
+quest.A2E000000000000B.quest_desc: [
+	"Das Wireless Terminal holt das Netzwerk in die Hosentasche. Die Hosentasche sollte besser groß sein."
+]
+task.A2F000000000000E.title: "Baue ein Wireless Terminal"
+
+quest.A2E000000000000C.title: "Zwei Punkte, ein Weg"
+quest.A2E000000000000C.quest_desc: [
+	"Der Quantum Link verbindet weit entfernte Teile des Netzes."
+	"Für einen Moment zeichnet grünes Licht einen Weg durch die Luft. Diesmal war es bestimmt Absicht."
+]
+task.A2F000000000000F.title: "Baue einen Quantum Link"
