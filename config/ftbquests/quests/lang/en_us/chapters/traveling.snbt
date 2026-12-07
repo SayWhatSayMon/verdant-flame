@@ -1,108 +1,80 @@
-{
-    quest.2F827F54E8E3809F.title: "Die Straße nach Norden"
-	quest.2F827F54E8E3809F.quest_desc: [
-		"Die Wanderer folgen der Markierung auf ihrer Karte. Der Wald wird dichter, der Schnee tiefer. Seltsam ist nur, dass selbst die kleinen Feuerstellen am Wegesrand in einem unnatürlichen Grün brennen."
-		""
-		"Auf der Karte scheint sich eine neue Linie abzuzeichnen. Vielleicht ist es ein alter Handelsweg, vielleicht etwas ganz anderes."
-		""
-		"Fertige eine Karte an und halte den Weg nach Norden fest. Wer sich in einem fremden Land verirrt, findet selten von allein wieder heraus."
-	]
+quest.2F827F54E8E3809F.title: "The Road North"
+quest.2F827F54E8E3809F.quest_desc: [
+	"The Wanderers follow the mark on their map. The forest grows denser and the snow deeper. Even the small fires along the path burn an unnatural green."
+	"A new line seems to be appearing on the map. It may be an old trade route, or something else entirely."
+	"Craft a map and mark the way north. It is easy to lose your bearings in unfamiliar country."
+]
 
-	quest.4D4D55A311093614.title: "Augen im Frost"
-	quest.4D4D55A311093614.quest_desc: [
-		"Am Horizont ragen dunkle Türme zwischen den Baumwipfeln hervor. Mit bloßem Auge sind sie kaum zu erkennen."
-		""
-		"Die Wanderer entdecken merkwürdige Lichtpunkte auf den Türmen. Sie bewegen sich nicht wie Fackeln. Eher wie etwas, das auf sie wartet."
-		""
-		"Ein Fernrohr könnte helfen, die Umgebung genauer zu untersuchen."
-	]
+quest.4D4D55A311093614.title: "Eyes in the Frost"
+quest.4D4D55A311093614.quest_desc: [
+	"Dark towers rise above the treetops on the horizon, barely visible to the naked eye."
+	"The Wanderers spot strange points of light on the towers. They do not move like torches. They look more like something waiting for them."
+	"A spyglass might help them get a closer look."
+]
 
-	quest.62097A97D77D63AF.title: "Nicht ohne Schutz"
-	quest.62097A97D77D63AF.quest_desc: [
-		"Der Wald ist nicht mehr still. In der Ferne knackt Holz, und zwischen den Bäumen huschen Schatten umher. Die Wanderer wissen nicht, ob sie beobachtet werden."
-		""
-		"Sie beschließen, sich besser auszurüsten. Eine Reise durch unbekanntes Gebiet ist kein guter Zeitpunkt, um sich auf Glück zu verlassen."
-		""
-		"Fertige einen Schild. Man muss nicht jeden Kampf gewinnen, wenn man den ersten Schlag übersteht."
-	]
+quest.62097A97D77D63AF.title: "Travel Prepared"
+quest.62097A97D77D63AF.quest_desc: [
+	"The forest is no longer quiet. Wood cracks in the distance, and shadows move between the trees. The Wanderers cannot tell if they are being watched."
+	"They decide to prepare for trouble. An unfamiliar wilderness is no place to rely on luck."
+	"Craft a shield. You do not have to win every fight if you can withstand the first blow."
+]
 
-	quest.AF6083E78CFD83F3.title: "Proviant für den langen Weg"
-	quest.AF6083E78CFD83F3.quest_desc: [
-		"Der Weg führt sie weiter in den Norden. Die Nächte werden länger und die Abstände zwischen den verlassenen Rastplätzen größer."
-		""
-		"Die Wanderer sammeln essbare Pflanzen und bereiten haltbare Mahlzeiten vor. Der nächste Ort könnte weiter entfernt sein, als ihre Karte vermuten lässt."
-		""
-		"Bereite etwas Nahrung für die weitere Reise zu."
-	]
+quest.3A6548BEC2C8CB9A.title: "Provisions for the Long Road"
+quest.3A6548BEC2C8CB9A.quest_desc: [
+	"The path leads farther north. The nights grow longer, and the abandoned camps are farther apart."
+	"The Wanderers gather food and prepare meals for the road. The next settlement may be farther away than the map suggests."
+	"Prepare some food for the journey ahead."
+]
 
-	quest.057A66FE192A5337.title: "Kupfer unter dem Schnee"
-	quest.057A66FE192A5337.quest_desc: [
-		"Durch das Fernrohr erkennen die Wanderer etwas Seltsames: An einem Berghang glimmt ein schwaches grünes Licht, obwohl dort kein Feuer brennt."
-		""
-		"Der Weg dorthin führt über steiniges Gelände. In den Felsen finden sie kupferhaltiges Gestein. Auf einigen Brocken sind feine Linien zu erkennen, die fast wie Schriftzeichen aussehen."
-		""
-		"Sichere dir einen Vorrat an Kupfer. Vielleicht lässt sich damit mehr anfangen als nur ein paar neue Werkzeuge herzustellen."
-	]
+quest.057A66FE192A5337.title: "Copper Beneath the Snow"
+quest.057A66FE192A5337.quest_desc: [
+	"Through the spyglass, the Wanderers spot something strange: a faint green glow on a mountainside where no fire burns."
+	"The path there crosses rocky ground. In the stone, they find copper ore marked with fine lines that almost look like writing."
+	"Gather a supply of copper. It may be useful for more than a few new tools."
+]
 
-	quest.F792B9EC773E389E.title: "Eisen für den langen Weg"
-	quest.F792B9EC773E389E.quest_desc: [
-		"Je weiter die Wanderer kommen, desto deutlicher wird, dass sie nicht allein in diesem Wald unterwegs sind. Spuren im Schnee verschwinden plötzlich, obwohl kein Wind weht."
-		""
-		"Die alten Geschichten über Kreaturen, die in den Wäldern leben, erscheinen plötzlich weniger lächerlich."
-		""
-		"Eine bessere Rüstung könnte sich als nützlich erweisen. Die Wanderer sollten auf das vorbereitet sein, was vor ihnen liegt."
-	]
+quest.322D989419616538.title: "Iron for the Journey"
+quest.322D989419616538.quest_desc: [
+	"The farther the Wanderers travel, the clearer it becomes that they are not alone in the forest. Tracks vanish from the snow without a trace of wind."
+	"Old stories about creatures in the woods seem less foolish now."
+	"Better armor may prove useful. The Wanderers should be ready for what lies ahead."
+]
 
-	quest.57C5C2ACD5C917B0.title: "Das Fragment im Fels"
-	quest.57C5C2ACD5C917B0.quest_desc: [
-		"Am Berghang finden die Wanderer eine verborgene Höhle. Im Inneren liegen violett schimmernde Kristalle. Einige davon sind in den Fels eingelassen, andere scheinen regelrecht zu schweben."
-		""
-		"Als einer der Wanderer einen Kristallsplitter berührt, flackert für einen Augenblick eine grüne Flamme in der Höhle auf. Diesmal ist sie nicht kalt. Sie scheint auf den Kristall zu reagieren."
-		""
-		"Die Wanderer nehmen einige Splitter mit. Vielleicht sind sie der Schlüssel zu dem Geheimnis, das diese Welt umgibt."
-		""
-		"Sammle Amethystscherben. Sie könnten sich als wichtiger erweisen, als zunächst gedacht."
-	]
+quest.57C5C2ACD5C917B0.title: "The Shard in the Rock"
+quest.57C5C2ACD5C917B0.quest_desc: [
+	"On the mountainside, the Wanderers find a hidden cave filled with violet crystals. Some are embedded in the stone; others seem to hang in the air."
+	"When one of them touches a shard, a green flame flickers through the cave. This time it is not cold. It seems to answer the crystal."
+	"They take a few shards with them. Perhaps they hold a clue to the mystery surrounding this world."
+	"Gather Amethyst Shards. They may prove more important than they first appear."
+]
 
-	quest.2FA5A7D95FB0C55B.title: "Der Takt der Welt"
-	quest.2FA5A7D95FB0C55B.quest_desc: [
-		"Die Kristalle werfen ein schwaches Licht auf die alte Karte. Zwischen den eingezeichneten Wegen erscheinen plötzlich weitere Linien. Sie bilden einen Kreis, der weit über die Grenzen dieser Region hinausgeht."
-		""
-		"Auf der Rückseite der Karte entdecken die Wanderer eine Inschrift. Sie ist alt, aber noch lesbar:"
-		""
-		"**Wenn das letzte Grün erlischt, werden die Grenzen fallen. Wenn die letzte Stunde schlägt, bleibt kein Morgen.**"
-		""
-		"Daneben ist eine Darstellung einer Uhr zu sehen. Die Wanderer ahnen, dass die Zeit eine größere Rolle spielt, als ihnen lieb ist."
-		""
-		"Fertige eine Uhr an. Sie müssen herausfinden, wie viel Zeit ihnen noch bleibt."
-	]
+quest.2FA5A7D95FB0C55B.title: "The World's Rhythm"
+quest.2FA5A7D95FB0C55B.quest_desc: [
+	"The crystals cast a faint light across the old map. New lines appear among the marked roads, forming a circle that reaches far beyond this region."
+	"On the back of the map, the Wanderers find an inscription:"
+	"**When the last green fades, the borders will fall. When the final hour strikes, no morning will remain.**"
+	"Beside it is a drawing of a clock. The Wanderers begin to suspect that time matters more than they would like."
+	"Craft a clock. They need to know how much time remains."
+]
 
-	quest.221F41C6CA6757AC.title: "Vor dem letzten Glockenschlag"
-	quest.221F41C6CA6757AC.quest_desc: [
-		"Die Wanderer setzen die Karte, die Kristalle und die Inschrift zusammen. Zum ersten Mal erkennen sie das Muster hinter dem grünen Feuer."
-		""
-		"Es ist kein gewöhnliches Feuer. Es ist ein Siegel. Überall auf der Welt brennt es, weil etwas unter der Oberfläche zusammengehalten werden muss."
-		""
-		"Die alten Aufzeichnungen sprechen von mehreren Welten, die einst durch eine gemeinsame Flamme verbunden waren. Doch das Siegel wird schwächer. Wenn es vollständig erlischt, werden die Welten auseinanderbrechen."
-		""
-		"Es gibt einen Weg, das zu verhindern. Aber die Wanderer finden nur einen Hinweis auf den Zeitpunkt:"
-		""
-		"**Vor der Weihnachtsnacht muss die ursprüngliche Flamme wieder entzündet werden.**"
-		""
-		"Was genau dafür benötigt wird, bleibt verborgen. Die Karte zeigt jedoch einen neuen Ort weit im Norden. Dort beginnt die nächste Spur."
-		""
-		"Die Reise ist noch lange nicht vorbei."
-		""
-		"**Ende von Kapitel II**"
-	]
-	
-	task.83FF2E41BF003FE0.title: "Fertige eine Karte"
-	task.773ED7240A2238F3.title: "Fertige ein Fernrohr"
-	task.5D09F2BEECC16E60.title: "Fertige einen Schild"
-	task.3243CC22A25AACF2.title: "Bereite 8 gebackene Kartoffeln zu"
-	task.3BC856924A9BA297.title: "Sammle 8 Kupferbarren"
-	task.DDD057F7C235C061.title: "Fertige einen Eisenbrustpanzer"
-	task.EC967231AE26C5B3.title: "Sammle 4 Amethystscherben"
-	task.4E8CA76648C6F00A.title: "Fertige eine Uhr"
-	task.FA11A085AF6C78B0.title: "Setze deine Reise fort"
-}
+quest.221F41C6CA6757AC.title: "Before the Final Bell"
+quest.221F41C6CA6757AC.quest_desc: [
+	"The Wanderers piece together the map, the crystals, and the inscription. At last, they recognize the pattern behind the green fire."
+	"It is no ordinary flame. It is a seal, burning across the world to hold something beneath the surface."
+	"Old records speak of several worlds once joined by a single flame. The seal is weakening. If it goes out, those worlds will break apart."
+	"There may be a way to stop it, but the records offer only a clue to the timing:"
+	"**Before Christmas Eve, the original flame must be lit again.**"
+	"The exact means remain unknown. The map points to a new place far to the north, where the next trail begins."
+	"The journey is far from over."
+	"**End of Chapter II**"
+]
+
+task.29865BFFECC39A6F.title: "Craft a Map"
+task.773ED7240A2238F3.title: "Craft a Spyglass"
+task.5D09F2BEECC16E60.title: "Craft a Shield"
+task.3243CC22A25AACF2.title: "Prepare 8 Baked Potatoes"
+task.3BC856924A9BA297.title: "Collect 8 Copper Ingots"
+task.24BD96A55FCB0BDB.title: "Craft an Iron Chestplate"
+task.5A36DC351117F4E8.title: "Collect 4 Amethyst Shards"
+task.4E8CA76648C6F00A.title: "Craft a Clock"
+task.37A1C35F18D230A7.title: "Continue Your Journey"

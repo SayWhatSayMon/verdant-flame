@@ -1,82 +1,76 @@
-quest.B1E0000000000001.title: "Der Kern des Netzes"
+quest.B1E0000000000001.title: "The Controller"
 quest.B1E0000000000001.quest_desc: [
-	"Der Controller hält das Refined-Storage-Netz zusammen."
-	"Er sieht unscheinbar aus, nimmt seine Aufgabe aber sehr ernst."
+	"The Controller is the central component of a Refined Storage network."
+	"It manages the devices connected to the network."
 ]
-task.B1F0000000000001.title: "Baue einen Controller"
+task.B1F0000000000001.title: "Build a Controller"
 
-quest.B1E0000000000002.title: "Leitungen für Gedanken"
+quest.B1E0000000000002.title: "Network Cables"
 quest.B1E0000000000002.quest_desc: [
-	"Kabel verbinden die Geräte. Ohne sie bleibt das Netz eine Ansammlung teurer Einzelstücke."
+	"Cables connect devices and extend the network."
 ]
-task.B1F0000000000002.title: "Fertige 8 Kabel"
+task.B1F0000000000002.title: "Craft 8 Cables"
 
-quest.B1E0000000000003.title: "Ein Fenster ins Lager"
+quest.B1E0000000000003.title: "Accessing Storage"
 quest.B1E0000000000003.quest_desc: [
-	"Ein Grid zeigt, was im Netz liegt."
-	"Die Verdant Flame betrachtet es lange. Vielleicht sucht sie nach einem freien Platz."
+	"A Grid shows the contents of your network and lets you access stored items."
 ]
-task.B1F0000000000003.title: "Baue ein Grid"
+task.B1F0000000000003.title: "Build a Grid"
 
-quest.B1E0000000000004.title: "Ein bisschen Platz"
+quest.B1E0000000000004.title: "The First Storage Part"
 quest.B1E0000000000004.quest_desc: [
-	"Ein 1k-Speicherteil ist klein, aber es schlägt lose Kisten."
-	"Die Kisten stimmen zu, solange niemand sie abschafft."
+	"A 1k Storage Part provides room for the first items in your network."
 ]
-task.B1F0000000000004.title: "Fertige ein 1k-Speicherteil"
+task.B1F0000000000004.title: "Craft a 1k Storage Part"
 
-quest.B1E0000000000005.title: "Platten mit Gedächtnis"
+quest.B1E0000000000005.title: "Organizing Storage"
 quest.B1E0000000000005.quest_desc: [
-	"Ein Disk Drive nimmt die Speicherplatten auf und hält sie griffbereit."
+	"The Disk Drive holds storage disks and makes their contents available to the network."
 ]
-task.B1F0000000000005.title: "Baue ein Disk Drive"
+task.B1F0000000000005.title: "Build a Disk Drive"
 
-quest.B1E0000000000006.title: "Es kommt etwas herein"
+quest.B1E0000000000006.title: "Importing Items"
 quest.B1E0000000000006.quest_desc: [
-	"Der Importer zieht Gegenstände ins Netz."
-	"Endlich muss niemand mehr jede Kiste persönlich ausleeren."
+	"The Importer transfers items from nearby inventories into your network."
 ]
-task.B1F0000000000006.title: "Baue einen Importer"
+task.B1F0000000000006.title: "Build an Importer"
 
-quest.B1E0000000000007.title: "Und wieder hinaus"
+quest.B1E0000000000007.title: "Exporting Items"
 quest.B1E0000000000007.quest_desc: [
-	"Der Exporter schickt Dinge an den richtigen Ort."
-	"Die Wanderer wünschen sich so etwas für schmutzige Wäsche."
+	"An Exporter moves selected items from your network into other inventories."
 ]
-task.B1F0000000000007.title: "Baue einen Exporter"
+task.B1F0000000000007.title: "Build an Exporter"
 
-quest.B1E0000000000008.title: "Lager und Werkbank in einem"
+quest.B1E0000000000008.title: "Storage and Crafting"
 quest.B1E0000000000008.quest_desc: [
-	"Das Crafting Grid vereint Zugriff und Handwerk."
-	"Ein kleiner Schritt für die Werkstatt, ein großer Schritt weg von Kisten-Tetris."
+	"The Crafting Grid combines access to your storage with a crafting grid."
+	"It helps when the chests start to pile up."
 ]
-task.B1F0000000000008.title: "Baue ein Crafting Grid"
+task.B1F0000000000008.title: "Build a Crafting Grid"
 
-quest.B1E0000000000009.title: "Ein Muster für später"
+quest.B1E0000000000009.title: "Crafting Patterns"
 quest.B1E0000000000009.quest_desc: [
-	"Patterns erklären dem Netz, wie Dinge hergestellt werden."
-	"Die Verdant Flame wirft einen grünen Schein darauf. Hoffentlich liest sie nicht mit."
+	"Patterns store recipes that the network can use for automated crafting."
 ]
-task.B1F0000000000009.title: "Fertige ein Pattern"
+task.B1F0000000000009.title: "Craft a Pattern"
 
-quest.B1E000000000000A.title: "Das Netz lernt basteln"
+quest.B1E000000000000A.title: "Automated Crafting"
 quest.B1E000000000000A.quest_desc: [
-	"Der Autocrafter setzt gespeicherte Muster um."
-	"Er ist fleißig, braucht aber klare Anweisungen. Also wie die meisten von uns."
+	"The Autocrafter follows stored Patterns to craft items in the network."
+	"Make sure the required materials are available."
 ]
-task.B1F000000000000A.title: "Baue einen Autocrafter"
+task.B1F000000000000A.title: "Build an Autocrafter"
 
-quest.B1E000000000000B.title: "Das Lager kommt mit"
+quest.B1E000000000000B.title: "Wireless Access"
 quest.B1E000000000000B.quest_desc: [
-	"Mit dem Wireless Grid reicht das Netz bis in die Hosentasche."
-	"Die Hosentasche sollte allerdings nicht voller Kies sein."
+	"The Wireless Grid lets you access your storage when you are away from the network."
 ]
-task.B1F000000000000B.title: "Baue ein Wireless Grid"
+task.B1F000000000000B.title: "Build a Wireless Grid"
 
-quest.B1E000000000000C.title: "Ein Weg zwischen zwei Orten"
+quest.B1E000000000000C.title: "Connecting Networks"
 quest.B1E000000000000C.quest_desc: [
-	"Transmitter und Receiver verbinden getrennte Netze."
-	"Für einen Herzschlag zieht ein grüner Faden zwischen ihnen auf. Die Verdant Flame scheint die Verbindung zu segnen."
+	"Network Transmitters and Receivers connect separate networks across long distances."
+	"For a moment, a green thread of light traces the new connection."
 ]
-task.B1F000000000000C.title: "Baue einen Network Transmitter"
-task.B1F000000000000D.title: "Baue einen Network Receiver"
+task.B1F000000000000C.title: "Build a Network Transmitter"
+task.B1F000000000000D.title: "Build a Network Receiver"

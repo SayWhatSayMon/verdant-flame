@@ -1,81 +1,81 @@
-quest.A2E0000000000001.title: "Ein Splitter mit WLAN-Ambitionen"
+quest.A2E0000000000001.title: "Certus Quartz"
 quest.A2E0000000000001.quest_desc: [
-	"Im Fels glitzert Certus-Quarz. Ein Splitter behauptet, er könne Gedanken speichern."
-	"Das ist vermutlich übertrieben. Sammle trotzdem ein paar Kristalle."
+	"Certus Quartz is the first building block of a digital storage network."
+	"The crystals glow coolly, though one catches a faint green shimmer."
 ]
-task.A2F0000000000001.title: "Sammle 4 Certus-Quarzkristalle"
+task.A2F0000000000001.title: "Collect 4 Certus Quartz Crystals"
 
-quest.A2E0000000000002.title: "Fluix, nicht Flux"
+quest.A2E0000000000002.title: "Making Fluix"
 quest.A2E0000000000002.quest_desc: [
-	"Die Kristalle reagieren aufeinander und bilden Fluix. Die Verdant Flame flackert kurz auf."
-	"Vielleicht ist das ein gutes Zeichen. Vielleicht mag sie einfach violett."
+	"Combine the right crystals to make Fluix, an essential material for the network."
+	"The Verdant Flame flickers as the first crystals come together."
 ]
-task.A2F0000000000002.title: "Sammle 4 Fluixkristalle"
+task.A2F0000000000002.title: "Collect 4 Fluix Crystals"
 
-quest.A2E0000000000003.title: "Ladestation für Kristalle"
+quest.A2E0000000000003.title: "Charging Crystals"
 quest.A2E0000000000003.quest_desc: [
-	"Ein Charger gibt den Kristallen den nötigen Schubs. Endlich ein Gerät, das zugibt, Energie zu brauchen."
+	"The Charger supplies crystals with energy and prepares them for further processing."
 ]
-task.A2F0000000000003.title: "Baue einen Charger"
+task.A2F0000000000003.title: "Build a Charger"
 
-quest.A2E0000000000004.title: "Bitte hier einprägen"
+quest.A2E0000000000004.title: "Pressing Processors"
 quest.A2E0000000000004.quest_desc: [
-	"Der Inscriber presst Muster in Prozessoren. Er ist laut, präzise und nimmt keine Ratschläge an."
+	"The Inscriber presses precise patterns into the components used to make processors."
 ]
-task.A2F0000000000004.title: "Baue einen Inscriber"
+task.A2F0000000000004.title: "Build an Inscriber"
 
-quest.A2E0000000000005.title: "Drei Prozessoren und kein Kaffee"
+quest.A2E0000000000005.title: "Three Kinds of Processor"
 quest.A2E0000000000005.quest_desc: [
-	"Logik, Berechnung und Engineering: drei Prozessoren, die sich für unentbehrlich halten."
-	"Die Verdant Flame scheint zufrieden. Sie hat allerdings auch noch nie einen Rechner benutzt."
+	"Logic, Calculation, and Engineering Processors are the foundation for more advanced devices."
+	"With all three in hand, the network is starting to take shape."
 ]
-task.A2F0000000000005.title: "Fertige einen Logikprozessor"
-task.A2F0000000000006.title: "Fertige einen Berechnungsprozessor"
-task.A2F0000000000007.title: "Fertige einen Engineering-Prozessor"
+task.A2F0000000000005.title: "Craft a Logic Processor"
+task.A2F0000000000006.title: "Craft a Calculation Processor"
+task.A2F0000000000007.title: "Craft an Engineering Processor"
 
-quest.A2E0000000000006.title: "Das Netz bekommt einen Eingang"
+quest.A2E0000000000006.title: "Powering the Network"
 quest.A2E0000000000006.quest_desc: [
-	"Der Energy Acceptor verbindet das Netzwerk mit einer Energiequelle."
-	"Ohne Strom bleibt selbst die beste Idee ein sehr hübscher Briefbeschwerer."
+	"The Energy Acceptor connects the network to a power source."
+	"Without power, even the best plans are just sketches."
 ]
-task.A2F0000000000008.title: "Baue einen Energy Acceptor"
+task.A2F0000000000008.title: "Build an Energy Acceptor"
 
-quest.A2E0000000000007.title: "Ein Regal für Daten"
+quest.A2E0000000000007.title: "Network Storage"
 quest.A2E0000000000007.quest_desc: [
-	"Der Drive hält Zellen und ihre Inhalte beisammen. Ordnung im Lager – die wahre Magie."
+	"The Drive holds the network's storage cells and keeps their contents organized."
 ]
-task.A2F0000000000009.title: "Baue einen Drive"
+task.A2F0000000000009.title: "Build a Drive"
 
-quest.A2E0000000000008.title: "Klein anfangen"
+quest.A2E0000000000008.title: "The First Storage Cell"
 quest.A2E0000000000008.quest_desc: [
-	"Eine 1k-Zelle ist kein unendlicher Speicher, aber ein guter Anfang."
-	"Auch die Reise der Wanderer begann nicht mit einer fertigen Karte."
+	"A 1k cell is a modest start. You can add more capacity later."
+	"The Wanderers began their journey with little more than a map."
 ]
-task.A2F000000000000A.title: "Baue eine 1k-Speicherzelle"
+task.A2F000000000000A.title: "Build a 1k Storage Cell"
 
-quest.A2E0000000000009.title: "Ein Terminal für die Werkstatt"
+quest.A2E0000000000009.title: "Storage and Crafting"
 quest.A2E0000000000009.quest_desc: [
-	"Das Crafting Terminal vereint Lager und Werkbank. Es spart Wege und vermutlich auch einige Flüche."
+	"The Crafting Terminal combines access to your storage with a crafting grid."
 ]
-task.A2F000000000000B.title: "Baue ein Crafting Terminal"
+task.A2F000000000000B.title: "Build a Crafting Terminal"
 
-quest.A2E000000000000A.title: "Autocrafting? Automatisch!"
+quest.A2E000000000000A.title: "Automated Crafting"
 quest.A2E000000000000A.quest_desc: [
-	"Ein Encoding Terminal und ein Molecular Assembler bringen dem Netzwerk das Basteln bei."
-	"Die Verdant Flame beobachtet das Ganze mit dem Gesichtsausdruck eines sehr alten Lehrmeisters."
+	"The Pattern Encoding Terminal creates patterns for the Molecular Assembler to follow."
+	"Your network can now handle recurring recipes."
 ]
-task.A2F000000000000C.title: "Baue ein Pattern Encoding Terminal"
-task.A2F000000000000D.title: "Baue einen Molecular Assembler"
+task.A2F000000000000C.title: "Build a Pattern Encoding Terminal"
+task.A2F000000000000D.title: "Build a Molecular Assembler"
 
-quest.A2E000000000000B.title: "WLAN, aber magisch"
+quest.A2E000000000000B.title: "Wireless Access"
 quest.A2E000000000000B.quest_desc: [
-	"Das Wireless Terminal holt das Netzwerk in die Hosentasche. Die Hosentasche sollte besser groß sein."
+	"The Wireless Terminal lets you access the network without standing next to a cable."
 ]
-task.A2F000000000000E.title: "Baue ein Wireless Terminal"
+task.A2F000000000000E.title: "Build a Wireless Terminal"
 
-quest.A2E000000000000C.title: "Zwei Punkte, ein Weg"
+quest.A2E000000000000C.title: "A Link Across Distance"
 quest.A2E000000000000C.quest_desc: [
-	"Der Quantum Link verbindet weit entfernte Teile des Netzes."
-	"Für einen Moment zeichnet grünes Licht einen Weg durch die Luft. Diesmal war es bestimmt Absicht."
+	"Quantum Links connect distant parts of a network."
+	"For a moment, green light traces a path between the devices."
 ]
-task.A2F000000000000F.title: "Baue einen Quantum Link"
+task.A2F000000000000F.title: "Build a Quantum Link"

@@ -1,81 +1,87 @@
-{
-    quest.05BD081E7F57B033.quest_desc: [
-		"Die Dämmerung kommt früh. Die Wanderer brauchen einen Ort, an dem sie ihre Karten ausbreiten und die erste Nacht überstehen können."
-		""
-		"Fälle ein paar Bäume und fertige einen Werktisch. Es ist nicht viel – aber jede große Reise beginnt mit einem sicheren Platz zum Arbeiten."
-	]
-	quest.05BD081E7F57B033.title: "Ein Lager für die Nacht"
-	quest.19397C8DA319E04D.quest_desc: [
-		"Ein paar Bretter verwandeln den Werktisch in eine richtige Werkstatt. Die Wanderer notieren: Holz ist nicht bloß Brennstoff – es ist Schutz, Werkzeug und ein Versprechen auf morgen."
-		""
-		"Stelle einen kleinen Vorrat an Eichenholzbrettern her."
-	]
-	quest.19397C8DA319E04D.title: "Bretter, Seile und Ideen"
-	quest.1A2A182F044FBB44.quest_desc: [
-		"Die Vorräte sind fast aufgebraucht. Die Wanderer beschließen, unterwegs essbare Pflanzen zu sammeln und einen kleinen Garten anzulegen."
-		""
-		"Lege einen Vorrat an pflanzlicher Nahrung an. Jede Mahlzeit zählt, wenn der nächste Wegpunkt unbekannt ist."
-	]
-	quest.1A2A182F044FBB44.title: "Proviant für zwei"
-	quest.1E4C74AA0C5102F3.quest_desc: [
-		"Zwischen gewöhnlichen Steinen blitzt etwas Metallisches auf. Die Wanderer erkennen: Ohne bessere Werkzeuge werden sie die Geheimnisse dieser Gegend nicht finden."
-		""
-		"Finde Eisen und schmelze es zu Barren."
-	]
-	quest.1E4C74AA0C5102F3.title: "Was im Gestein verborgen liegt"
-	quest.278F8FE4263C984A.quest_desc: [
-		"Am Fuß des Hügels entdecken sie freiliegenden Stein. In der Tiefe warten Erz, Kohle und vielleicht Antworten auf das grüne Leuchten."
-		""
-		"Baue Stein ab und sichere dir einen Vorrat für bessere Werkzeuge."
-	]
-	quest.278F8FE4263C984A.title: "Tiefer hinab"
-	quest.3375F1BCD0C7F308.quest_desc: [
-		"Die Nacht im Freien ist lang. Mit einem Ofen können die Wanderer Erze schmelzen, Stein brennen und Wärme in ihr Lager bringen."
-		""
-		"Fertige einen Ofen und sammle etwas Kohle oder Holzkohle als Brennstoff."
-	]
-	quest.3375F1BCD0C7F308.title: "Ein Feuer, das bleibt"
-	quest.4946579A289C0627.quest_desc: [
-		"Der Wind trägt den Geruch von Tannenharz und kalter Erde über die Hügel. Zwei Wanderer sind schon lange unterwegs. Ihre Karten enden hier, ihre Vorräte werden knapp – und doch zieht ein seltsames grünes Leuchten sie weiter nach Norden."
-		""
-		"Vielleicht ist dies kein Ort, an dem man ankommt. Vielleicht ist es ein Ort, an dem man neu beginnt."
-		""
-		"**Kapitel I – Der Anfang einer Reise**"
-	]
-	quest.4946579A289C0627.title: "Ein Weg durch den Schnee"
-	quest.538F6CA030C21875.quest_desc: [
-		"Am Morgen finden die Wanderer auf ihrer Karte eine neue Markierung. Sie war gestern noch nicht da: ein Kreis aus grünen Linien, dort, wo der Wald besonders dicht wird."
-		""
-		"Sie packen ihre Vorräte. Der erste Rastplatz liegt hinter ihnen – vor ihnen wartet der Wald."
-		""
-		"**Ende des Prologs**"
-		""
-		"Die eigentliche Reise beginnt erst jetzt."
-	]
-	quest.538F6CA030C21875.title: "Der Ruf des grünen Lichts"
-	quest.5723EF8ACCFB59BF.quest_desc: [
-		"Als sie den Ofen entzünden, flackert für einen Augenblick ein grüner Funke in der Glut. Einer der Wanderer schwört, eine Stimme gehört zu haben."
-		""
-		"Vielleicht war es nur das Feuer. Vielleicht beginnt hier etwas, das weit älter ist als ihre Reise."
-	]
-	quest.5723EF8ACCFB59BF.title: "Ein Licht in der Dunkelheit"
-	quest.72271C669D9A2B2A.quest_desc: [
-		"Der erste Unterschlupf ist kaum mehr als eine Hütte. Trotzdem fühlt sich der Wind hinter einer Wand schon weniger scharf an."
-		""
-		"Baue einen kleinen sicheren Schlafplatz. Die Wanderer wollen bei Tageslicht weiterziehen."
-	]
-	quest.72271C669D9A2B2A.title: "Ein Dach über dem Kopf"
-	quest.748E4176ABAB4399.quest_desc: [
-		"Im Unterholz knackt es. Die Wanderer wissen nicht, was dort lauert. Eine einfache Steinklinge ist kein Heldenschwert, aber besser als leere Hände."
-		""
-		"Fertige ein Steinschwert. Die übrigen Werkzeuge im Bündel sollen den Aufbruch erleichtern."
-	]
-	quest.748E4176ABAB4399.title: "Nicht wehrlos"
-	quest.75AFA8D53B69726F.quest_desc: [
-		"Ein Garten ist ein Versprechen: Wer heute sät, kann morgen ernten. Die Wanderer wollen nicht länger nur von Fundstücken leben."
-		""
-		"Sammle Samen und beginne mit einem kleinen Feld."
-	]
-	quest.75AFA8D53B69726F.title: "Samen für morgen"
-	task.292893B85CCB4837.title: "Welcome"
-}
+quest.4946579A289C0627.title: "A Road Through the Snow"
+quest.4946579A289C0627.quest_desc: [
+	"The wind carries the scent of fir resin and cold earth across the hills. Two Wanderers have been on the road for a long time. Their maps end here and their supplies are running low, yet a strange green light draws them north."
+	"Perhaps this is not a place to arrive. Perhaps it is a place to begin again."
+	"**Chapter I - The Beginning of a Journey**"
+]
+
+quest.05BD081E7F57B033.title: "A Camp for the Night"
+quest.05BD081E7F57B033.quest_desc: [
+	"Dusk comes early. The Wanderers need a place to spread out their maps and make it through the first night."
+	"Gather some wood and craft a crafting table. It is a small start, but every long journey needs a safe place to work."
+]
+
+quest.19397C8DA319E04D.title: "Planks, Plans, and Possibilities"
+quest.19397C8DA319E04D.quest_desc: [
+	"A few planks turn the crafting table into a proper workshop. The Wanderers note that wood is more than fuel: it offers shelter, tools, and the promise of tomorrow."
+	"Build up a small supply of oak planks."
+]
+
+quest.1A2A182F044FBB44.title: "Provisions for Two"
+quest.1A2A182F044FBB44.quest_desc: [
+	"Supplies are running low. The Wanderers gather edible plants along the way and plan a small garden."
+	"Stock up on plant-based food. Every meal matters when the next waypoint is unknown."
+]
+
+quest.1E4C74AA0C5102F3.title: "Hidden in the Stone"
+quest.1E4C74AA0C5102F3.quest_desc: [
+	"Something metallic glints among the ordinary stone. The Wanderers realize that better tools will be needed to uncover this place's secrets."
+	"Find iron and smelt it into ingots."
+]
+
+quest.278F8FE4263C984A.title: "Deeper Below"
+quest.278F8FE4263C984A.quest_desc: [
+	"At the foot of the hill, exposed stone offers a way underground. Ore, coal, and perhaps answers to the green glow lie below."
+	"Mine some stone and gather supplies for better tools."
+]
+
+quest.3375F1BCD0C7F308.title: "A Fire That Lasts"
+quest.3375F1BCD0C7F308.quest_desc: [
+	"The night outdoors is long. A furnace lets the Wanderers smelt ore, fire stone, and bring warmth to their camp."
+	"Craft a furnace and gather coal or charcoal for fuel."
+]
+
+quest.748E4176ABAB4399.title: "Not Unarmed"
+quest.748E4176ABAB4399.quest_desc: [
+	"Something rustles in the undergrowth. The Wanderers do not know what is waiting there. A stone blade is no hero's sword, but it is better than empty hands."
+	"Craft a stone sword. The other tools will make setting out easier."
+]
+
+quest.72271C669D9A2B2A.title: "A Roof Overhead"
+quest.72271C669D9A2B2A.quest_desc: [
+	"The first shelter is little more than a hut, but even one wall takes the edge off the wind."
+	"Build a safe place to sleep. The Wanderers want to continue by daylight."
+]
+
+quest.5723EF8ACCFB59BF.title: "A Light in the Darkness"
+quest.5723EF8ACCFB59BF.quest_desc: [
+	"As they light the furnace, a green spark flickers in the embers. One Wanderer swears they heard a voice."
+	"Perhaps it was only the fire. Perhaps something here is older than their journey."
+]
+
+quest.75AFA8D53B69726F.title: "Seeds for Tomorrow"
+quest.75AFA8D53B69726F.quest_desc: [
+	"A garden is a promise: what is sown today may be harvested tomorrow. The Wanderers do not want to live on found supplies forever."
+	"Gather seeds and start a small field."
+]
+
+quest.538F6CA030C21875.title: "The Call of the Green Light"
+quest.538F6CA030C21875.quest_desc: [
+	"In the morning, the Wanderers find a new mark on their map. It was not there yesterday: a circle of green lines where the forest grows thickest."
+	"They pack their supplies. The first camp is behind them; the forest lies ahead."
+	"**End of the Prologue**"
+	"The real journey begins now."
+]
+
+task.292893B85CCB4837.title: "Welcome"
+task.5494CE9CBEA3E053.title: "Craft a Crafting Table"
+task.60DB716673BF7B87.title: "Gather 16 Oak Planks"
+task.6AC5746769C98F04.title: "Craft a Stone Sword"
+task.06231E6DCBA0FEC4.title: "Craft a Chest"
+task.22C8953772A35E31.title: "Gather 16 Cobblestone"
+task.34002B9681DB51BF.title: "Craft a Furnace"
+task.7E4DFCD5A1A23851.title: "Prepare 8 Bread"
+task.2FE15B358453B60B.title: "Light the Lantern"
+task.0E87625B84968AB1.title: "Gather 8 Wheat Seeds"
+task.3DC002033122105F.title: "Collect 3 Iron Ingots"
+task.09FD86C1BE38C404.title: "Set Out on the Journey"

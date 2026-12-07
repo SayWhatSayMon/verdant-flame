@@ -1,68 +1,66 @@
-quest.D1E0000000000001.title: "Gelber Kuchen, kein Nachtisch"
+quest.D1E0000000000001.title: "Processing Uranium"
 quest.D1E0000000000001.quest_desc: [
-	"Yellow Cake Uranium sieht aus, als gehöre es in eine Bäckerei."
-	"Die Wanderer raten dringend davon ab, es dort zu servieren."
+	"Yellow Cake Uranium is an intermediate material used to produce Fissile Fuel."
+	"Its name sounds gentler than its purpose."
 ]
-task.D1F0000000000001.title: "Sammle 4 Yellow Cake Uranium"
+task.D1F0000000000001.title: "Collect 4 Yellow Cake Uranium"
 
-quest.D1E0000000000002.title: "Chemie mit Begleitung"
+quest.D1E0000000000002.title: "Combining Chemicals"
 quest.D1E0000000000002.quest_desc: [
-	"Der Chemical Infuser bringt Stoffe zusammen, die lieber getrennt geblieben wären."
-	"Zumindest wirkt es so, wenn man die Geräusche hört."
+	"The Chemical Infuser combines gases into new substances, including materials used in reactor processes."
 ]
-task.D1F0000000000002.title: "Baue einen Chemical Infuser"
+task.D1F0000000000002.title: "Build a Chemical Infuser"
 
-quest.D1E0000000000003.title: "Drehen, bis es Sinn ergibt"
+quest.D1E0000000000003.title: "Separating Isotopes"
 quest.D1E0000000000003.quest_desc: [
-	"Die Isotopic Centrifuge sortiert winzige Dinge mit großer Entschlossenheit."
-	"Bitte nicht versuchen, die Maschine selbst anzuschieben."
+	"The Isotopic Centrifuge processes radioactive materials and enables further fuel production."
 ]
-task.D1F0000000000003.title: "Baue eine Isotopic Centrifuge"
+task.D1F0000000000003.title: "Build an Isotopic Centrifuge"
 
-quest.D1E0000000000004.title: "Ein Gehäuse mit ernster Miene"
+quest.D1E0000000000004.title: "The Reactor Casing"
 quest.D1E0000000000004.quest_desc: [
-	"Ein Reaktor braucht ein solides Gehäuse. Acht Teile sind ein Anfang; ein Bauplan wäre auch nett."
+	"Fission Reactor Casings form the outer shell of the reactor."
+	"Start with the casing before placing the internal components."
 ]
-task.D1F0000000000004.title: "Fertige 8 Fission Reactor Casings"
+task.D1F0000000000004.title: "Craft 8 Fission Reactor Casings"
 
-quest.D1E0000000000005.title: "Brennstoff, aber bitte ordentlich"
+quest.D1E0000000000005.title: "Installing Fuel Assemblies"
 quest.D1E0000000000005.quest_desc: [
-	"Die Fuel Assemblies gehören in den Reaktor und nicht in die Werkzeugkiste."
-	"Die Werkzeugkiste hat sich ohnehin schon beschwert."
+	"Fission Fuel Assemblies hold the fuel and belong inside the reactor."
 ]
-task.D1F0000000000005.title: "Fertige eine Fission Fuel Assembly"
+task.D1F0000000000005.title: "Craft a Fission Fuel Assembly"
 
-quest.D1E0000000000006.title: "Die Rute im richtigen Becken"
+quest.D1E0000000000006.title: "Controlling Reactor Output"
 quest.D1E0000000000006.quest_desc: [
-	"Control Rod Assemblies helfen dabei, die Leistung im Zaum zu halten."
-	"Bei dieser Maschine ist Zurückhaltung eine echte Superkraft."
+	"Control Rod Assemblies help regulate the reactor's output."
+	"Careful construction matters with this machine."
 ]
-task.D1F0000000000006.title: "Fertige eine Control Rod Assembly"
+task.D1F0000000000006.title: "Craft a Control Rod Assembly"
 
-quest.D1E0000000000007.title: "Ein Adapter für große Entscheidungen"
+quest.D1E0000000000007.title: "Redstone Control"
 quest.D1E0000000000007.quest_desc: [
-	"Der Logic Adapter verbindet Reaktorlogik und Redstone."
-	"Endlich ein Adapter, der nicht im falschen Kabelhaufen verschwindet."
+	"The Fission Reactor Logic Adapter connects the reactor to Redstone signals."
+	"This lets you integrate its operation with your control system."
 ]
-task.D1F0000000000007.title: "Fertige einen Fission Reactor Logic Adapter"
+task.D1F0000000000007.title: "Craft a Fission Reactor Logic Adapter"
 
-quest.D1E0000000000008.title: "Ein- und Ausgänge"
+quest.D1E0000000000008.title: "Reactor Ports"
 quest.D1E0000000000008.quest_desc: [
-	"Mit einem Reactor Port bekommt der Reaktor einen klaren Weg für seine Ein- und Ausgaben."
-	"Die Verdant Flame besteht auf einer ordentlichen Tür."
+	"Reactor Ports serve as the reactor's inputs and outputs."
+	"Plan their placement as you build."
 ]
-task.D1F0000000000008.title: "Fertige einen Fission Reactor Port"
+task.D1F0000000000008.title: "Craft a Fission Reactor Port"
 
-quest.D1E0000000000009.title: "Für alles, was übrig bleibt"
+quest.D1E0000000000009.title: "Securing Radioactive Waste"
 quest.D1E0000000000009.quest_desc: [
-	"Radioaktiver Abfall braucht einen sicheren Platz."
-	"Das Fass ist nicht dekorativ und ganz sicher keine Sitzgelegenheit."
+	"Radioactive waste needs to be stored safely."
+	"Place a Radioactive Waste Barrel somewhere suitable."
 ]
-task.D1F0000000000009.title: "Baue ein Radioactive Waste Barrel"
+task.D1F0000000000009.title: "Build a Radioactive Waste Barrel"
 
-quest.D1E000000000000A.title: "Ein Rahmen für noch mehr Energie"
+quest.D1E000000000000A.title: "The Next Step in Power"
 quest.D1E000000000000A.quest_desc: [
-	"Der Fusion Reactor Frame ist der nächste große Schritt."
-	"Die Verdant Flame glimmt auf, als hätte sie schon gewusst, dass das hier teuer wird."
+	"The Fusion Reactor Frame is one of the first steps toward fusion power."
+	"The Verdant Flame brightens, as if it recognizes the energy this could hold."
 ]
-task.D1F000000000000A.title: "Fertige einen Fusion Reactor Frame"
+task.D1F000000000000A.title: "Craft a Fusion Reactor Frame"
