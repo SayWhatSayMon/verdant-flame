@@ -1,0 +1,76 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "verdant_chapter_vii"
+	group: "11CE3E69DC41AD02"
+	id: "C700000000000001"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["C609000000000001"]
+			id: "C701000000000001"
+			rewards: [{ id: "C701000000000002", type: "xp", xp: 150 }]
+			tasks: [{ id: "C701000000000003", type: "checkmark" }]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["C701000000000001"]
+			id: "C702000000000001"
+			rewards: [{ id: "C702000000000002", type: "xp", xp: 200 }]
+			tasks: [{ id: "C702000000000003", type: "checkmark" }]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["C701000000000001"]
+			id: "C703000000000001"
+			rewards: [{ id: "C703000000000002", type: "xp", xp: 200 }]
+			tasks: [{ id: "C703000000000003", type: "checkmark" }]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["C702000000000001"]
+			id: "C704000000000001"
+			rewards: [{ id: "C704000000000002", type: "xp", xp: 150 }]
+			tasks: [{ count: 1, id: "C704000000000003", item: { count: 1, id: "minecraft:amethyst_shard" }, type: "item" }]
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["C703000000000001"]
+			id: "C705000000000001"
+			rewards: [{ id: "C705000000000002", type: "xp", xp: 150 }]
+			tasks: [{ count: 1, id: "C705000000000003", item: { count: 1, id: "ae2:certus_quartz_crystal" }, type: "item" }]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["C704000000000001", "C705000000000001"]
+			id: "C706000000000001"
+			rewards: [{ id: "C706000000000002", type: "xp", xp: 250 }]
+			tasks: [{ id: "C706000000000003", type: "checkmark" }]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["C706000000000001"]
+			id: "C707000000000001"
+			rewards: [{ id: "C707000000000002", type: "xp", xp: 500 }]
+			tasks: [{ id: "C707000000000003", type: "checkmark" }]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["C707000000000001"]
+			id: "C708000000000001"
+			rewards: [{ id: "C708000000000002", type: "xp", xp: 500 }]
+			tasks: [{ id: "C708000000000003", type: "checkmark" }]
+			x: 0.0d
+			y: 6.0d
+		}
+	]
+}

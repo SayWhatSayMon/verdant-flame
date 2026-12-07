@@ -1,0 +1,23 @@
+{
+	quest.C301000000000001.quest_desc: ["The map shows a closed circle far to the north. No road leads into it, but the old lines leave a clear trail."]
+	quest.C301000000000001.title: "Chapter III - The Forgotten Monastery"
+	quest.C302000000000001.quest_desc: ["The monastery stands abandoned on a hill. Its walls were not destroyed but shut down. In the inner courtyard, the Wanderers see a divided crest beneath a green flame."]
+	quest.C302000000000001.title: "The Warden Walls"
+	quest.C303000000000001.quest_desc: ["Behind an overturned lectern lies a fragment of a book. Its final pages describe crystals, fire, and winged creatures. **Story item:** Chronicle Fragment I."]
+	quest.C303000000000001.title: "Chronicle Fragment I"
+	quest.C304000000000001.quest_desc: ["Near the roofline rests a great dragon. It watches the Wanderers but does not attack. It seems to recognize the green circle."]
+	quest.C304000000000001.title: "The Silent Observer"
+	quest.C305000000000001.quest_desc: ["Using the Book of Dragons, the Wanderers can observe the creature and record its kind and behavior."]
+	quest.C305000000000001.title: "The Art of Observation"
+	quest.C306000000000001.quest_desc: ["A crest depicts a dragon surrounding neither a person nor a crown. The relationship may have been voluntary."]
+	quest.C306000000000001.title: "Between Territory and Trust"
+	quest.C307000000000001.quest_desc: ["The chronicle calls the Verdant Flame a shared seal. Several places preserved part of it. The dragon leaves only when the Wanderers withdraw."]
+	quest.C307000000000001.title: "The Warden Journey"
+	task.C301000000000003.title: "Continue toward the monastery"
+	task.C302000000000003.title: "Explore the Monastery"
+	task.C303000000000004.title: "Secure Chronicle Fragment I"
+	task.C304000000000003.title: "Discover the dragon near the monastery"
+	task.C305000000000004.title: "Observe the creature with the Book of Dragons"
+	task.C306000000000003.title: "Compare the crest and dragon drawing"
+	task.C307000000000003.title: "Begin Chapter IV"
+}

@@ -1,0 +1,82 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "verdant_chapter_iv"
+	group: "11CE3E69DC41AD02"
+	id: "C400000000000001"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["C307000000000001"]
+			id: "C401000000000001"
+			rewards: [{ id: "C401000000000002", type: "xp", xp: 100 }]
+			tasks: [{ id: "C401000000000003", type: "checkmark" }]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["C401000000000001"]
+			id: "C402000000000001"
+			rewards: [
+				{ id: "C402000000000002", item: { count: 1, id: "verdant_flame:first_seal_piece" }, type: "item" }
+				{ id: "C402000000000003", type: "xp", xp: 125 }
+			]
+			tasks: [{ id: "C402000000000004", type: "checkmark" }]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["C401000000000001"]
+			id: "C403000000000001"
+			rewards: [
+				{ id: "C403000000000002", item: { count: 1, id: "verdant_flame:crystal_key" }, type: "item" }
+				{ id: "C403000000000003", type: "xp", xp: 125 }
+			]
+			tasks: [{ id: "C403000000000004", type: "checkmark" }]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["C402000000000001"]
+			id: "C404000000000001"
+			rewards: [{ count: 8, id: "C404000000000002", item: { count: 1, id: "minecraft:diamond" }, type: "item" }]
+			tasks: [{ id: "C404000000000003", type: "checkmark" }]
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["C403000000000001"]
+			id: "C405000000000001"
+			rewards: [{ count: 8, id: "C405000000000002", item: { count: 1, id: "ae2:certus_quartz_crystal" }, type: "item" }]
+			tasks: [{ id: "C405000000000003", type: "checkmark" }]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["C404000000000001"]
+			id: "C406000000000001"
+			rewards: [{ id: "C406000000000002", type: "xp", xp: 100 }]
+			tasks: [{ id: "C406000000000003", type: "checkmark" }]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["C405000000000001"]
+			id: "C407000000000001"
+			rewards: [{ id: "C407000000000002", type: "xp", xp: 100 }]
+			tasks: [{ id: "C407000000000003", type: "checkmark" }]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["C406000000000001", "C407000000000001"]
+			id: "C408000000000001"
+			rewards: [{ id: "C408000000000002", type: "xp", xp: 175 }]
+			tasks: [{ id: "C408000000000003", type: "checkmark" }]
+			x: 0.0d
+			y: 4.5d
+		}
+	]
+}

@@ -1,0 +1,29 @@
+{
+	quest.C601000000000001.quest_desc: ["The old records lead to three technical places. Modern machines differ from them, but share questions of energy, crystals, and control."]
+	quest.C601000000000001.title: "Chapter VI - The Heart of the Machine"
+	quest.C602000000000001.quest_desc: ["The Foundry processed materials. **Story item:** Energy Core."]
+	quest.C602000000000001.title: "Fire and Processing"
+	quest.C603000000000001.quest_desc: ["The Mining Complex selected crystals by purity and response. **Story item:** Pure Certus Core."]
+	quest.C603000000000001.title: "The Crystals of the Depth"
+	quest.C604000000000001.quest_desc: ["The Mechanical Nest contains moving parts and incomplete control lines. **Story item:** Control Core."]
+	quest.C604000000000001.title: "The Great Control System"
+	quest.C605000000000001.quest_desc: ["Modern technology can solve similar problems differently."]
+	quest.C605000000000001.title: "New Machines, Old Questions"
+	quest.C606000000000001.quest_desc: ["Applied Energistics 2 shows that Certus Quartz orders energy into clear patterns."]
+	quest.C606000000000001.title: "Following the Pattern"
+	quest.C607000000000001.quest_desc: ["The Control Core shows traces of three anchors."]
+	quest.C607000000000001.title: "The Incomplete Command"
+	quest.C608000000000001.quest_desc: ["A dragon approaches the ancient remains and reacts to glowing crystal surfaces."]
+	quest.C608000000000001.title: "The Creature at the Crystal"
+	quest.C609000000000001.quest_desc: ["Machines, crystals, and dragons were not separate parts."]
+	quest.C609000000000001.title: "The Heart of the Machine"
+	task.C601000000000003.title: "Follow the traces of ancient technology"
+	task.C602000000000004.title: "Explore the Foundry"
+	task.C603000000000004.title: "Explore the Mining Complex"
+	task.C604000000000004.title: "Explore the Mechanical Nest"
+	task.C605000000000003.title: "Build or inspect a modern energy system"
+	task.C606000000000003.title: "Inspect a Certus Quartz Crystal"
+	task.C607000000000003.title: "Read the traces of the Control Core"
+	task.C608000000000003.title: "Observe a dragon at the ancient system"
+	task.C609000000000003.title: "Connect all technical clues"
+}

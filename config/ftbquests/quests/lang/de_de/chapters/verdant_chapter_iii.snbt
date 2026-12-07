@@ -1,0 +1,23 @@
+{
+	quest.C301000000000001.quest_desc: ["Die Karte zeigt weit im Norden einen geschlossenen Kreis. Keine Straße führt hinein, doch zwischen den Zeichen liegt eine alte, klare Spur."]
+	quest.C301000000000001.title: "Kapitel III – Das vergessene Kloster"
+	quest.C302000000000001.quest_desc: ["Das Kloster steht verlassen auf einem Hügel. Seine Mauern sind nicht zerstört, sondern stillgelegt worden. In einem inneren Hof bemerken die Wanderer ein geteiltes Wappen, darunter ein grünes Feuer."]
+	quest.C302000000000001.title: "Die Mauern der Hüter"
+	quest.C303000000000001.quest_desc: ["Unter einer umgekippten Lesetribüne liegt ein Buchrest. Auf den letzten Seiten stehen Beobachtungen über Kristalle, Feuer und geflügelte Wesen. **Story-Gegenstand:** Chronikfragment I."]
+	quest.C303000000000001.title: "Chronikfragment I"
+	quest.C304000000000001.quest_desc: ["Nahe der Dachkante ruht ein großer Drache. Er beobachtet die Wanderer, doch greift er nicht an. Das Wesen betrachtet den grünen Kreis im Hof, als kenne es dessen Bedeutung."]
+	quest.C304000000000001.title: "Der stille Beobachter"
+	quest.C305000000000001.quest_desc: ["Mit dem Book of Dragons können die Wanderer das Wesen beobachten und seine Art sowie sein Verhalten festhalten. Eine rasche Handlung scheint hier falscher als jede Geduld."]
+	quest.C305000000000001.title: "Die Kunst des Beobachtens"
+	quest.C306000000000001.quest_desc: ["In der Zeichnung eines Wappens ist der Umriss eines Drachen zu sehen. Er umschließt keinen Menschen und trägt keine Krone. Die Wanderer verstehen: Die Beziehung war womöglich freiwillig."]
+	quest.C306000000000001.title: "Zwischen Revier und Vertrauen"
+	quest.C307000000000001.quest_desc: ["Die Chronik nennt die Verdant Flame das gemeinsame Siegel. Mehrere Orte bewahrten einen Teil davon. Der Drache verlässt den Hof erst, als die Wanderer sich zurückziehen."]
+	quest.C307000000000001.title: "Die Reise der Hüter"
+	task.C301000000000003.title: "Setze die Reise ins Kloster fort"
+	task.C302000000000003.title: "Erkunde das Monastery"
+	task.C303000000000004.title: "Sichere das Chronikfragment I"
+	task.C304000000000003.title: "Entdecke den Drachen am Kloster"
+	task.C305000000000004.title: "Beobachte das Wesen mit dem Book of Dragons"
+	task.C306000000000003.title: "Vergleiche Wappen und Drachenzeichnung"
+	task.C307000000000003.title: "Beginne Kapitel IV"
+}

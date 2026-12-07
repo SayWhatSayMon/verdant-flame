@@ -1,0 +1,78 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "verdant_chapter_iii"
+	group: "11CE3E69DC41AD02"
+	id: "C300000000000001"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["221F41C6CA6757AC"]
+			id: "C301000000000001"
+			rewards: [{ id: "C301000000000002", type: "xp", xp: 50 }]
+			tasks: [{ id: "C301000000000003", type: "checkmark" }]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["C301000000000001"]
+			id: "C302000000000001"
+			rewards: [{ id: "C302000000000002", type: "xp", xp: 100 }]
+			tasks: [{ id: "C302000000000003", type: "checkmark" }]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["C302000000000001"]
+			id: "C303000000000001"
+			rewards: [
+				{ id: "C303000000000002", item: { count: 1, id: "verdant_flame:chronicle_fragment_i" }, type: "item" }
+				{ id: "C303000000000003", type: "xp", xp: 100 }
+			]
+			tasks: [{ id: "C303000000000004", type: "checkmark" }]
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["C302000000000001"]
+			id: "C304000000000001"
+			rewards: [{ id: "C304000000000002", type: "xp", xp: 75 }]
+			tasks: [{ id: "C304000000000003", type: "checkmark" }]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["C304000000000001"]
+			id: "C305000000000001"
+			rewards: [
+				{ count: 4, id: "C305000000000002", item: { count: 1, id: "minecraft:amethyst_shard" }, type: "item" }
+				{ id: "C305000000000003", type: "xp", xp: 75 }
+			]
+			tasks: [{ id: "C305000000000004", type: "checkmark" }]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["C303000000000001"]
+			id: "C306000000000001"
+			rewards: [{ id: "C306000000000002", type: "xp", xp: 75 }]
+			tasks: [{ id: "C306000000000003", type: "checkmark" }]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"C303000000000001"
+				"C305000000000001"
+				"C306000000000001"
+			]
+			id: "C307000000000001"
+			rewards: [{ id: "C307000000000002", type: "xp", xp: 150 }]
+			tasks: [{ id: "C307000000000003", type: "checkmark" }]
+			x: 0.0d
+			y: 4.5d
+		}
+	]
+}

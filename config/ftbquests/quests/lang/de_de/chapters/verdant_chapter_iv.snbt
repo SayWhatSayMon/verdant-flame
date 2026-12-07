@@ -1,0 +1,26 @@
+{
+	quest.C401000000000001.quest_desc: ["Das Chronikfragment beschreibt nicht nur einen Ort. Mehrere Kreise sind auf die Seite gezeichnet. Jeder Kreis enthält einen fremden Namen."]
+	quest.C401000000000001.title: "Mehrere Kreise"
+	quest.C402000000000001.quest_desc: ["Im Infested Temple ist ein Teil des Siegels eingerissen. Das erste Siegelstück liegt in einer besonderen Truhe und passt nicht zu den Bruchflächen des Klosters. **Story-Gegenstand:** Erstes Siegelstück."]
+	quest.C402000000000001.title: "Das beschädigte Siegel"
+	quest.C404000000000001.quest_desc: ["Die Spuren eines größeren Systems sind tiefer in der Struktur noch sichtbar. Die Wanderer sammeln die Informationen, ohne den zerbrochenen Mechanismus zu berühren."]
+	quest.C404000000000001.title: "Eine Störung im Stein"
+	quest.C403000000000001.quest_desc: ["Im Kisegi Sanctuary liegen Kristalle in geordneten Reihen. Keiner ist frei, jeder wird von alten Linien geführt. Ein Kristallschlüssel liegt neben einer leeren Aufnahme."]
+	quest.C403000000000001.title: "Die Prüfung der Kristalle"
+	quest.C405000000000001.quest_desc: ["Der Kristallschlüssel verändert sein Licht, wenn die Wanderer sich einer gezeichneten Siegelspur nähern. So lässt sich prüfen, welche Kristallrichtung das alte System angenommen haben könnte."]
+	quest.C405000000000001.title: "Kristalle als Wegzeichen"
+	quest.C406000000000001.quest_desc: ["Die beschädigten Zeichen ähneln denen aus dem Kloster. Die Unterschiede weisen jedoch auf eine andere Aufgabe hin: Das Siegel hielt nicht nur etwas in einem Ort."]
+	quest.C406000000000001.title: "Die gemeinsame Grenze"
+	quest.C407000000000001.quest_desc: ["Ein Drache kehrt wiederholt zum Kisegi Sanctuary zurück. Er berührt die Kristalle nicht, doch seine Ruhe verändert sich, sobald einer der Steine gedämpft glimmt."]
+	quest.C407000000000001.title: "Eine frühere Verbindung"
+	quest.C408000000000001.quest_desc: ["Mit dem Siegelstück und dem Kristallschlüssel wird klar: Die Verdant Flame besteht aus mehreren Ankern. Sie schützt nicht nur die Orte, sondern auch die Abstände zwischen ihnen."]
+	quest.C408000000000001.title: "Die gebrochenen Siegel"
+	task.C401000000000003.title: "Untersuche die weiteren Siegelorte"
+	task.C402000000000004.title: "Erkunde das Infested Temple"
+	task.C403000000000004.title: "Erkunde das Kisegi Sanctuary"
+	task.C404000000000003.title: "Sichere das Erste Siegelstück"
+	task.C405000000000003.title: "Sichere den Kristallschlüssel"
+	task.C406000000000003.title: "Vergleiche die Siegelzeichen"
+	task.C407000000000003.title: "Beobachte die Reaktion eines Drachen"
+	task.C408000000000003.title: "Verstehe die Verbindung der Anker"
+}

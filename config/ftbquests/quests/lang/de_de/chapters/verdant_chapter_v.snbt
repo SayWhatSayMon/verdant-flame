@@ -1,0 +1,29 @@
+{
+	quest.C501000000000001.quest_desc: ["Die Anker führen in drei Richtungen. Die Wanderer finden keine vollständige Karte, aber Hinweise auf drei Orte mit sehr unterschiedlichen Aufzeichnungen."]
+	quest.C501000000000001.title: "Kapitel V – Das Wissen der Alten"
+	quest.C502000000000001.quest_desc: ["Im Plague Asylum stehen umgestürzte Tische und offene Aufzeichnungen. Die Forscher untersuchten das Siegel, als es schon zu schwanken begann. **Story-Gegenstand:** Forscher-Tagebuch."]
+	quest.C502000000000001.title: "Die fehlgeschlagenen Versuche"
+	quest.C503000000000001.quest_desc: ["Im Shiraz Palace führen Wandkarten über Himmel und Berge. Mehrere Linien treffen auf Orte, die die Wanderer bereits gefunden haben. **Story-Gegenstand:** Sternenkarte."]
+	quest.C503000000000001.title: "Eine Karte über dem Himmel"
+	quest.C504000000000001.quest_desc: ["Keep Kayra ist eine letzte Zuflucht der Hüter. Seine Räume sind geordnet, aber nicht verlassen. Das Wappen war noch in den letzten Tagen benutzt worden. **Story-Gegenstand:** Wappen der Hüter."]
+	quest.C504000000000001.title: "Die Festung der letzten Hüter"
+	quest.C505000000000001.quest_desc: ["Das Tagebuch beschreibt Experimente mit Kristallenergie. Manche Versuche verstärkten die Flamme, andere trennten sie von ihrem Anker."]
+	quest.C505000000000001.title: "Die Folgen der Forschung"
+	quest.C506000000000001.quest_desc: ["Die Sternenkarte enthält nicht nur Ortslinien. An einigen Stellen sind Drachenmuster eingezeichnet. Das scheint beobachtet und nicht erfunden worden zu sein."]
+	quest.C506000000000001.title: "Flugzeichen und alte Wege"
+	quest.C507000000000001.quest_desc: ["Ein letzter Bericht nennt Drachen als Bewohner der alten Orte. Die Wanderer dürfen daraus keine Herrschaft ableiten. Die Schrift spricht von Nähe, Beobachtung und gegenseitigem Schutz."]
+	quest.C507000000000001.title: "Gemeinsame Hüter"
+	quest.C508000000000001.quest_desc: ["Zusammengefügt zeigen Tagebuch und Karte eine Entwicklung: Das Siegel wurde nicht durch einen einzelnen Fehler gebrochen. Mehrere Störungen häuften sich in verschiedenen Ankern."]
+	quest.C508000000000001.title: "Ein Muster aus Störungen"
+	quest.C509000000000001.quest_desc: ["Das Wappen bestätigt, dass die Hüter bis zuletzt versuchten, die Anker zu stabilisieren. Ihre Spur führt nun zu Anlagen, in denen die alte Energie verarbeitet wurde."]
+	quest.C509000000000001.title: "Der Weg zur Maschine"
+	task.C501000000000003.title: "Beginne die Suche nach dem Wissen der Alten"
+	task.C502000000000004.title: "Erkunde das Plague Asylum"
+	task.C503000000000004.title: "Erkunde das Shiraz Palace"
+	task.C504000000000004.title: "Erkunde Keep Kayra"
+	task.C505000000000003.title: "Sammle Hinweise aus dem Forscher-Tagebuch"
+	task.C506000000000003.title: "Vergleiche Sternenkarte und Drachenzeichen"
+	task.C507000000000003.title: "Sichere die Aufzeichnungen der Hüter"
+	task.C508000000000003.title: "Verbinde Forschung und alte Karten"
+	task.C509000000000003.title: "Finde die Spur der alten Maschinen"
+}

@@ -1,0 +1,29 @@
+{
+	quest.C601000000000001.quest_desc: ["Die alten Aufzeichnungen führen zu drei technischen Orten. Keine moderne Maschine gleicht ihnen vollständig, doch ihre Grundfragen sind ähnlich: Energie, Kristalle und Kontrolle."]
+	quest.C601000000000001.title: "Kapitel VI – Das Herz der Maschine"
+	quest.C602000000000001.quest_desc: ["In der Foundry wurden Materialien erhitzt und umgewandelt. Der verbliebene Energie-Kern hält einen Teil des alten Stroms fest, als hätte ihn niemand vollständig entladen können. **Story-Gegenstand:** Energie-Kern."]
+	quest.C602000000000001.title: "Feuer und Verarbeitung"
+	quest.C603000000000001.quest_desc: ["Der Mining Complex zeigt, dass Kristalle nicht nur gefunden, sondern nach Reinheit und Reaktion ausgesucht wurden. Ein kleiner Certus-Kern überstand die Anlage. **Story-Gegenstand:** Reiner Certus-Kern."]
+	quest.C603000000000001.title: "Die Kristalle der Tiefe"
+	quest.C604000000000001.quest_desc: ["Das Mechanical Nest enthält bewegliche Teile und unvollständige Steuerleitungen. Der Kontrollkern ist der letzte klare Hinweis auf eine gemeinsame Steuerung. **Story-Gegenstand:** Kontrollkern."]
+	quest.C604000000000001.title: "Das große Steuersystem"
+	quest.C605000000000001.quest_desc: ["Die moderne Technik kann dieselbe Aufgabe anders lösen. Die Wanderer vergleichen alte Energiepfade mit Anlagen aus Create, Mekanism oder Powah, ohne das Neue für eine Kopie des Alten zu halten."]
+	quest.C605000000000001.title: "Neue Maschinen, alte Fragen"
+	quest.C606000000000001.quest_desc: ["In der Kristallforschung von Applied Energistics 2 erkennen die Wanderer eine bekannte Eigenschaft: Certus-Quarz ordnet Energie in klaren Mustern. Das deutet auf den Kristallkern hin, erklärt ihn aber nicht."]
+	quest.C606000000000001.title: "Mustern folgen"
+	quest.C607000000000001.quest_desc: ["Der Kontrollkern zeigt Spuren dreier Anker. Seine Steuerung war abgestimmt, aber nicht vollständig. Die zentrale Anlage hätte die Verdant Flame stabilisieren sollen."]
+	quest.C607000000000001.title: "Der unvollständige Befehl"
+	quest.C608000000000001.quest_desc: ["Ein Drache nähert sich den technischen Überresten. Die Tiere zeigen kein Interesse an der Maschine selbst, sondern an Kristallflächen, auf denen die Verdant Flame schwach ausbricht."]
+	quest.C608000000000001.title: "Das Wesen am Kristall"
+	quest.C609000000000001.quest_desc: ["Maschinen, Kristalle und Drachen waren keine getrennten Teile. Die alte Zivilisation hatte verschiedene Wege, die Verdant Flame zu bewahren – doch keiner hielt allein."]
+	quest.C609000000000001.title: "Das Herz der Maschine"
+	task.C601000000000003.title: "Folge den Spuren der alten Technologie"
+	task.C602000000000004.title: "Erkunde die Foundry"
+	task.C603000000000004.title: "Erkunde den Mining Complex"
+	task.C604000000000004.title: "Erkunde das Mechanical Nest"
+	task.C605000000000003.title: "Baue oder untersuche eine aktuelle Energieanlage"
+	task.C606000000000003.title: "Prüfe einen Certus-Quarz-Kristall"
+	task.C607000000000003.title: "Lese die Spuren des Kontrollkerns"
+	task.C608000000000003.title: "Beobachte einen Drachen an der alten Anlage"
+	task.C609000000000003.title: "Verbinde alle technischen Hinweise"
+}

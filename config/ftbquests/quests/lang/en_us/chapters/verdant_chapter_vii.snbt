@@ -1,0 +1,26 @@
+{
+	quest.C701000000000001.quest_desc: ["The clues lead to one final question: how many parts does the Verdant Flame need? Christmas Night draws near."]
+	quest.C701000000000001.title: "Chapter VII - The Original Flame"
+	quest.C702000000000001.quest_desc: ["The Wanderers arrange the seal pieces and anchor records."]
+	quest.C702000000000001.title: "The Pattern of Crystals"
+	quest.C703000000000001.quest_desc: ["The Star Map, Control Core, and dragon observations reveal a shared connection."]
+	quest.C703000000000001.title: "The Behavior of Dragons"
+	quest.C704000000000001.quest_desc: ["Bring an Amethyst Shard together with the records."]
+	quest.C704000000000001.title: "The First Crystal"
+	quest.C705000000000001.quest_desc: ["Bring a Certus Quartz Crystal together with the technical notes."]
+	quest.C705000000000001.title: "The Crystal of the System"
+	quest.C706000000000001.quest_desc: ["The solution is not a single item. It arises from seals, crystals, technology, and a willing dragon connection."]
+	quest.C706000000000001.title: "The Original Flame"
+	quest.C707000000000001.quest_desc: ["Before the final bell, the Wanderers combine the signs."]
+	quest.C707000000000001.title: "Before the Final Bell"
+	quest.C708000000000001.quest_desc: ["The seal holds. The Wanderers do not know for how long, but the map shows no falling boundaries."]
+	quest.C708000000000001.title: "A Morning for the Wanderers"
+	task.C701000000000003.title: "Begin the final assembly"
+	task.C702000000000003.title: "Arrange the seal pieces"
+	task.C703000000000003.title: "Confirm the meaning of dragons"
+	task.C704000000000003.title: "Collect an Amethyst Shard"
+	task.C705000000000003.title: "Collect a Certus Quartz Crystal"
+	task.C706000000000003.title: "Connect all four clues"
+	task.C707000000000003.title: "Prepare the renewed ignition"
+	task.C708000000000003.title: "Complete the journey"
+}

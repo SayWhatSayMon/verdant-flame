@@ -1,0 +1,26 @@
+{
+	quest.C701000000000001.quest_desc: ["Alle gefundenen Hinweise führen zu einer letzten Frage: Nicht, ob die Verdant Flame entzündet werden kann, sondern wie viele Teile sie braucht. Die Weihnachtsnacht nähert sich."]
+	quest.C701000000000001.title: "Kapitel VII – Die ursprüngliche Flamme"
+	quest.C702000000000001.quest_desc: ["Die Wanderer ordnen die Stücke des Siegels und die Aufzeichnungen der Anker. Eine grüne Spur zeigt ihnen, dass Kristalle nicht nur Material, sondern Teile einer gemeinsamen Richtung waren."]
+	quest.C702000000000001.title: "Das Muster der Kristalle"
+	quest.C703000000000001.quest_desc: ["Die Sternenkarte, der Kontrollkern und die Drachenbeobachtungen ergeben eine gemeinsame Verbindung. Das alte System wollte nicht die Wesen beherrschen. Es reagierte auf ihre Anwesenheit."]
+	quest.C703000000000001.title: "Das Verhalten der Drachen"
+	quest.C704000000000001.quest_desc: ["Führe einen Amethystsplitter mit den Aufzeichnungen zusammen. Der Stein reagiert nur schwach, genügt aber als Erinnerung an den ersten Kristall im Berghang."]
+	quest.C704000000000001.title: "Der erste Kristall"
+	quest.C705000000000001.quest_desc: ["Führe einen Certus-Quarz-Kristall mit den technischen Notizen zusammen. Seine klare Struktur passt zu den Linien, die das alte System hinterlassen hat."]
+	quest.C705000000000001.title: "Der Kristall des Systems"
+	quest.C706000000000001.quest_desc: ["Die Wanderer erkennen die Lösung nicht als einzelnen Gegenstand. Sie entsteht aus aneinandergereihten Hinweisen: Siegel, Kristalle, Technik und eine freiwillige Verbindung zu den Drachen."]
+	quest.C706000000000001.title: "Die ursprüngliche Flamme"
+	quest.C707000000000001.quest_desc: ["Vor dem letzten Glockenschlag stellen die Wanderer die Spur zusammen. Die Verdant Flame kehrt nicht als fremdes Feuer zurück. Sie wird als Grenze neu verstanden, die gemeinsam bewahrt werden muss."]
+	quest.C707000000000001.title: "Vor dem letzten Glockenschlag"
+	quest.C708000000000001.quest_desc: ["Das Siegel hält. Die Wanderer wissen noch nicht, wie lange, und die Welt bleibt voller offener Orte. Doch die Karte zeigt keine fallenden Grenzen mehr."]
+	quest.C708000000000001.title: "Ein Morgen für die Wanderer"
+	task.C701000000000003.title: "Beginne die letzte Zusammenführung"
+	task.C702000000000003.title: "Ordne die Siegelstücke"
+	task.C703000000000003.title: "Bestätige die Bedeutung der Drachen"
+	task.C704000000000003.title: "Sammle einen Amethystsplitter"
+	task.C705000000000003.title: "Sammle einen Certus-Quarz-Kristall"
+	task.C706000000000003.title: "Verbinde alle vier Hinweise"
+	task.C707000000000003.title: "Bereite die erneute Entzündung vor"
+	task.C708000000000003.title: "Schließe die Reise ab"
+}

@@ -1,0 +1,29 @@
+{
+	quest.C501000000000001.quest_desc: ["The anchors lead in three directions. The Wanderers find clues to three places with very different records."]
+	quest.C501000000000001.title: "Chapter V - The Knowledge of the Old"
+	quest.C502000000000001.quest_desc: ["In the Plague Asylum, overturned tables and open notes remain. **Story item:** Researcher's Journal."]
+	quest.C502000000000001.title: "The Failed Experiments"
+	quest.C503000000000001.quest_desc: ["The Shiraz Palace contains wall maps of sky and mountains. **Story item:** Star Map."]
+	quest.C503000000000001.title: "A Map Above the Sky"
+	quest.C504000000000001.quest_desc: ["Keep Kayra is the wardens' final refuge. **Story item:** Warden Banner."]
+	quest.C504000000000001.title: "The Fortress of the Last Wardens"
+	quest.C505000000000001.quest_desc: ["The journal describes experiments with crystal energy."]
+	quest.C505000000000001.title: "The Consequences of Research"
+	quest.C506000000000001.quest_desc: ["The Star Map also contains dragon markings."]
+	quest.C506000000000001.title: "Flight Marks and Old Paths"
+	quest.C507000000000001.quest_desc: ["The old records speak of dragon closeness, observation, and mutual protection."]
+	quest.C507000000000001.title: "Shared Guardians"
+	quest.C508000000000001.quest_desc: ["Journal and map reveal that several disturbances affected the anchors."]
+	quest.C508000000000001.title: "A Pattern of Disturbances"
+	quest.C509000000000001.quest_desc: ["The Warden Banner confirms that the wardens tried to stabilize the anchors until the end."]
+	quest.C509000000000001.title: "The Path to the Machine"
+	task.C501000000000003.title: "Begin the search for the knowledge of the old"
+	task.C502000000000004.title: "Explore the Plague Asylum"
+	task.C503000000000004.title: "Explore the Shiraz Palace"
+	task.C504000000000004.title: "Explore Keep Kayra"
+	task.C505000000000003.title: "Gather notes from the Researcher's Journal"
+	task.C506000000000003.title: "Compare Star Map and dragon signs"
+	task.C507000000000003.title: "Secure the wardens' records"
+	task.C508000000000003.title: "Connect research and old maps"
+	task.C509000000000003.title: "Find the trace of the ancient machines"
+}

@@ -1,0 +1,26 @@
+{
+	quest.C401000000000001.quest_desc: ["The Chronicle Fragment does not describe only one place. Several circles have been drawn on the page, each with a foreign name."]
+	quest.C401000000000001.title: "Several Circles"
+	quest.C402000000000001.quest_desc: ["In the Infested Temple, part of the seal is torn. The first seal piece is found in a special chest. **Story item:** First Seal Piece."]
+	quest.C402000000000001.title: "The Broken Seal"
+	quest.C403000000000001.quest_desc: ["In the Kisegi Sanctuary, crystals lie in ordered rows. A crystal key rests beside an empty recess. **Story item:** Crystal Key."]
+	quest.C403000000000001.title: "The Trial of Crystals"
+	quest.C404000000000001.quest_desc: ["The signs of a larger system remain deeper in the structure. The Wanderers preserve the clues without touching the broken mechanism."]
+	quest.C404000000000001.title: "A Disturbance in Stone"
+	quest.C405000000000001.quest_desc: ["The Crystal Key changes its light near an old seal trace."]
+	quest.C405000000000001.title: "Crystals as Waymarkers"
+	quest.C406000000000001.quest_desc: ["The broken markings resemble those of the monastery, but suggest a different purpose."]
+	quest.C406000000000001.title: "The Shared Boundary"
+	quest.C407000000000001.quest_desc: ["A dragon repeatedly returns to the Kisegi Sanctuary and reacts when a crystal glows."]
+	quest.C407000000000001.title: "An Earlier Connection"
+	quest.C408000000000001.quest_desc: ["The seal piece and Crystal Key reveal that the Verdant Flame is made of several connected anchors."]
+	quest.C408000000000001.title: "The Broken Seals"
+	task.C401000000000003.title: "Search the remaining seal sites"
+	task.C402000000000004.title: "Explore the Infested Temple"
+	task.C403000000000004.title: "Explore the Kisegi Sanctuary"
+	task.C404000000000003.title: "Secure the First Seal Piece"
+	task.C405000000000003.title: "Secure the Crystal Key"
+	task.C406000000000003.title: "Compare the seal markings"
+	task.C407000000000003.title: "Observe a dragon's reaction"
+	task.C408000000000003.title: "Understand the connection of the anchors"
+}
