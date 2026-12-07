@@ -1,0 +1,66 @@
+quest.D1E0000000000001.title: "Procesar uranio"
+quest.D1E0000000000001.quest_desc: [
+	"Yellow Cake Uranium es un material intermedio para producir Fissile Fuel."
+	"Su nombre suena más amable que su uso."
+]
+task.D1F0000000000001.title: "Reúne 4 Yellow Cake Uranium"
+
+quest.D1E0000000000002.title: "Combinar productos químicos"
+quest.D1E0000000000002.quest_desc: [
+	"El Chemical Infuser combina gases para crear sustancias nuevas, incluidos materiales usados en los procesos del reactor."
+]
+task.D1F0000000000002.title: "Construye un Chemical Infuser"
+
+quest.D1E0000000000003.title: "Separar isótopos"
+quest.D1E0000000000003.quest_desc: [
+	"La Isotopic Centrifuge procesa materiales radiactivos y permite avanzar en la producción de combustible."
+]
+task.D1F0000000000003.title: "Construye una Isotopic Centrifuge"
+
+quest.D1E0000000000004.title: "La carcasa del reactor"
+quest.D1E0000000000004.quest_desc: [
+	"Las Fission Reactor Casings forman la estructura exterior del reactor."
+	"Empieza por la carcasa antes de colocar los componentes internos."
+]
+task.D1F0000000000004.title: "Fabrica 8 Fission Reactor Casings"
+
+quest.D1E0000000000005.title: "Instalar conjuntos de combustible"
+quest.D1E0000000000005.quest_desc: [
+	"Las Fission Fuel Assemblies contienen el combustible y van dentro del reactor."
+]
+task.D1F0000000000005.title: "Fabrica una Fission Fuel Assembly"
+
+quest.D1E0000000000006.title: "Controlar la potencia del reactor"
+quest.D1E0000000000006.quest_desc: [
+	"Las Control Rod Assemblies ayudan a regular la potencia del reactor."
+	"En esta máquina, construir con cuidado importa."
+]
+task.D1F0000000000006.title: "Fabrica una Control Rod Assembly"
+
+quest.D1E0000000000007.title: "Control con Redstone"
+quest.D1E0000000000007.quest_desc: [
+	"El Fission Reactor Logic Adapter conecta el reactor con señales de Redstone."
+	"Así podrás integrar su funcionamiento en tu sistema de control."
+]
+task.D1F0000000000007.title: "Fabrica un Fission Reactor Logic Adapter"
+
+quest.D1E0000000000008.title: "Puertos del reactor"
+quest.D1E0000000000008.quest_desc: [
+	"Los Reactor Ports sirven como entradas y salidas del reactor."
+	"Ten en cuenta su posición durante la construcción."
+]
+task.D1F0000000000008.title: "Fabrica un Fission Reactor Port"
+
+quest.D1E0000000000009.title: "Asegurar residuos radiactivos"
+quest.D1E0000000000009.quest_desc: [
+	"Los residuos radiactivos deben almacenarse de forma segura."
+	"Coloca un Radioactive Waste Barrel en un lugar adecuado."
+]
+task.D1F0000000000009.title: "Construye un Radioactive Waste Barrel"
+
+quest.D1E000000000000A.title: "El siguiente paso energético"
+quest.D1E000000000000A.quest_desc: [
+	"El Fusion Reactor Frame es uno de los primeros pasos hacia la energía de fusión."
+	"La Llama Verdante brilla con más intensidad, como si reconociera la energía que podría surgir aquí."
+]
+task.D1F000000000000A.title: "Fabrica un Fusion Reactor Frame"

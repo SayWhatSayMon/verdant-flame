@@ -1,0 +1,78 @@
+quest.D0E0000000000001.title: "Reunir osmio"
+quest.D0E0000000000001.quest_desc: [
+	"El osmio es un material importante para comenzar con Mekanism."
+	"Algunas vetas parecen emitir un brillo verde poco habitual."
+]
+task.D0F0000000000001.title: "Reúne 8 lingotes de osmio"
+
+quest.D0E0000000000002.title: "Infundir metales"
+quest.D0E0000000000002.quest_desc: [
+	"El Metallurgic Infuser combina metales con materiales enriquecidos."
+	"Es la base para fabricar varias aleaciones y componentes."
+]
+task.D0F0000000000002.title: "Construye un Metallurgic Infuser"
+
+quest.D0E0000000000003.title: "Circuitos básicos"
+quest.D0E0000000000003.quest_desc: [
+	"Los circuitos de control básicos se utilizan en muchas máquinas y componentes."
+]
+task.D0F0000000000003.title: "Fabrica 4 circuitos de control básicos"
+
+quest.D0E0000000000004.title: "Enriquecer minerales"
+quest.D0E0000000000004.quest_desc: [
+	"La Enrichment Chamber procesa minerales con más eficiencia que un horno normal."
+	"Es un buen siguiente paso para mejorar el procesamiento de materiales."
+]
+task.D0F0000000000004.title: "Construye una Enrichment Chamber"
+
+quest.D0E0000000000005.title: "Triturar materiales"
+quest.D0E0000000000005.quest_desc: [
+	"El Crusher tritura minerales y otros materiales para poder procesarlos más."
+]
+task.D0F0000000000005.title: "Construye un Crusher"
+
+quest.D0E0000000000006.title: "Fundición eléctrica"
+quest.D0E0000000000006.quest_desc: [
+	"El Energized Smelter usa energía para fundir materiales y puede incorporarse a una línea de producción."
+]
+task.D0F0000000000006.title: "Construye un Energized Smelter"
+
+quest.D0E0000000000007.title: "Separar gases"
+quest.D0E0000000000007.quest_desc: [
+	"El Electrolytic Separator separa fluidos en sus componentes."
+	"Los gases obtenidos se utilizan en otras recetas de Mekanism."
+]
+task.D0F0000000000007.title: "Construye un Electrolytic Separator"
+
+quest.D0E0000000000008.title: "Almacenar productos químicos"
+quest.D0E0000000000008.quest_desc: [
+	"Los Chemical Tanks almacenan gases y otras sustancias para tus máquinas."
+]
+task.D0F0000000000008.title: "Construye un Basic Chemical Tank"
+
+quest.D0E0000000000009.title: "El Steel Casing"
+quest.D0E0000000000009.quest_desc: [
+	"El Steel Casing es un componente central de las máquinas avanzadas de Mekanism."
+	"Con él, tu taller empieza a convertirse en una instalación de verdad."
+]
+task.D0F0000000000009.title: "Construye un Steel Casing"
+
+quest.D0E000000000000A.title: "Procesar madera"
+quest.D0E000000000000A.quest_desc: [
+	"La Precision Sawmill procesa madera con eficiencia y proporciona materiales adicionales."
+]
+task.D0F000000000000A.title: "Construye una Precision Sawmill"
+
+quest.D0E000000000000B.title: "Alzar el vuelo"
+quest.D0E000000000000B.quest_desc: [
+	"Un Jetpack facilita los desplazamientos y te ayuda a superar obstáculos."
+	"Comprueba su carga antes del primer vuelo."
+]
+task.D0F000000000000B.title: "Fabrica un Jetpack"
+
+quest.D0E000000000000C.title: "Un atajo entre verdes"
+quest.D0E000000000000C.quest_desc: [
+	"Los Teleporters conectan lugares distantes sin tener que recorrer el camino."
+	"Al activarse la máquina, una línea verde atraviesa la sala por un instante."
+]
+task.D0F000000000000C.title: "Construye un Teleporter"

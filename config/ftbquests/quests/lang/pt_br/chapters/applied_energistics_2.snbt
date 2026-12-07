@@ -1,0 +1,81 @@
+quest.A2E0000000000001.title: "Quartzo Certus"
+quest.A2E0000000000001.quest_desc: [
+	"O Quartzo Certus é um dos primeiros materiais de uma rede digital de armazenamento."
+	"Os cristais têm um brilho frio, mas um deles reflete um leve tom esverdeado."
+]
+task.A2F0000000000001.title: "Colete 4 cristais de Quartzo Certus"
+
+quest.A2E0000000000002.title: "Criando Fluix"
+quest.A2E0000000000002.quest_desc: [
+	"Combine os cristais certos para criar Fluix, um material essencial para a rede."
+	"A Verdant Flame pisca quando os primeiros cristais se unem."
+]
+task.A2F0000000000002.title: "Colete 4 cristais Fluix"
+
+quest.A2E0000000000003.title: "Carregando cristais"
+quest.A2E0000000000003.quest_desc: [
+	"O Charger fornece energia aos cristais e os prepara para as próximas etapas de processamento."
+]
+task.A2F0000000000003.title: "Construa um Charger"
+
+quest.A2E0000000000004.title: "Prensando processadores"
+quest.A2E0000000000004.quest_desc: [
+	"O Inscriber prensa padrões precisos nos componentes usados para fabricar processadores."
+]
+task.A2F0000000000004.title: "Construa um Inscriber"
+
+quest.A2E0000000000005.title: "Três tipos de processador"
+quest.A2E0000000000005.quest_desc: [
+	"Os processadores de lógica, cálculo e engenharia são a base para dispositivos mais avançados."
+	"Com os três em mãos, a rede começa a tomar forma."
+]
+task.A2F0000000000005.title: "Fabrique um processador de lógica"
+task.A2F0000000000006.title: "Fabrique um processador de cálculo"
+task.A2F0000000000007.title: "Fabrique um processador de engenharia"
+
+quest.A2E0000000000006.title: "Energia para a rede"
+quest.A2E0000000000006.quest_desc: [
+	"O Energy Acceptor conecta a rede a uma fonte de energia."
+	"Sem energia, até os melhores planos continuam sendo apenas esboços."
+]
+task.A2F0000000000008.title: "Construa um Energy Acceptor"
+
+quest.A2E0000000000007.title: "Armazenamento em rede"
+quest.A2E0000000000007.quest_desc: [
+	"O Drive guarda as células de armazenamento e mantém o conteúdo organizado."
+]
+task.A2F0000000000009.title: "Construa um Drive"
+
+quest.A2E0000000000008.title: "A primeira célula de armazenamento"
+quest.A2E0000000000008.quest_desc: [
+	"Uma célula de 1k é um começo modesto. Você pode aumentar a capacidade mais tarde."
+	"Os Viajantes também começaram a jornada com pouco mais que um mapa."
+]
+task.A2F000000000000A.title: "Construa uma célula de armazenamento de 1k"
+
+quest.A2E0000000000009.title: "Armazenamento e fabricação"
+quest.A2E0000000000009.quest_desc: [
+	"O Crafting Terminal combina o acesso ao armazenamento com uma grade de fabricação."
+]
+task.A2F000000000000B.title: "Construa um Crafting Terminal"
+
+quest.A2E000000000000A.title: "Fabricação automatizada"
+quest.A2E000000000000A.quest_desc: [
+	"O Pattern Encoding Terminal cria padrões que o Molecular Assembler pode seguir."
+	"Agora a rede pode cuidar das receitas mais comuns."
+]
+task.A2F000000000000C.title: "Construa um Pattern Encoding Terminal"
+task.A2F000000000000D.title: "Construa um Molecular Assembler"
+
+quest.A2E000000000000B.title: "Acesso sem fio"
+quest.A2E000000000000B.quest_desc: [
+	"O Wireless Terminal permite acessar a rede sem precisar ficar ao lado de um cabo."
+]
+task.A2F000000000000E.title: "Construa um Wireless Terminal"
+
+quest.A2E000000000000C.title: "Conexão a distância"
+quest.A2E000000000000C.quest_desc: [
+	"Quantum Links conectam partes distantes de uma rede."
+	"Por um instante, uma linha de luz verde percorre o caminho entre os dispositivos."
+]
+task.A2F000000000000F.title: "Construa um Quantum Link"

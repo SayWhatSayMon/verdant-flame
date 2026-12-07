@@ -1,0 +1,76 @@
+quest.B1E0000000000001.title: "El Controller"
+quest.B1E0000000000001.quest_desc: [
+	"El Controller es el componente central de una red de Refined Storage."
+	"Desde aquí se gestionan los dispositivos conectados."
+]
+task.B1F0000000000001.title: "Construye un Controller"
+
+quest.B1E0000000000002.title: "Cables de red"
+quest.B1E0000000000002.quest_desc: [
+	"Los cables conectan los dispositivos y amplían la red."
+]
+task.B1F0000000000002.title: "Fabrica 8 cables"
+
+quest.B1E0000000000003.title: "Acceder al almacén"
+quest.B1E0000000000003.quest_desc: [
+	"Un Grid muestra el contenido de la red y permite acceder a los objetos almacenados."
+]
+task.B1F0000000000003.title: "Construye un Grid"
+
+quest.B1E0000000000004.title: "La primera pieza de almacenamiento"
+quest.B1E0000000000004.quest_desc: [
+	"Una pieza de almacenamiento de 1k ofrece espacio para los primeros objetos de la red."
+]
+task.B1F0000000000004.title: "Fabrica una pieza de almacenamiento de 1k"
+
+quest.B1E0000000000005.title: "Organizar el almacenamiento"
+quest.B1E0000000000005.quest_desc: [
+	"El Disk Drive contiene discos y hace que su contenido esté disponible en la red."
+]
+task.B1F0000000000005.title: "Construye un Disk Drive"
+
+quest.B1E0000000000006.title: "Importar objetos"
+quest.B1E0000000000006.quest_desc: [
+	"El Importer transfiere objetos desde inventarios cercanos a la red."
+]
+task.B1F0000000000006.title: "Construye un Importer"
+
+quest.B1E0000000000007.title: "Exportar objetos"
+quest.B1E0000000000007.quest_desc: [
+	"El Exporter mueve objetos seleccionados de la red a otros inventarios."
+]
+task.B1F0000000000007.title: "Construye un Exporter"
+
+quest.B1E0000000000008.title: "Almacenar y fabricar"
+quest.B1E0000000000008.quest_desc: [
+	"El Crafting Grid combina el acceso al almacén con una cuadrícula de fabricación."
+	"Resulta útil cuando empiezan a acumularse los cofres."
+]
+task.B1F0000000000008.title: "Construye un Crafting Grid"
+
+quest.B1E0000000000009.title: "Patrones de fabricación"
+quest.B1E0000000000009.quest_desc: [
+	"Los Patterns guardan recetas que la red puede utilizar para fabricar objetos automáticamente."
+]
+task.B1F0000000000009.title: "Fabrica un Pattern"
+
+quest.B1E000000000000A.title: "Fabricación automática"
+quest.B1E000000000000A.quest_desc: [
+	"El Autocrafter sigue los Patterns guardados para fabricar objetos en la red."
+	"Asegúrate de que tenga disponibles los materiales necesarios."
+]
+task.B1F000000000000A.title: "Construye un Autocrafter"
+
+quest.B1E000000000000B.title: "Acceso inalámbrico"
+quest.B1E000000000000B.quest_desc: [
+	"El Wireless Grid te permite acceder al almacén cuando estás lejos de la red."
+]
+task.B1F000000000000B.title: "Construye un Wireless Grid"
+
+quest.B1E000000000000C.title: "Conectar redes"
+quest.B1E000000000000C.quest_desc: [
+	"Los Network Transmitters y Receivers conectan redes separadas a grandes distancias."
+	"Por un instante, un hilo de luz verde dibuja la nueva conexión."
+]
+task.B1F000000000000C.title: "Construye un Network Transmitter"
+task.B1F000000000000D.title: "Construye un Network Receiver"

@@ -1,0 +1,80 @@
+quest.2F827F54E8E3809F.title: "A estrada para o norte"
+quest.2F827F54E8E3809F.quest_desc: [
+	"Os Viajantes seguem a marca no mapa. A floresta fica mais fechada e a neve, mais profunda. Até as pequenas fogueiras pelo caminho queimam com um verde antinatural."
+	"Uma nova linha parece surgir no mapa. Pode ser uma antiga rota comercial ou algo completamente diferente."
+	"Fabrique um mapa e marque o caminho para o norte. É fácil se perder em terras desconhecidas."
+]
+
+quest.4D4D55A311093614.title: "Olhos na geada"
+quest.4D4D55A311093614.quest_desc: [
+	"Torres escuras se erguem no horizonte acima das copas das árvores, quase invisíveis a olho nu."
+	"Os Viajantes avistam pontos de luz estranhos nas torres. Eles não se movem como tochas; parecem algo à espera."
+	"Uma luneta pode ajudar a observar melhor."
+]
+
+quest.62097A97D77D63AF.title: "Viajar preparados"
+quest.62097A97D77D63AF.quest_desc: [
+	"A floresta já não está silenciosa. Madeira estala ao longe, e sombras se movem entre as árvores. Os Viajantes não sabem se estão sendo observados."
+	"Eles decidem se preparar para qualquer problema. Uma região desconhecida não é lugar para depender da sorte."
+	"Fabrique um escudo. Não é preciso vencer todas as lutas se você aguentar o primeiro golpe."
+]
+
+quest.3A6548BEC2C8CB9A.title: "Provisões para o caminho"
+quest.3A6548BEC2C8CB9A.quest_desc: [
+	"A trilha continua para o norte. As noites ficam mais longas e os acampamentos abandonados estão cada vez mais distantes."
+	"Os Viajantes recolhem comida e preparam provisões. O próximo povoado pode estar mais longe do que o mapa indica."
+	"Prepare um pouco de comida para a jornada."
+]
+
+quest.057A66FE192A5337.title: "Cobre sob a neve"
+quest.057A66FE192A5337.quest_desc: [
+	"Pela luneta, os Viajantes avistam algo estranho: um brilho verde fraco na encosta de uma montanha onde não há fogo."
+	"O caminho atravessa um terreno rochoso. Nas pedras, eles encontram cobre e marcas finas que quase parecem escrita."
+	"Reúna cobre. Talvez ele sirva para mais do que algumas ferramentas novas."
+]
+
+quest.322D989419616538.title: "Ferro para a jornada"
+quest.322D989419616538.quest_desc: [
+	"Quanto mais avançam, mais claro fica que os Viajantes não estão sozinhos na floresta. Pegadas desaparecem da neve mesmo sem vento."
+	"As antigas histórias sobre criaturas da mata já não parecem tão absurdas."
+	"Uma armadura melhor pode ser útil. É bom estar preparado para o que vem pela frente."
+]
+
+quest.57C5C2ACD5C917B0.title: "O fragmento na rocha"
+quest.57C5C2ACD5C917B0.quest_desc: [
+	"Na encosta da montanha, os Viajantes encontram uma caverna escondida, repleta de cristais violetas. Alguns estão presos à pedra; outros parecem flutuar."
+	"Quando um deles toca um fragmento, uma chama verde percorre a caverna. Desta vez, ela não é fria. Parece responder ao cristal."
+	"Eles levam alguns fragmentos. Talvez contenham uma pista sobre o mistério deste mundo."
+	"Reúna fragmentos de ametista. Eles podem ser mais importantes do que parecem."
+]
+
+quest.2FA5A7D95FB0C55B.title: "O ritmo do mundo"
+quest.2FA5A7D95FB0C55B.quest_desc: [
+	"Os cristais iluminam o mapa antigo com uma luz fraca. Novas linhas aparecem entre as estradas marcadas e formam um círculo que vai muito além desta região."
+	"No verso do mapa, os Viajantes encontram uma inscrição:"
+	"**Quando o último verde se apagar, as fronteiras cairão. Quando soar a última hora, não haverá amanhã.**"
+	"Ao lado há o desenho de um relógio. Os Viajantes começam a desconfiar que o tempo importa mais do que gostariam."
+	"Fabrique um relógio. Eles precisam descobrir quanto tempo resta."
+]
+
+quest.221F41C6CA6757AC.title: "Antes do último sino"
+quest.221F41C6CA6757AC.quest_desc: [
+	"Os Viajantes juntam o mapa, os cristais e a inscrição. Por fim, reconhecem o padrão por trás do fogo verde."
+	"Não é uma chama comum. É um selo que arde pelo mundo para manter algo preso sob a superfície."
+	"Registros antigos falam de vários mundos unidos por uma única chama. O selo está enfraquecendo. Se ela se apagar, esses mundos vão se separar."
+	"Talvez exista uma forma de impedir isso, mas os registros dão apenas uma pista sobre o momento:"
+	"**Antes da véspera de Natal, a chama original precisa ser acesa novamente.**"
+	"Eles ainda não sabem como fazer isso. O mapa aponta para um novo lugar ao norte, onde começa a próxima trilha."
+	"A jornada está longe de terminar."
+	"**Fim do capítulo II**"
+]
+
+task.29865BFFECC39A6F.title: "Fabrique um mapa"
+task.773ED7240A2238F3.title: "Fabrique uma luneta"
+task.5D09F2BEECC16E60.title: "Fabrique um escudo"
+task.3243CC22A25AACF2.title: "Prepare 8 batatas assadas"
+task.3BC856924A9BA297.title: "Reúna 8 lingotes de cobre"
+task.24BD96A55FCB0BDB.title: "Fabrique um peitoral de ferro"
+task.5A36DC351117F4E8.title: "Reúna 4 fragmentos de ametista"
+task.4E8CA76648C6F00A.title: "Fabrique um relógio"
+task.37A1C35F18D230A7.title: "Continue a jornada"

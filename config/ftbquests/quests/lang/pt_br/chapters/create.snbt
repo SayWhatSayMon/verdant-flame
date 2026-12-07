@@ -1,0 +1,75 @@
+quest.C2E0000000000001.title: "Liga de andesito"
+quest.C2E0000000000001.quest_desc: [
+	"A liga de andesito é um material básico para muitas máquinas de Create."
+	"Com ela começa a construção da sua oficina."
+]
+task.C2F0000000000001.title: "Fabrique 4 ligas de andesito"
+
+quest.C2E0000000000002.title: "Transmitindo rotação"
+quest.C2E0000000000002.quest_desc: [
+	"Eixos transmitem rotação entre os componentes das suas máquinas."
+]
+task.C2F0000000000002.title: "Fabrique 8 eixos"
+
+quest.C2E0000000000003.title: "Engrenagens em ação"
+quest.C2E0000000000003.quest_desc: [
+	"Uma engrenagem grande ajuda a direcionar o movimento em um mecanismo."
+]
+task.C2F0000000000003.title: "Fabrique uma engrenagem grande"
+
+quest.C2E0000000000004.title: "Prensa mecânica"
+quest.C2E0000000000004.quest_desc: [
+	"A prensa mecânica processa materiais com uma força constante."
+]
+task.C2F0000000000004.title: "Construa uma prensa mecânica"
+
+quest.C2E0000000000005.title: "A Basin"
+quest.C2E0000000000005.quest_desc: [
+	"A Basin guarda ingredientes e os prepara para outras etapas de processamento."
+]
+task.C2F0000000000005.title: "Construa uma Basin"
+
+quest.C2E0000000000006.title: "Misturador mecânico"
+quest.C2E0000000000006.quest_desc: [
+	"O misturador mecânico combina ingredientes em uma Basin e permite criar novas receitas."
+]
+task.C2F0000000000006.title: "Construa um misturador mecânico"
+
+quest.C2E0000000000007.title: "O Deployer"
+quest.C2E0000000000007.quest_desc: [
+	"Com ferramentas intercambiáveis, o Deployer pode executar ações específicas automaticamente."
+]
+task.C2F0000000000007.title: "Construa um Deployer"
+
+quest.C2E0000000000008.title: "Aproveitando o fluxo de ar"
+quest.C2E0000000000008.quest_desc: [
+	"O Encased Fan cria um fluxo de ar que pode mover itens e auxiliar em diferentes processos."
+	"A Verdant Flame se inclina com a brisa: um sinal raro de que tudo está funcionando."
+]
+task.C2F0000000000008.title: "Construa um Encased Fan"
+
+quest.C2E0000000000009.title: "Broca mecânica"
+quest.C2E0000000000009.quest_desc: [
+	"A broca mecânica cuida da mineração e pode fazer parte de uma estrutura maior."
+]
+task.C2F0000000000009.title: "Construa uma broca mecânica"
+
+quest.C2E000000000000A.title: "Serra mecânica"
+quest.C2E000000000000A.quest_desc: [
+	"A serra mecânica processa madeira e pode ser integrada a um sistema automatizado."
+]
+task.C2F000000000000A.title: "Construa uma serra mecânica"
+
+quest.C2E000000000000B.title: "Montando receitas"
+quest.C2E000000000000B.quest_desc: [
+	"Mechanical Crafters combinam etapas individuais para completar uma receita."
+	"Conecte vários Crafters para automatizar itens mais complexos."
+]
+task.C2F000000000000B.title: "Construa um Mechanical Crafter"
+
+quest.C2E000000000000C.title: "Colocando projetos em prática"
+quest.C2E000000000000C.quest_desc: [
+	"O Schematicannon constrói estruturas a partir de um projeto salvo."
+	"Quem sabe ele consiga até traçar o estranho círculo verde no mapa antigo."
+]
+task.C2F000000000000C.title: "Construa um Schematicannon"

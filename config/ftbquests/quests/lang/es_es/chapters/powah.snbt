@@ -1,0 +1,65 @@
+quest.B0E0000000000001.title: "Pasta dieléctrica"
+quest.B0E0000000000001.quest_desc: [
+	"La pasta dieléctrica se utiliza para fabricar carcasas y componentes de Powah."
+	"Es el primer paso para crear tu propio suministro de energía."
+]
+task.B0F0000000000001.title: "Fabrica 8 pastas dieléctricas"
+
+quest.B0E0000000000002.title: "Dielectric Casings"
+quest.B0E0000000000002.quest_desc: [
+	"Los Dielectric Casings son la base de muchos dispositivos de Powah."
+]
+task.B0F0000000000002.title: "Fabrica 4 Dielectric Casings"
+
+quest.B0E0000000000003.title: "El Energizing Orb"
+quest.B0E0000000000003.quest_desc: [
+	"El Energizing Orb combina materiales seleccionados para crear componentes de Powah."
+	"Su luz recuerda al resplandor verde que acompaña a los Viajeros."
+]
+task.B0F0000000000003.title: "Construye un Energizing Orb"
+
+quest.B0E0000000000004.title: "Cables de energía"
+quest.B0E0000000000004.quest_desc: [
+	"Los Starter Energy Cables conectan los dispositivos a tu suministro de energía."
+]
+task.B0F0000000000004.title: "Fabrica 4 Starter Energy Cables"
+
+quest.B0E0000000000005.title: "Almacenar energía"
+quest.B0E0000000000005.quest_desc: [
+	"La Starter Energy Cell almacena energía y la suministra cuando hace falta."
+]
+task.B0F0000000000005.title: "Fabrica una Starter Energy Cell"
+
+quest.B0E0000000000006.title: "Convertir calor en energía"
+quest.B0E0000000000006.quest_desc: [
+	"El Starter Thermo Generator convierte el calor en energía."
+	"Proporciónale una fuente de calor adecuada para mantenerlo en funcionamiento."
+]
+task.B0F0000000000006.title: "Fabrica un Starter Thermo Generator"
+
+quest.B0E0000000000007.title: "Energía solar"
+quest.B0E0000000000007.quest_desc: [
+	"El Starter Solar Panel genera energía a partir de la luz solar durante el día."
+]
+task.B0F0000000000007.title: "Fabrica un Starter Solar Panel"
+
+quest.B0E0000000000008.title: "El Starter Reactor"
+quest.B0E0000000000008.quest_desc: [
+	"El Starter Reactor proporciona una fuente de energía compacta para tu instalación."
+	"Comprueba sus requisitos antes de ponerlo en funcionamiento."
+]
+task.B0F0000000000008.title: "Fabrica un Starter Reactor"
+
+quest.B0E0000000000009.title: "Cristal Blazing"
+quest.B0E0000000000009.quest_desc: [
+	"Los cristales Blazing se utilizan para fabricar componentes de Powah más potentes."
+	"Bajo su luz, la Llama Verdante brilla brevemente con más intensidad."
+]
+task.B0F0000000000009.title: "Reúne un cristal Blazing"
+
+quest.B0E000000000000A.title: "Cristal Nitro"
+quest.B0E000000000000A.quest_desc: [
+	"El cristal Nitro es uno de los materiales avanzados de Powah."
+	"Con él, tendrás más cerca un suministro de energía más potente."
+]
+task.B0F000000000000A.title: "Reúne un cristal Nitro"

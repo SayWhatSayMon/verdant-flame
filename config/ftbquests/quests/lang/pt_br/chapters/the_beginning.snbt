@@ -1,0 +1,87 @@
+quest.4946579A289C0627.title: "Um caminho pela neve"
+quest.4946579A289C0627.quest_desc: [
+	"O vento traz o cheiro de resina de pinheiro e terra fria pelas colinas. Dois Viajantes estão na estrada há muito tempo. Seus mapas acabam aqui e os suprimentos estão no fim, mas uma estranha luz verde os atrai para o norte."
+	"Talvez este não seja um lugar para chegar. Talvez seja um lugar para recomeçar."
+	"**Capítulo I - O começo de uma jornada**"
+]
+
+quest.05BD081E7F57B033.title: "Acampamento para a noite"
+quest.05BD081E7F57B033.quest_desc: [
+	"O anoitecer chega cedo. Os Viajantes precisam de um lugar para abrir os mapas e passar a primeira noite."
+	"Reúna madeira e fabrique uma bancada de trabalho. É um começo simples, mas toda jornada longa precisa de um lugar seguro para trabalhar."
+]
+
+quest.19397C8DA319E04D.title: "Tábuas, planos e possibilidades"
+quest.19397C8DA319E04D.quest_desc: [
+	"Algumas tábuas transformam a bancada em uma oficina de verdade. Os Viajantes anotam que madeira não serve apenas como combustível: também oferece abrigo, ferramentas e a promessa de um amanhã."
+	"Reúna uma pequena quantidade de tábuas de carvalho."
+]
+
+quest.1A2A182F044FBB44.title: "Provisões para dois"
+quest.1A2A182F044FBB44.quest_desc: [
+	"Os suprimentos estão acabando. Os Viajantes recolhem plantas comestíveis pelo caminho e planejam cultivar uma pequena horta."
+	"Garanta algumas refeições de origem vegetal. Cada uma conta quando o próximo destino é desconhecido."
+]
+
+quest.1E4C74AA0C5102F3.title: "O que se esconde na pedra"
+quest.1E4C74AA0C5102F3.quest_desc: [
+	"Algo metálico brilha entre as pedras comuns. Os Viajantes percebem que vão precisar de ferramentas melhores para descobrir os segredos deste lugar."
+	"Encontre ferro e funda-o para obter lingotes."
+]
+
+quest.278F8FE4263C984A.title: "Mais fundo"
+quest.278F8FE4263C984A.quest_desc: [
+	"No pé da colina, uma área de pedra exposta oferece uma passagem para baixo da terra. Lá embaixo podem estar minérios, carvão e talvez respostas sobre o brilho verde."
+	"Minere pedra e reúna materiais para ferramentas melhores."
+]
+
+quest.3375F1BCD0C7F308.title: "Um fogo que permanece"
+quest.3375F1BCD0C7F308.quest_desc: [
+	"A noite ao ar livre é longa. Com uma fornalha, os Viajantes podem fundir minérios, assar pedra e aquecer o acampamento."
+	"Fabrique uma fornalha e reúna carvão ou carvão vegetal para usar como combustível."
+]
+
+quest.748E4176ABAB4399.title: "Não sair desarmado"
+quest.748E4176ABAB4399.quest_desc: [
+	"Algo estala no meio da vegetação. Os Viajantes não sabem o que está esperando ali. Uma espada de pedra não é arma de herói, mas é melhor do que ficar de mãos vazias."
+	"Fabrique uma espada de pedra. As outras ferramentas também vão facilitar a partida."
+]
+
+quest.72271C669D9A2B2A.title: "Um teto sobre a cabeça"
+quest.72271C669D9A2B2A.quest_desc: [
+	"O primeiro abrigo mal passa de uma cabana, mas até uma parede já protege do vento."
+	"Construa um lugar seguro para dormir. Os Viajantes querem seguir caminho durante o dia."
+]
+
+quest.5723EF8ACCFB59BF.title: "Uma luz na escuridão"
+quest.5723EF8ACCFB59BF.quest_desc: [
+	"Ao acender a fornalha, uma faísca verde brilha por um instante entre as brasas. Um dos Viajantes jura ter ouvido uma voz."
+	"Talvez fosse só o fogo. Talvez exista algo aqui mais antigo que a jornada deles."
+]
+
+quest.75AFA8D53B69726F.title: "Sementes para o amanhã"
+quest.75AFA8D53B69726F.quest_desc: [
+	"Uma horta é uma promessa: o que se planta hoje pode ser colhido amanhã. Os Viajantes não querem depender para sempre do que encontram pelo caminho."
+	"Reúna sementes e comece uma pequena plantação."
+]
+
+quest.538F6CA030C21875.title: "O chamado da luz verde"
+quest.538F6CA030C21875.quest_desc: [
+	"Pela manhã, os Viajantes encontram uma nova marca no mapa. Ela não estava lá ontem: um círculo de linhas verdes onde a floresta é mais densa."
+	"Eles arrumam os suprimentos. O primeiro acampamento fica para trás; a floresta está à frente."
+	"**Fim do prólogo**"
+	"A verdadeira jornada começa agora."
+]
+
+task.292893B85CCB4837.title: "Boas-vindas"
+task.5494CE9CBEA3E053.title: "Fabrique uma bancada de trabalho"
+task.60DB716673BF7B87.title: "Reúna 16 tábuas de carvalho"
+task.6AC5746769C98F04.title: "Fabrique uma espada de pedra"
+task.06231E6DCBA0FEC4.title: "Fabrique um baú"
+task.22C8953772A35E31.title: "Reúna 16 pedregulhos"
+task.34002B9681DB51BF.title: "Fabrique uma fornalha"
+task.7E4DFCD5A1A23851.title: "Prepare 8 pães"
+task.2FE15B358453B60B.title: "Acenda a lanterna"
+task.0E87625B84968AB1.title: "Reúna 8 sementes de trigo"
+task.3DC002033122105F.title: "Consiga 3 lingotes de ferro"
+task.09FD86C1BE38C404.title: "Comece a jornada"
