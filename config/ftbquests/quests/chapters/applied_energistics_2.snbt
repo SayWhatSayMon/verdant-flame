@@ -10,15 +10,7 @@
 		id: "ftbquests:custom_icon"
 	}
 	id: "07210DDF872160BA"
-	images: [{
-		height: 3.0d
-		id: "319A6FC1037CC758"
-		image: "atm:textures/questpics/ae2.png"
-		rotation: 0.0d
-		width: 9.27d
-		x: 7.0d
-		y: -3.5d
-	}]
+	images: [ ]
 	order_index: 1
 	progression_mode: "flexible"
 	quest_links: [ ]
@@ -369,7 +361,6 @@
 		}
 		{
 			dependencies: [
-				"40A7CC56DACC2623"
 				"2F16B6A173525277"
 			]
 			id: "4E8A05C3BFA80540"
@@ -506,7 +497,6 @@
 		{
 			dependencies: [
 				"22C4318523A43B49"
-				"1076BC82EECB73F5"
 			]
 			id: "6431A384DDFBF439"
 			rewards: [{
@@ -547,7 +537,6 @@
 		}
 		{
 			dependencies: [
-				"64CCF1FB42AA41CE"
 				"2FB231069D2E4E77"
 			]
 			id: "3B42CCC19D23EC6D"
@@ -574,7 +563,6 @@
 		}
 		{
 			dependencies: [
-				"066F1BBF3D0863C5"
 				"3B42CCC19D23EC6D"
 			]
 			id: "219932CB19258C16"
@@ -601,7 +589,6 @@
 		}
 		{
 			dependencies: [
-				"076237ECA6D5DE58"
 				"219932CB19258C16"
 			]
 			id: "523853C1C4E688BA"
@@ -628,7 +615,6 @@
 		}
 		{
 			dependencies: [
-				"32FFC36DEEA7792D"
 				"523853C1C4E688BA"
 			]
 			id: "5F56892CD904C40F"
@@ -655,7 +641,6 @@
 		}
 		{
 			dependencies: [
-				"2C4616CD2EBB58C6"
 				"5F56892CD904C40F"
 			]
 			id: "460A8F17F3ED6CAF"
@@ -1337,7 +1322,6 @@
 			y: -3.5d
 		}
 		{
-			dependencies: ["40A7CC56DACC2623"]
 			id: "01F3F0C25BA72BDA"
 			rewards: [
 				{
@@ -1537,7 +1521,6 @@
 		}
 		{
 			dependencies: [
-				"066F1BBF3D0863C5"
 				"5C22E3103544B120"
 			]
 			id: "03E6FA4DCB71162E"

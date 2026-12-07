@@ -8,170 +8,7 @@
 		id: "mekanism:ultimate_induction_provider"
 	}
 	id: "0A093D8C4429B627"
-	images: [
-		{
-			height: 2.0d
-			id: "6133505816633EAA"
-			image: "atm:textures/questpics/mek/mek_title_reactor.png"
-			rotation: 0.0d
-			width: 11.0d
-			x: 11.5d
-			y: 4.5d
-		}
-		{
-			height: 1.0d
-			id: "00C8F80ED0117239"
-			image: "atm:textures/questpics/mek/mek_title_qio.png"
-			rotation: 0.0d
-			width: 1.5d
-			x: 15.5d
-			y: 1.0d
-		}
-		{
-			height: 1.0d
-			id: "7C7882702EF8DE4B"
-			image: "atm:textures/questpics/mek/mek_title_matrix.png"
-			rotation: 0.0d
-			width: 6.0d
-			x: 7.5d
-			y: 1.0d
-		}
-		{
-			height: 1.5d
-			id: "4DC1654C4B327A1B"
-			image: "atm:textures/questpics/mek/mek_title_fission.png"
-			rotation: 0.0d
-			width: 9.0d
-			x: 11.5d
-			y: -5.0d
-		}
-		{
-			height: 1.0d
-			id: "46C1B633AB6297CF"
-			image: "atm:textures/questpics/mek/mek_title_turbine.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 7.0d
-			y: -10.5d
-		}
-		{
-			height: 1.0d
-			id: "08CEE753D4C71E26"
-			image: "atm:textures/questpics/mek/mek_title_boiler.png"
-			rotation: 0.0d
-			width: 7.0d
-			x: 16.5d
-			y: -10.5d
-		}
-		{
-			height: 2.0d
-			id: "00847FBCDE92C71E"
-			image: "atm:textures/questpics/mek/mek_title_sps.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 11.5d
-			y: -14.5d
-		}
-		{
-			height: 1.0d
-			id: "0B51485ADCDBE435"
-			image: "atm:textures/questpics/mek/mek_title_fusion.png"
-			rotation: 0.0d
-			width: 7.0d
-			x: 18.5d
-			y: -15.0d
-		}
-		{
-			height: 1.0d
-			id: "11CCDDE3059E1C86"
-			image: "atm:textures/questpics/mek/mek_title_module.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 2.5d
-			y: -15.0d
-		}
-		{
-			height: 1.0d
-			id: "55A8B182115348F6"
-			image: "atm:textures/questpics/mek/mek_title_suit.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 9.0d
-			y: -21.5d
-		}
-		{
-			height: 3.5d
-			id: "0B8E3A0AF148E086"
-			image: "atm:textures/questpics/mek/mek_fission4.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 6.0d
-			y: -7.0d
-		}
-		{
-			height: 4.0d
-			id: "45175EFA2A69C86D"
-			image: "atm:textures/questpics/mek/mek_turbine7.png"
-			rotation: 0.0d
-			width: 3.5d
-			x: 3.0d
-			y: -12.5d
-		}
-		{
-			height: 3.0d
-			id: "70EBE7A4A3C438CD"
-			image: "atm:textures/questpics/mek/mek_boiler4.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 17.0d
-			y: -7.0d
-		}
-		{
-			height: 3.0d
-			id: "6534EF7A91710D54"
-			image: "atm:textures/questpics/mek/mek_fusion5.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 19.0d
-			y: -13.0d
-		}
-		{
-			height: 4.0d
-			id: "54D24967100074A7"
-			image: "atm:textures/questpics/mek/mek_sps7.png"
-			rotation: 0.0d
-			width: 4.0d
-			x: 11.5d
-			y: -25.5d
-		}
-		{
-			height: 1.0d
-			id: "728CBF13E5DB6C4F"
-			image: "atm:textures/questpics/mek/mek_matrix4.png"
-			rotation: 0.0d
-			width: 1.0d
-			x: 5.0d
-			y: -1.5d
-		}
-		{
-			height: 1.0d
-			id: "1F68FF4E3039C5AE"
-			image: "atm:textures/questpics/mek/mek_qio.png"
-			rotation: 0.0d
-			width: 1.0d
-			x: 17.5d
-			y: -1.5d
-		}
-		{
-			height: 1.5d
-			id: "2B60D6F8316AC430"
-			image: "atm:textures/questpics/mek/mek_title_antimatter.png"
-			rotation: 0.0d
-			width: 7.0d
-			x: 11.5d
-			y: -23.0d
-		}
-	]
+	images: [ ]
 	order_index: 5
 	progression_mode: "flexible"
 	quest_links: [ ]
@@ -282,11 +119,8 @@
 				count: 16
 				id: "592C790CE030088D"
 				item: {
-					components: {
-						"ftbquests:missing_item": "alltheores:uranium_ingot"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "mekanism:ingot_uranium"
 				}
 				type: "item"
 			}]
@@ -313,10 +147,7 @@
 		}
 		{
 			icon: {
-				components: {
-					"ftbquests:missing_item": "alltheores:sulfur"
-				}
-				id: "ftbquests:missing_item"
+				id: "mekanism:dust_sulfur"
 			}
 			id: "078B69E9362A5496"
 			rewards: [
@@ -324,11 +155,8 @@
 					count: 16
 					id: "23FA8D2CB23719BE"
 					item: {
-						components: {
-							"ftbquests:missing_item": "alltheores:fluorite"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "mekanism:fluorite_gem"
 					}
 					type: "item"
 				}
@@ -336,11 +164,8 @@
 					count: 10
 					id: "2C2CE9D033F148F8"
 					item: {
-						components: {
-							"ftbquests:missing_item": "alltheores:sulfur"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "mekanism:dust_sulfur"
 					}
 					type: "item"
 				}
@@ -348,11 +173,8 @@
 					count: 16
 					id: "57461A801D5631A4"
 					item: {
-						components: {
-							"ftbquests:missing_item": "alltheores:uranium_ingot"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "mekanism:ingot_uranium"
 					}
 					type: "item"
 				}
@@ -367,7 +189,7 @@
 			tasks: [
 				{
 					id: "6A352964478AE499"
-					item: { components: { "ftbquests:missing_item": "alltheores:sulfur" }, count: 1, id: "ftbquests:missing_item" }
+					item: { count: 1, id: "mekanism:dust_sulfur" }
 					type: "item"
 				}
 				{
@@ -396,11 +218,8 @@
 				count: 15
 				id: "0309F3EDC5431D7C"
 				item: {
-					components: {
-						"ftbquests:missing_item": "alltheores:fluorite"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "mekanism:fluorite_gem"
 				}
 				type: "item"
 			}]
@@ -423,7 +242,7 @@
 				}
 				{
 					id: "41A5F4BEC3477FEF"
-					item: { components: { "ftbquests:missing_item": "alltheores:fluorite" }, count: 1, id: "ftbquests:missing_item" }
+					item: { count: 1, id: "mekanism:fluorite_gem" }
 					type: "item"
 				}
 			]
@@ -734,11 +553,8 @@
 					count: 16
 					id: "03CF08F17179AC69"
 					item: {
-						components: {
-							"ftbquests:missing_item": "alltheores:steel_ingot"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "mekanism:ingot_steel"
 					}
 					type: "item"
 				}
@@ -746,11 +562,8 @@
 					count: 4
 					id: "4175AC54AFE1DFCF"
 					item: {
-						components: {
-							"ftbquests:missing_item": "alltheores:osmium_ingot"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "mekanism:ingot_osmium"
 					}
 					type: "item"
 				}

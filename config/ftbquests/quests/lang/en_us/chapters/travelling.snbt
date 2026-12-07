@@ -1,93 +1,5 @@
 {
-	chapter.49604FB090D3DAA9.title: "Die Reise"
-	chapter.5811639201BF9D34.title: "Der Anfang"
-	chapter.49AECADBA9E79A3B.title: "Technik"
-	chapter_group.11CE3E69DC41AD02.title: "Main Story"
-	quest.05BD081E7F57B033.quest_desc: [
-		"Die Dämmerung kommt früh. Die Wanderer brauchen einen Ort, an dem sie ihre Karten ausbreiten und die erste Nacht überstehen können."
-		""
-		"Fälle ein paar Bäume und fertige einen Werktisch. Es ist nicht viel – aber jede große Reise beginnt mit einem sicheren Platz zum Arbeiten."
-	]
-	quest.05BD081E7F57B033.title: "Ein Lager für die Nacht"
-	quest.19397C8DA319E04D.quest_desc: [
-		"Ein paar Bretter verwandeln den Werktisch in eine richtige Werkstatt. Die Wanderer notieren: Holz ist nicht bloß Brennstoff – es ist Schutz, Werkzeug und ein Versprechen auf morgen."
-		""
-		"Stelle einen kleinen Vorrat an Eichenholzbrettern her."
-	]
-	quest.19397C8DA319E04D.title: "Bretter, Seile und Ideen"
-	quest.1A2A182F044FBB44.quest_desc: [
-		"Die Vorräte sind fast aufgebraucht. Die Wanderer beschließen, unterwegs essbare Pflanzen zu sammeln und einen kleinen Garten anzulegen."
-		""
-		"Lege einen Vorrat an pflanzlicher Nahrung an. Jede Mahlzeit zählt, wenn der nächste Wegpunkt unbekannt ist."
-	]
-	quest.1A2A182F044FBB44.title: "Proviant für zwei"
-	quest.1E4C74AA0C5102F3.quest_desc: [
-		"Zwischen gewöhnlichen Steinen blitzt etwas Metallisches auf. Die Wanderer erkennen: Ohne bessere Werkzeuge werden sie die Geheimnisse dieser Gegend nicht finden."
-		""
-		"Finde Eisen und schmelze es zu Barren."
-	]
-	quest.1E4C74AA0C5102F3.title: "Was im Gestein verborgen liegt"
-	quest.278F8FE4263C984A.quest_desc: [
-		"Am Fuß des Hügels entdecken sie freiliegenden Stein. In der Tiefe warten Erz, Kohle und vielleicht Antworten auf das grüne Leuchten."
-		""
-		"Baue Stein ab und sichere dir einen Vorrat für bessere Werkzeuge."
-	]
-	quest.278F8FE4263C984A.title: "Tiefer hinab"
-	quest.3375F1BCD0C7F308.quest_desc: [
-		"Die Nacht im Freien ist lang. Mit einem Ofen können die Wanderer Erze schmelzen, Stein brennen und Wärme in ihr Lager bringen."
-		""
-		"Fertige einen Ofen und sammle etwas Kohle oder Holzkohle als Brennstoff."
-	]
-	quest.3375F1BCD0C7F308.title: "Ein Feuer, das bleibt"
-	quest.4946579A289C0627.quest_desc: [
-		"Der Wind trägt den Geruch von Tannenharz und kalter Erde über die Hügel. Zwei Wanderer sind schon lange unterwegs. Ihre Karten enden hier, ihre Vorräte werden knapp – und doch zieht ein seltsames grünes Leuchten sie weiter nach Norden."
-		""
-		"Vielleicht ist dies kein Ort, an dem man ankommt. Vielleicht ist es ein Ort, an dem man neu beginnt."
-		""
-		"**Kapitel I – Der Anfang einer Reise**"
-	]
-	quest.4946579A289C0627.title: "Ein Weg durch den Schnee"
-	quest.538F6CA030C21875.quest_desc: [
-		"Am Morgen finden die Wanderer auf ihrer Karte eine neue Markierung. Sie war gestern noch nicht da: ein Kreis aus grünen Linien, dort, wo der Wald besonders dicht wird."
-		""
-		"Sie packen ihre Vorräte. Der erste Rastplatz liegt hinter ihnen – vor ihnen wartet der Wald."
-		""
-		"**Ende des Prologs**"
-		""
-		"Die eigentliche Reise beginnt erst jetzt."
-	]
-	quest.538F6CA030C21875.title: "Der Ruf des grünen Lichts"
-	quest.5723EF8ACCFB59BF.quest_desc: [
-		"Als sie den Ofen entzünden, flackert für einen Augenblick ein grüner Funke in der Glut. Einer der Wanderer schwört, eine Stimme gehört zu haben."
-		""
-		"Vielleicht war es nur das Feuer. Vielleicht beginnt hier etwas, das weit älter ist als ihre Reise."
-	]
-	quest.5723EF8ACCFB59BF.title: "Ein Licht in der Dunkelheit"
-	quest.72271C669D9A2B2A.quest_desc: [
-		"Der erste Unterschlupf ist kaum mehr als eine Hütte. Trotzdem fühlt sich der Wind hinter einer Wand schon weniger scharf an."
-		""
-		"Baue einen kleinen sicheren Schlafplatz. Die Wanderer wollen bei Tageslicht weiterziehen."
-	]
-	quest.72271C669D9A2B2A.title: "Ein Dach über dem Kopf"
-	quest.748E4176ABAB4399.quest_desc: [
-		"Im Unterholz knackt es. Die Wanderer wissen nicht, was dort lauert. Eine einfache Steinklinge ist kein Heldenschwert, aber besser als leere Hände."
-		""
-		"Fertige ein Steinschwert. Die übrigen Werkzeuge im Bündel sollen den Aufbruch erleichtern."
-	]
-	quest.748E4176ABAB4399.title: "Nicht wehrlos"
-	quest.75AFA8D53B69726F.quest_desc: [
-		"Ein Garten ist ein Versprechen: Wer heute sät, kann morgen ernten. Die Wanderer wollen nicht länger nur von Fundstücken leben."
-		""
-		"Sammle Samen und beginne mit einem kleinen Feld."
-	]
-	quest.75AFA8D53B69726F.title: "Samen für morgen"
-	task.292893B85CCB4837.title: "Welcome"
-
-
-
-	chapter.F5BA15754D7BB216.title: "Die Reise"
-
-	quest.2F827F54E8E3809F.title: "Die Straße nach Norden"
+    quest.2F827F54E8E3809F.title: "Die Straße nach Norden"
 	quest.2F827F54E8E3809F.quest_desc: [
 		"Die Wanderer folgen der Markierung auf ihrer Karte. Der Wald wird dichter, der Schnee tiefer. Seltsam ist nur, dass selbst die kleinen Feuerstellen am Wegesrand in einem unnatürlichen Grün brennen."
 		""
@@ -193,5 +105,4 @@
 	task.EC967231AE26C5B3.title: "Sammle 4 Amethystscherben"
 	task.4E8CA76648C6F00A.title: "Fertige eine Uhr"
 	task.FA11A085AF6C78B0.title: "Setze deine Reise fort"
-
 }
