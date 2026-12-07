@@ -1,0 +1,29 @@
+{
+	quest.C501000000000001.quest_desc: ["Os ancoradouros levam a três direções. Os viajantes encontram pistas de três lugares com registros diferentes."]
+	quest.C501000000000001.title: "Capítulo V - O Conhecimento dos Antigos"
+	quest.C502000000000001.quest_desc: ["No Plague Asylum permanecem mesas derrubadas e anotações abertas. **Item de história:** Diário do Pesquisador."]
+	quest.C502000000000001.title: "Os experimentos fracassados"
+	quest.C503000000000001.quest_desc: ["O Shiraz Palace contém mapas do céu e das montanhas. **Item de história:** Mapa Estelar."]
+	quest.C503000000000001.title: "Um mapa acima do céu"
+	quest.C504000000000001.quest_desc: ["Keep Kayra é o último refúgio dos guardiões. **Item de história:** Brasão dos Guardiões."]
+	quest.C504000000000001.title: "A fortaleza dos últimos guardiões"
+	quest.C505000000000001.quest_desc: ["O diário descreve experimentos com energia cristalina."]
+	quest.C505000000000001.title: "As consequências da pesquisa"
+	quest.C506000000000001.quest_desc: ["O Mapa Estelar também contém marcas de dragões."]
+	quest.C506000000000001.title: "Marcas de voo e caminhos antigos"
+	quest.C507000000000001.quest_desc: ["Os registros antigos falam de proximidade, observação e proteção mútua."]
+	quest.C507000000000001.title: "Guardiões compartilhados"
+	quest.C508000000000001.quest_desc: ["Diário e mapa mostram várias perturbações nos ancoradouros."]
+	quest.C508000000000001.title: "Um padrão de perturbações"
+	quest.C509000000000001.quest_desc: ["O Brasão confirma que os guardiões tentaram estabilizar os ancoradouros até o fim."]
+	quest.C509000000000001.title: "O caminho até a máquina"
+	task.C501000000000003.title: "Comece a busca pelo conhecimento antigo"
+	task.C502000000000004.title: "Explore o Plague Asylum"
+	task.C503000000000004.title: "Explore o Shiraz Palace"
+	task.C504000000000004.title: "Explore Keep Kayra"
+	task.C505000000000003.title: "Reúna notas do Diário do Pesquisador"
+	task.C506000000000003.title: "Compare o Mapa Estelar e as marcas"
+	task.C507000000000003.title: "Proteja os registros dos guardiões"
+	task.C508000000000003.title: "Una pesquisa e mapas antigos"
+	task.C509000000000003.title: "Encontre os rastros das máquinas antigas"
+}

@@ -1,0 +1,23 @@
+{
+	quest.C301000000000001.quest_desc: ["El mapa muestra un círculo cerrado al norte. Ningún camino conduce hacia él, pero las líneas antiguas dejan una senda clara."]
+	quest.C301000000000001.title: "Capítulo III - El monasterio olvidado"
+	quest.C302000000000001.quest_desc: ["El monasterio permanece abandonado sobre una colina. Sus muros no fueron destruidos, sino clausurados. En el patio interior los caminantes ven un emblema dividido bajo una llama verde."]
+	quest.C302000000000001.title: "Los muros de los guardianes"
+	quest.C303000000000001.quest_desc: ["Detrás de un atril caído yace un resto de libro. Las últimas páginas describen cristales, fuego y criaturas aladas. **Objeto de historia:** Fragmento de crónica I."]
+	quest.C303000000000001.title: "Fragmento de crónica I"
+	quest.C304000000000001.quest_desc: ["Cerca del tejado descansa un gran dragón. Observa a los caminantes, pero no ataca."]
+	quest.C304000000000001.title: "El observador silencioso"
+	quest.C305000000000001.quest_desc: ["Con el Book of Dragons, los caminantes pueden observar al dragón y registrar su especie y comportamiento."]
+	quest.C305000000000001.title: "El arte de observar"
+	quest.C306000000000001.quest_desc: ["Un emblema muestra un dragón que rodea a ninguna persona ni corona. La relación pudo haber sido voluntaria."]
+	quest.C306000000000001.title: "Entre territorio y confianza"
+	quest.C307000000000001.quest_desc: ["La crónica llama a la Llama Verdante el sello compartido. Varios lugares preservaron una parte. El dragón se marcha al retirarse los caminantes."]
+	quest.C307000000000001.title: "El viaje de los guardianes"
+	task.C301000000000003.title: "Continuar hacia el monasterio"
+	task.C302000000000003.title: "Explora el monasterio"
+	task.C303000000000004.title: "Asegura el Fragmento de crónica I"
+	task.C304000000000003.title: "Descubre el dragón junto al monasterio"
+	task.C305000000000004.title: "Observa al dragón con el Book of Dragons"
+	task.C306000000000003.title: "Compara el emblema y el dibujo del dragón"
+	task.C307000000000003.title: "Comienza el capítulo IV"
+}

@@ -1,0 +1,23 @@
+{
+	quest.C301000000000001.quest_desc: ["O mapa mostra um círculo fechado ao norte. Nenhuma estrada conduz até ele, mas as linhas antigas deixam um caminho claro."]
+	quest.C301000000000001.title: "Capítulo III - O Mosteiro Esquecido"
+	quest.C302000000000001.quest_desc: ["O mosteiro permanece abandonado sobre uma colina. Seus muros não foram destruídos, mas fechados. No pátio interior, os viajantes veem um brasão dividido sob uma chama verde."]
+	quest.C302000000000001.title: "Os muros dos guardiões"
+	quest.C303000000000001.quest_desc: ["Atrás de um atril tombado jaz um resto de livro. As últimas páginas descrevem cristais, fogo e criaturas aladas. **Item de história:** Fragmento da Crônica I."]
+	quest.C303000000000001.title: "Fragmento da Crônica I"
+	quest.C304000000000001.quest_desc: ["Perto do telhado descansa um grande dragão. Ele observa os viajantes, mas não ataca."]
+	quest.C304000000000001.title: "O observador silencioso"
+	quest.C305000000000001.quest_desc: ["Com o Book of Dragons, os viajantes podem observar o dragão e registrar sua espécie e comportamento."]
+	quest.C305000000000001.title: "A arte de observar"
+	quest.C306000000000001.quest_desc: ["Um brasão mostra um dragão que não cerca pessoa nem coroa. A relação pode ter sido voluntária."]
+	quest.C306000000000001.title: "Entre território e confiança"
+	quest.C307000000000001.quest_desc: ["A crônica chama a Chama Verdejante de selo compartilhado. Vários lugares preservaram uma parte."]
+	quest.C307000000000001.title: "A jornada dos guardiões"
+	task.C301000000000003.title: "Continue em direção ao mosteiro"
+	task.C302000000000003.title: "Explore o mosteiro"
+	task.C303000000000004.title: "Proteja o Fragmento da Crônica I"
+	task.C304000000000003.title: "Descubra o dragão perto do mosteiro"
+	task.C305000000000004.title: "Observe o dragão com o Book of Dragons"
+	task.C306000000000003.title: "Compare o brasão e o desenho do dragão"
+	task.C307000000000003.title: "Comece o capítulo IV"
+}

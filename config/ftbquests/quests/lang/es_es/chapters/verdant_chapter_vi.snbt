@@ -1,0 +1,29 @@
+{
+	quest.C601000000000001.quest_desc: ["Los registros antiguos conducen a tres lugares técnicos. Las máquinas modernas difieren de ellas, pero comparten energía, cristales y control."]
+	quest.C601000000000001.title: "Capítulo VI - El corazón de la máquina"
+	quest.C602000000000001.quest_desc: ["La Foundry procesaba materiales. **Objeto de historia:** Núcleo de energía."]
+	quest.C602000000000001.title: "Fuego y procesamiento"
+	quest.C603000000000001.quest_desc: ["El Mining Complex seleccionaba cristales por pureza y respuesta. **Objeto de historia:** Núcleo de Certus puro."]
+	quest.C603000000000001.title: "Los cristales de las profundidades"
+	quest.C604000000000001.quest_desc: ["El Mechanical Nest contiene piezas móviles y controles incompletos. **Objeto de historia:** Núcleo de control."]
+	quest.C604000000000001.title: "El gran sistema de control"
+	quest.C605000000000001.quest_desc: ["La tecnología moderna puede resolver problemas similares de otra manera."]
+	quest.C605000000000001.title: "Máquinas nuevas, preguntas antiguas"
+	quest.C606000000000001.quest_desc: ["Applied Energistics 2 muestra que el Certus ordena la energía en patrones claros."]
+	quest.C606000000000001.title: "Siguiendo el patrón"
+	quest.C607000000000001.quest_desc: ["El Núcleo de control muestra rastros de tres anclajes."]
+	quest.C607000000000001.title: "La orden incompleta"
+	quest.C608000000000001.quest_desc: ["Un dragón se acerca a los restos antiguos y reacciona ante las superficies cristalinas."]
+	quest.C608000000000001.title: "La criatura junto al cristal"
+	quest.C609000000000001.quest_desc: ["Máquinas, cristales y dragones no eran partes separadas."]
+	quest.C609000000000001.title: "El corazón de la máquina"
+	task.C601000000000003.title: "Sigue los rastros de la tecnología antigua"
+	task.C602000000000004.title: "Explora la Foundry"
+	task.C603000000000004.title: "Explora el Mining Complex"
+	task.C604000000000004.title: "Explora el Mechanical Nest"
+	task.C605000000000003.title: "Construye o inspecciona una instalación moderna"
+	task.C606000000000003.title: "Inspecciona un cristal de Certus"
+	task.C607000000000003.title: "Lee los rastros del Núcleo de control"
+	task.C608000000000003.title: "Observa un dragón junto al sistema antiguo"
+	task.C609000000000003.title: "Une todas las pistas técnicas"
+}

@@ -1,0 +1,26 @@
+{
+	quest.C701000000000001.quest_desc: ["Todas as pistas levam a uma última pergunta: quantas partes a Chama Verdejante precisa? A Noite de Natal se aproxima."]
+	quest.C701000000000001.title: "Capítulo VII - A Chama Original"
+	quest.C702000000000001.quest_desc: ["Os viajantes organizam as peças do selo e os registros dos ancoradouros."]
+	quest.C702000000000001.title: "O padrão dos cristais"
+	quest.C703000000000001.quest_desc: ["O Mapa Estelar, o Núcleo de Controle e as observações formam uma conexão."]
+	quest.C703000000000001.title: "O comportamento dos dragões"
+	quest.C704000000000001.quest_desc: ["Reúna um fragmento de ametista com os registros."]
+	quest.C704000000000001.title: "O primeiro cristal"
+	quest.C705000000000001.quest_desc: ["Reúna um cristal de Certus com as notas técnicas."]
+	quest.C705000000000001.title: "O cristal do sistema"
+	quest.C706000000000001.quest_desc: ["A solução não é um único objeto. Ela surge de selos, cristais, tecnologia e uma conexão voluntária com os dragões."]
+	quest.C706000000000001.title: "A chama original"
+	quest.C707000000000001.quest_desc: ["Antes do último sino, os viajantes reúnem todos os sinais."]
+	quest.C707000000000001.title: "Antes do último sino"
+	quest.C708000000000001.quest_desc: ["O selo se mantém. Os viajantes não sabem por quanto tempo, mas o mapa já não mostra fronteiras caídas."]
+	quest.C708000000000001.title: "Uma manhã para os viajantes"
+	task.C701000000000003.title: "Inicie a montagem final"
+	task.C702000000000003.title: "Organize as peças do selo"
+	task.C703000000000003.title: "Confirme o significado dos dragões"
+	task.C704000000000003.title: "Colete um fragmento de ametista"
+	task.C705000000000003.title: "Colete um cristal de Certus"
+	task.C706000000000003.title: "Una todas as quatro pistas"
+	task.C707000000000003.title: "Prepare o novo acendimento"
+	task.C708000000000003.title: "Complete a jornada"
+}

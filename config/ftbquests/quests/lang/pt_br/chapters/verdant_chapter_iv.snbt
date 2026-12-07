@@ -1,0 +1,26 @@
+{
+	quest.C401000000000001.quest_desc: ["O Fragmento da Crônica não descreve apenas um lugar. A página mostra vários círculos com nomes desconhecidos."]
+	quest.C401000000000001.title: "Vários círculos"
+	quest.C402000000000001.quest_desc: ["No Infested Temple, uma parte do selo está rompida. O primeiro fragmento está em um baú especial. **Item de história:** Primeiro Fragmento do Selo."]
+	quest.C402000000000001.title: "O selo danificado"
+	quest.C403000000000001.quest_desc: ["No Kisegi Sanctuary, cristais estão em fileiras organizadas. Ao lado de uma cavidade vazia está uma chave de cristal. **Item de história:** Chave de Cristal."]
+	quest.C403000000000001.title: "O teste dos cristais"
+	quest.C404000000000001.quest_desc: ["Os sinais de um sistema maior permanecem dentro da estrutura."]
+	quest.C404000000000001.title: "Uma perturbação na pedra"
+	quest.C405000000000001.quest_desc: ["A Chave de Cristal muda de luz perto das marcas antigas do selo."]
+	quest.C405000000000001.title: "Cristais como marcos"
+	quest.C406000000000001.quest_desc: ["As marcas quebradas lembram as do mosteiro, mas sugerem outro propósito."]
+	quest.C406000000000001.title: "A fronteira compartilhada"
+	quest.C407000000000001.quest_desc: ["Um dragão volta repetidamente ao Kisegi Sanctuary."]
+	quest.C407000000000001.title: "Uma conexão anterior"
+	quest.C408000000000001.quest_desc: ["O fragmento do selo e a Chave de Cristal revelam vários ancoradouros ligados."]
+	quest.C408000000000001.title: "Os selos quebrados"
+	task.C401000000000003.title: "Procure os demais locais do selo"
+	task.C402000000000004.title: "Explore o Infested Temple"
+	task.C403000000000004.title: "Explore o Kisegi Sanctuary"
+	task.C404000000000003.title: "Proteja o Primeiro Fragmento do Selo"
+	task.C405000000000003.title: "Proteja a Chave de Cristal"
+	task.C406000000000003.title: "Compare as marcas do selo"
+	task.C407000000000003.title: "Observe a reação de um dragão"
+	task.C408000000000003.title: "Entenda a conexão dos ancoradouros"
+}

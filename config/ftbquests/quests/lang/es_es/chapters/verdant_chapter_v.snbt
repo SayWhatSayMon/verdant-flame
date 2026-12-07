@@ -1,0 +1,29 @@
+{
+	quest.C501000000000001.quest_desc: ["Los anclajes conducen en tres direcciones. Los caminantes encuentran pistas de tres lugares con registros muy diferentes."]
+	quest.C501000000000001.title: "Capítulo V - El conocimiento de los antiguos"
+	quest.C502000000000001.quest_desc: ["En el Plague Asylum quedan mesas volcadas y notas abiertas. **Objeto de historia:** Diario del investigador."]
+	quest.C502000000000001.title: "Los experimentos fallidos"
+	quest.C503000000000001.quest_desc: ["El Shiraz Palace contiene mapas de cielo y montañas. **Objeto de historia:** Mapa estelar."]
+	quest.C503000000000001.title: "Un mapa sobre el cielo"
+	quest.C504000000000001.quest_desc: ["Keep Kayra es el último refugio de los guardianes. **Objeto de historia:** Emblema de los guardianes."]
+	quest.C504000000000001.title: "La fortaleza de los últimos guardianes"
+	quest.C505000000000001.quest_desc: ["El diario describe experimentos con energía cristalina."]
+	quest.C505000000000001.title: "Las consecuencias de la investigación"
+	quest.C506000000000001.quest_desc: ["El Mapa estelar también contiene marcas de dragones."]
+	quest.C506000000000001.title: "Marcas de vuelo y antiguos caminos"
+	quest.C507000000000001.quest_desc: ["Los antiguos registros hablan de cercanía, observación y protección mutua."]
+	quest.C507000000000001.title: "Guardianes compartidos"
+	quest.C508000000000001.quest_desc: ["El diario y el mapa muestran varias perturbaciones en los anclajes."]
+	quest.C508000000000001.title: "Un patrón de alteraciones"
+	quest.C509000000000001.quest_desc: ["El Emblema confirma que los guardianes intentaron estabilizar los anclajes hasta el final."]
+	quest.C509000000000001.title: "El camino hacia la máquina"
+	task.C501000000000003.title: "Comienza la búsqueda del conocimiento antiguo"
+	task.C502000000000004.title: "Explora el Plague Asylum"
+	task.C503000000000004.title: "Explora el Shiraz Palace"
+	task.C504000000000004.title: "Explora Keep Kayra"
+	task.C505000000000003.title: "Reúne notas del Diario del investigador"
+	task.C506000000000003.title: "Compara el Mapa estelar y las marcas"
+	task.C507000000000003.title: "Asegura los registros de los guardianes"
+	task.C508000000000003.title: "Une investigación y mapas antiguos"
+	task.C509000000000003.title: "Encuentra el rastro de las máquinas antiguas"
+}

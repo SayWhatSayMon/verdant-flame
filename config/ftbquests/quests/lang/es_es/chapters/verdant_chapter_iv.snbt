@@ -1,0 +1,26 @@
+{
+	quest.C401000000000001.quest_desc: ["El Fragmento de crónica no describe un solo lugar. La página muestra varios círculos con nombres extranjeros."]
+	quest.C401000000000001.title: "Varios círculos"
+	quest.C402000000000001.quest_desc: ["En el Infested Temple, una parte del sello está rota. El primer fragmento se encuentra en un cofre especial. **Objeto de historia:** Primer fragmento del sello."]
+	quest.C402000000000001.title: "El sello dañado"
+	quest.C403000000000001.quest_desc: ["En el Kisegi Sanctuary, los cristales están en filas ordenadas. Junto a una cavidad vacía yace una llave de cristal. **Objeto de historia:** Llave de cristal."]
+	quest.C403000000000001.title: "La prueba de los cristales"
+	quest.C404000000000001.quest_desc: ["Las señales de un sistema mayor aún permanecen dentro de la estructura."]
+	quest.C404000000000001.title: "Una alteración en la piedra"
+	quest.C405000000000001.quest_desc: ["La Llave de cristal cambia su luz cerca de las antiguas marcas del sello."]
+	quest.C405000000000001.title: "Cristales como señales"
+	quest.C406000000000001.quest_desc: ["Las marcas rotas se parecen a las del monasterio, pero sugieren otro propósito."]
+	quest.C406000000000001.title: "La frontera compartida"
+	quest.C407000000000001.quest_desc: ["Un dragón vuelve una y otra vez al Kisegi Sanctuary."]
+	quest.C407000000000001.title: "Una conexión anterior"
+	quest.C408000000000001.quest_desc: ["El fragmento del sello y la Llave de cristal revelan varios anclajes conectados."]
+	quest.C408000000000001.title: "Los sellos rotos"
+	task.C401000000000003.title: "Busca los demás lugares del sello"
+	task.C402000000000004.title: "Explora el Infested Temple"
+	task.C403000000000004.title: "Explora el Kisegi Sanctuary"
+	task.C404000000000003.title: "Asegura el Primer fragmento del sello"
+	task.C405000000000003.title: "Asegura la Llave de cristal"
+	task.C406000000000003.title: "Compara las marcas del sello"
+	task.C407000000000003.title: "Observa la reacción de un dragón"
+	task.C408000000000003.title: "Comprende la conexión de los anclajes"
+}
