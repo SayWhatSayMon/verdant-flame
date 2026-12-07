@@ -1,76 +1,75 @@
-quest.C2E0000000000001.title: "Messing, aber erstmal ohne Messing"
+quest.C2E0000000000001.title: "Andesitlegierung"
 quest.C2E0000000000001.quest_desc: [
-	"Andesitlegierung ist der bescheidene Anfang einer großen Werkstatt."
-	"Die Verdant Flame wirft einen grünen Funken darauf. Das zählt wohl als Qualitätskontrolle."
+	"Andesitlegierung ist der Grundwerkstoff für viele Create-Maschinen."
+	"Mit ihr beginnt der Aufbau deiner Werkstatt."
 ]
 task.C2F0000000000001.title: "Fertige 4 Andesitlegierungen"
 
-quest.C2E0000000000002.title: "Die Welle macht die Runde"
+quest.C2E0000000000002.title: "Drehbewegung übertragen"
 quest.C2E0000000000002.quest_desc: [
-	"Mit Wellen wird aus Drehung ein Plan. Oder wenigstens ein sehr ordentliches Geräusch."
+	"Wellen übertragen Drehbewegung zwischen den Bauteilen deiner Maschinen."
 ]
 task.C2F0000000000002.title: "Fertige 8 Wellen"
 
-quest.C2E0000000000003.title: "Zähne zeigen"
+quest.C2E0000000000003.title: "Zahnräder im Einsatz"
 quest.C2E0000000000003.quest_desc: [
-	"Ein großes Zahnrad sieht wichtig aus und ist es diesmal sogar."
+	"Mit einem großen Zahnrad lässt sich die Bewegung im Antrieb gezielt weitergeben."
 ]
 task.C2F0000000000003.title: "Fertige ein großes Zahnrad"
 
-quest.C2E0000000000004.title: "Druck machen"
+quest.C2E0000000000004.title: "Mechanische Presse"
 quest.C2E0000000000004.quest_desc: [
-	"Die mechanische Presse erledigt die Arbeit, für die sonst ein sehr entschlossener Hammer nötig wäre."
+	"Die mechanische Presse verarbeitet Materialien mit gleichmäßigem Druck."
 ]
 task.C2F0000000000004.title: "Baue eine mechanische Presse"
 
-quest.C2E0000000000005.title: "Eine Schüssel mit Zukunft"
+quest.C2E0000000000005.title: "Das Becken"
 quest.C2E0000000000005.quest_desc: [
-	"Das Becken wartet geduldig auf seine erste Mischung. Es ist das ruhigste Mitglied der Werkstatt."
+	"Im Becken lassen sich Zutaten sammeln und für weitere Verarbeitungsschritte vorbereiten."
 ]
 task.C2F0000000000005.title: "Baue ein Becken"
 
-quest.C2E0000000000006.title: "Rühren, bis es nach Fortschritt aussieht"
+quest.C2E0000000000006.title: "Mechanischer Mischer"
 quest.C2E0000000000006.quest_desc: [
-	"Der mechanische Mischer verbindet Zutaten mit der Gelassenheit eines Sturmwinds."
-	"Bitte nicht versuchen, ihn mit einem Kochlöffel zu überreden."
+	"Der mechanische Mischer verbindet Zutaten im Becken und eröffnet neue Rezepte."
 ]
 task.C2F0000000000006.title: "Baue einen mechanischen Mischer"
 
-quest.C2E0000000000007.title: "Die Hand aus Messing"
+quest.C2E0000000000007.title: "Der Deployer"
 quest.C2E0000000000007.quest_desc: [
-	"Der Deployer greift zu, ohne vorher zu fragen. Zum Glück ist er aus Metall."
+	"Der Deployer führt mit austauschbaren Werkzeugen bestimmte Handgriffe automatisch aus."
 ]
 task.C2F0000000000007.title: "Baue einen Deployer"
 
-quest.C2E0000000000008.title: "Ein Windstoß auf Bestellung"
+quest.C2E0000000000008.title: "Luftstrom gezielt nutzen"
 quest.C2E0000000000008.quest_desc: [
-	"Der Encased Fan macht Wind, wo vorher keiner war."
-	"Die Verdant Flame hält Abstand. Sie hat schlechte Erfahrungen mit Zugluft."
+	"Der Encased Fan erzeugt einen Luftstrom, der Gegenstände bewegen und Prozesse unterstützen kann."
+	"Die Verdant Flame neigt sich im Wind – ein seltener Hinweis, dass die Richtung stimmt."
 ]
 task.C2F0000000000008.title: "Baue einen Encased Fan"
 
-quest.C2E0000000000009.title: "Bohren mit Haltung"
+quest.C2E0000000000009.title: "Mechanischer Bohrer"
 quest.C2E0000000000009.quest_desc: [
-	"Ein mechanischer Bohrer spart Kraft und Nerven. Vor allem Nerven."
+	"Ein mechanischer Bohrer übernimmt den Abbau und lässt sich in größere Anlagen einbauen."
 ]
 task.C2F0000000000009.title: "Baue einen mechanischen Bohrer"
 
-quest.C2E000000000000A.title: "Sägen, nicht säuseln"
+quest.C2E000000000000A.title: "Mechanische Säge"
 quest.C2E000000000000A.quest_desc: [
-	"Die Säge ist schnell, präzise und überraschend wenig an Gesprächen interessiert."
+	"Die mechanische Säge verarbeitet Holz und kann Teil einer automatisierten Anlage werden."
 ]
 task.C2F000000000000A.title: "Baue eine mechanische Säge"
 
-quest.C2E000000000000B.title: "Viele Hände, ein Rezept"
+quest.C2E000000000000B.title: "Rezepte zusammensetzen"
 quest.C2E000000000000B.quest_desc: [
-	"Der Mechanical Crafter lässt mehrere Arbeitsschritte zusammenfinden."
-	"Die Werkstatt wird effizienter. Die Wanderer bleiben trotzdem für die Pausen zuständig."
+	"Mechanical Crafters führen einzelne Arbeitsschritte zu einem Rezept zusammen."
+	"Verbinde mehrere Crafter, um komplexere Gegenstände automatisch herzustellen."
 ]
 task.C2F000000000000B.title: "Baue einen Mechanical Crafter"
 
-quest.C2E000000000000C.title: "Bauplan oder sehr teures Papier"
+quest.C2E000000000000C.title: "Baupläne umsetzen"
 quest.C2E000000000000C.quest_desc: [
-	"Mit einer Schematicannon wird aus einer Zeichnung ein Bauwerk."
-	"Ein grüner Funke tanzt über dem Plan. Die Verdant Flame scheint Architektur zu mögen."
+	"Die Schematicannon baut Strukturen anhand eines gespeicherten Bauplans."
+	"Vielleicht lässt sich auch der seltsame grüne Kreis auf der alten Karte damit nachzeichnen."
 ]
 task.C2F000000000000C.title: "Baue eine Schematicannon"

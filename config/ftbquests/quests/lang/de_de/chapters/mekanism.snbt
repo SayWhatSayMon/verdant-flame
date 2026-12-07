@@ -1,81 +1,78 @@
-quest.D0E0000000000001.title: "Osmium, das nicht von dieser Welt ist"
+quest.D0E0000000000001.title: "Osmium sammeln"
 quest.D0E0000000000001.quest_desc: [
-	"Osmium ist schwer, glänzt geheimnisvoll und macht sich hervorragend auf dem Werkstatttisch."
-	"Die Verdant Flame scheint es zu mögen. Sie hat allerdings keinen Geschmackssinn."
+	"Osmium ist ein wichtiger Werkstoff für den Einstieg in Mekanism."
+	"Einige Erzadern schimmern im Licht ungewöhnlich grün."
 ]
 task.D0F0000000000001.title: "Sammle 8 Osmiumbarren"
 
-quest.D0E0000000000002.title: "Ein Infuser mit Eingebung"
+quest.D0E0000000000002.title: "Metalle anreichern"
 quest.D0E0000000000002.quest_desc: [
-	"Der Metallurgische Infuser verbindet Metall mit aufgeladenen Stoffen."
-	"Er klingt kompliziert, ist aber deutlich leichter zu bedienen als ein Drache."
+	"Der Metallurgische Infuser verbindet Metalle mit angereicherten Materialien."
+	"Er bildet die Grundlage für verschiedene Legierungen und Komponenten."
 ]
 task.D0F0000000000002.title: "Baue einen Metallurgischen Infuser"
 
-quest.D0E0000000000003.title: "Kleine Schaltkreise, große Pläne"
+quest.D0E0000000000003.title: "Einfache Steuerkreise"
 quest.D0E0000000000003.quest_desc: [
-	"Steuerkreise machen aus guten Maschinen brauchbare Maschinen."
-	"Zumindest behauptet das jeder, der gerade einen Steuerkreis braucht."
+	"Einfache Steuerkreise werden für viele Maschinen und Bauteile benötigt."
 ]
 task.D0F0000000000003.title: "Fertige 4 einfache Steuerkreise"
 
-quest.D0E0000000000004.title: "Mehr aus Erz herausholen"
+quest.D0E0000000000004.title: "Erze anreichern"
 quest.D0E0000000000004.quest_desc: [
-	"Die Enrichment Chamber hilft, Rohstoffe gründlicher zu verarbeiten."
-	"Die Wanderer nennen das Fortschritt. Der Ofen nennt es Konkurrenz."
+	"Die Enrichment Chamber verarbeitet Erze effizienter als ein gewöhnlicher Ofen."
+	"Sie ist ein guter nächster Schritt für deine Materialverarbeitung."
 ]
 task.D0F0000000000004.title: "Baue eine Enrichment Chamber"
 
-quest.D0E0000000000005.title: "Zerkleinern ist auch eine Lösung"
+quest.D0E0000000000005.title: "Materialien zerkleinern"
 quest.D0E0000000000005.quest_desc: [
-	"Der Crusher macht aus großen Brocken kleine Brocken."
-	"Es ist keine besonders poetische Arbeit, aber die Ergebnisse sind überzeugend."
+	"Der Crusher zerkleinert Erze und andere Materialien für die weitere Verarbeitung."
 ]
 task.D0F0000000000005.title: "Baue einen Crusher"
 
-quest.D0E0000000000006.title: "Schmelzen mit Strom"
+quest.D0E0000000000006.title: "Mit Energie schmelzen"
 quest.D0E0000000000006.quest_desc: [
-	"Der Energized Smelter ist ein Ofen mit elektrischen Ambitionen."
-	"Bitte nicht mit der Verdant Flame um die Wette leuchten."
+	"Der Energized Smelter nutzt Energie zum Schmelzen und lässt sich in deine Produktionslinie einbinden."
 ]
 task.D0F0000000000006.title: "Baue einen Energized Smelter"
 
-quest.D0E0000000000007.title: "Wasser in seine Einzelteile"
+quest.D0E0000000000007.title: "Gase trennen"
 quest.D0E0000000000007.quest_desc: [
-	"Der Electrolytic Separator trennt Wasser in nützliche Gase."
-	"Die Erklärung ist kurz. Die Rohre werden es trotzdem lang machen."
+	"Der Electrolytic Separator trennt Flüssigkeiten in ihre Bestandteile."
+	"Die gewonnenen Gase werden in weiteren Mekanism-Rezepten gebraucht."
 ]
 task.D0F0000000000007.title: "Baue einen Electrolytic Separator"
 
-quest.D0E0000000000008.title: "Ein Tank für das Ungewöhnliche"
+quest.D0E0000000000008.title: "Chemikalien lagern"
 quest.D0E0000000000008.quest_desc: [
-	"Chemikalien wollen sicher verwahrt werden. Sie sind nicht für spontane Ausflüge bekannt."
+	"Chemikalientanks speichern Gase und andere Stoffe für deine Anlagen."
 ]
 task.D0F0000000000008.title: "Baue einen einfachen Chemikalientank"
 
-quest.D0E0000000000009.title: "Stahl und ein bisschen Selbstvertrauen"
+quest.D0E0000000000009.title: "Das Steel Casing"
 quest.D0E0000000000009.quest_desc: [
-	"Das Steel Casing ist das stabile Herzstück vieler Mekanism-Maschinen."
-	"Die Verdant Flame leuchtet kurz grün auf. Das muss wohl die Abnahme sein."
+	"Das Steel Casing ist ein zentrales Bauteil für fortgeschrittene Mekanism-Maschinen."
+	"Mit ihm wird aus einer Werkbank langsam eine richtige Anlage."
 ]
 task.D0F0000000000009.title: "Baue ein Steel Casing"
 
-quest.D0E000000000000A.title: "Holzverarbeitung ohne Axtschwung"
+quest.D0E000000000000A.title: "Holz präzise verarbeiten"
 quest.D0E000000000000A.quest_desc: [
-	"Die Precision Sawmill zerlegt Holz präzise und ohne dramatische Axtreden."
+	"Die Precision Sawmill verarbeitet Holz effizient und liefert zusätzliche Materialien."
 ]
 task.D0F000000000000A.title: "Baue eine Precision Sawmill"
 
-quest.D0E000000000000B.title: "Ein Rucksack mit Auftrieb"
+quest.D0E000000000000B.title: "Energie für den Aufstieg"
 quest.D0E000000000000B.quest_desc: [
-	"Ein Jetpack macht Wege kürzer und Landungen spannender."
-	"Die Wanderer empfehlen, zuerst über weichem Boden zu üben."
+	"Ein Jetpack erleichtert die Bewegung und bringt dich über Hindernisse hinweg."
+	"Prüfe vor dem ersten Flug den Ladezustand."
 ]
 task.D0F000000000000B.title: "Fertige ein Jetpack"
 
-quest.D0E000000000000C.title: "Der kurze Weg durch das Grün"
+quest.D0E000000000000C.title: "Räumliche Verbindung"
 quest.D0E000000000000C.quest_desc: [
-	"Ein Teleporter macht aus weit weg plötzlich hier."
-	"Für einen Atemzug zieht sich ein grüner Faden durch den Raum. Die Verdant Flame kennt offenbar Abkürzungen."
+	"Teleporter verbinden entfernte Orte ohne den langen Weg dazwischen."
+	"Als das Gerät anspringt, zeichnet grünes Licht kurz eine Linie durch den Raum."
 ]
 task.D0F000000000000C.title: "Baue einen Teleporter"

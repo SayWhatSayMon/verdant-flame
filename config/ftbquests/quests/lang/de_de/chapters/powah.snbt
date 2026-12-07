@@ -1,68 +1,65 @@
-quest.B0E0000000000001.title: "Paste, die einiges zusammenhält"
+quest.B0E0000000000001.title: "Dielektrische Paste"
 quest.B0E0000000000001.quest_desc: [
-	"Dielektrische Paste ist klein, klebrig und erstaunlich wichtig."
-	"Die Verdant Flame hat sich nicht daran festgeklebt. Noch nicht."
+	"Dielektrische Paste wird für die Gehäuse und Komponenten von Powah benötigt."
+	"Sie ist der erste Schritt zu einer eigenen Energieversorgung."
 ]
 task.B0F0000000000001.title: "Fertige 8 dielektrische Pasten"
 
-quest.B0E0000000000002.title: "Ein Gehäuse für die gute Laune"
+quest.B0E0000000000002.title: "Dielectric Casings"
 quest.B0E0000000000002.quest_desc: [
-	"Dielectric Casings bilden die Grundlage für Powahs Geräte."
-	"Sie sehen nüchtern aus, aber niemand verlangt von ihnen, lustig zu sein."
+	"Dielectric Casings bilden die Grundlage für viele Powah-Geräte."
 ]
 task.B0F0000000000002.title: "Fertige 4 Dielectric Casings"
 
-quest.B0E0000000000003.title: "Die Kugel macht es schon"
+quest.B0E0000000000003.title: "Der Energizing Orb"
 quest.B0E0000000000003.quest_desc: [
-	"Im Energizing Orb werden Zutaten zu etwas Neuem."
-	"Man muss nicht alles verstehen. Manchmal reicht es, den Abstand zu wahren."
+	"Im Energizing Orb werden ausgewählte Materialien zu Powah-Komponenten verarbeitet."
+	"Seine Energie erinnert an das grüne Leuchten, das die Wanderer begleitet."
 ]
 task.B0F0000000000003.title: "Baue einen Energizing Orb"
 
-quest.B0E0000000000004.title: "Ein Kabel für den Anfang"
+quest.B0E0000000000004.title: "Energiekabel"
 quest.B0E0000000000004.quest_desc: [
-	"Starter-Energiekabel bringen den Strom dorthin, wo er gebraucht wird."
-	"Sie bringen ihn nicht von allein aus dem Nichts. Schade eigentlich."
+	"Starter-Energiekabel verbinden Geräte mit deiner Energieversorgung."
 ]
 task.B0F0000000000004.title: "Fertige 4 Starter-Energiekabel"
 
-quest.B0E0000000000005.title: "Ein kleiner Vorrat an Kraft"
+quest.B0E0000000000005.title: "Energie speichern"
 quest.B0E0000000000005.quest_desc: [
-	"Die Starter-Energiezelle speichert Strom für später."
-	"Die Wanderer nennen das Planung. Die Verdant Flame nennt es Vorsicht."
+	"Die Starter-Energiezelle speichert Strom und gibt ihn bei Bedarf wieder ab."
 ]
 task.B0F0000000000005.title: "Fertige eine Starter-Energiezelle"
 
-quest.B0E0000000000006.title: "Wärme wird zu Energie"
+quest.B0E0000000000006.title: "Wärme nutzen"
 quest.B0E0000000000006.quest_desc: [
-	"Der Thermogenerator nutzt Wärme. Ein gemütlicher Platz für ihn wäre also kein Fehler."
+	"Der Starter-Thermogenerator wandelt Wärme in Energie um."
+	"Eine passende Wärmequelle hält ihn zuverlässig in Betrieb."
 ]
 task.B0F0000000000006.title: "Fertige einen Starter-Thermogenerator"
 
-quest.B0E0000000000007.title: "Sonne, bitte mitarbeiten"
+quest.B0E0000000000007.title: "Sonnenenergie"
 quest.B0E0000000000007.quest_desc: [
-	"Ein Starter-Solarpanel verwandelt Tageslicht in Energie."
-	"Nachts ist es beleidigt, aber am Morgen wieder einsatzbereit."
+	"Das Starter-Solarpanel gewinnt am Tag Energie aus Sonnenlicht."
 ]
 task.B0F0000000000007.title: "Fertige ein Starter-Solarpanel"
 
-quest.B0E0000000000008.title: "Ein Reaktor für den Einstieg"
+quest.B0E0000000000008.title: "Der Starter-Reaktor"
 quest.B0E0000000000008.quest_desc: [
-	"Der Starter-Reaktor bringt mehr Leistung und mehr Gründe, die Anleitung zu lesen."
-	"Die Wanderer lesen sie diesmal wirklich."
+	"Der Starter-Reaktor liefert eine kompakte Energiequelle für deine Anlage."
+	"Beachte seine Anforderungen, bevor du ihn in Betrieb nimmst."
 ]
 task.B0F0000000000008.title: "Fertige einen Starter-Reaktor"
 
-quest.B0E0000000000009.title: "Ein Kristall mit Feuer im Herzen"
+quest.B0E0000000000009.title: "Blazing-Kristall"
 quest.B0E0000000000009.quest_desc: [
-	"Der Blazing-Kristall glüht kräftig. Die Verdant Flame erwidert das Leuchten."
-	"Für einen kurzen Moment sieht es nach einem freundlichen Wettbewerb aus."
+	"Blazing-Kristalle werden für leistungsfähigere Powah-Komponenten benötigt."
+	"Im Licht des Kristalls scheint die Verdant Flame für einen Moment heller."
 ]
 task.B0F0000000000009.title: "Sammle einen Blazing-Kristall"
 
-quest.B0E000000000000A.title: "Die Krone der Kristalle"
+quest.B0E000000000000A.title: "Nitro-Kristall"
 quest.B0E000000000000A.quest_desc: [
-	"Der Nitro-Kristall ist Powahs Spitze. Zumindest für heute."
-	"Die Wanderer notieren: Bei grünem Leuchten immer erst nachsehen, ob es Absicht war."
+	"Der Nitro-Kristall gehört zu den fortgeschrittenen Materialien von Powah."
+	"Mit ihm rückt eine leistungsfähigere Energieversorgung näher."
 ]
 task.B0F000000000000A.title: "Sammle einen Nitro-Kristall"
