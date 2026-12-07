@@ -1,0 +1,377 @@
+Certus-Quarz
+Certus-Quarz ist der erste Baustein eines digitalen Lagers.
+Die Kristalle leuchten kühl, doch einer wirft einen schwachen grünen Schimmer zurück.
+Sammle 4 Certus-Quarzkristalle
+Fluix herstellen
+Aus den richtigen Kristallen entsteht Fluix – ein wichtiger Werkstoff für das Netzwerk.
+Die Verdant Flame flackert kurz auf, als die ersten Kristalle zusammenfinden.
+Sammle 4 Fluixkristalle
+Kristalle aufladen
+Der Charger versorgt Kristalle mit Energie und macht sie für weitere Verarbeitungsschritte bereit.
+Baue einen Charger
+Prozessoren prägen
+Der Inscriber presst präzise Muster in die Komponenten für deine Prozessoren.
+Baue einen Inscriber
+Die drei Prozessoren
+Logik, Berechnung und Engineering bilden die Grundlage für anspruchsvollere Geräte.
+Mit allen drei Typen nimmt das Netzwerk langsam Gestalt an.
+Fertige einen Logikprozessor
+Fertige einen Berechnungsprozessor
+Fertige einen Engineering-Prozessor
+Energie für das Netzwerk
+Der Energy Acceptor verbindet das Netzwerk mit einer Energiequelle.
+Ohne Strom bleibt selbst die beste Planung nur eine Skizze.
+Baue einen Energy Acceptor
+Speicher im Netzwerk
+Im Drive liegen die Speicherkarten des Netzwerks sicher und geordnet.
+Baue einen Drive
+Die erste Speicherzelle
+Eine 1k-Zelle bietet Platz für den Anfang. Weitere Kapazität lässt sich später ergänzen.
+Auch die Wanderer begannen ihre Reise mit wenig mehr als einer Karte.
+Baue eine 1k-Speicherzelle
+Lager und Werkbank
+Das Crafting Terminal verbindet den Zugriff auf dein Lager mit einer Werkbank.
+Baue ein Crafting Terminal
+Automatisierte Herstellung
+Das Pattern Encoding Terminal erstellt Muster, die der Molecular Assembler ausführen kann.
+So übernimmt das Netzwerk wiederkehrende Rezepte.
+Baue ein Pattern Encoding Terminal
+Baue einen Molecular Assembler
+Kabelloser Zugriff
+Mit dem Wireless Terminal kannst du auf das Netzwerk zugreifen, ohne direkt am Kabel zu stehen.
+Baue ein Wireless Terminal
+Verbindung über Distanz
+Quantum Links verbinden weit entfernte Teile eines Netzwerks.
+Für einen Augenblick zeichnet grünes Licht den Weg zwischen den Geräten nach.
+Baue einen Quantum Link
+Andesitlegierung
+Andesitlegierung ist der Grundwerkstoff für viele Create-Maschinen.
+Mit ihr beginnt der Aufbau deiner Werkstatt.
+Fertige 4 Andesitlegierungen
+Drehbewegung übertragen
+Wellen übertragen Drehbewegung zwischen den Bauteilen deiner Maschinen.
+Fertige 8 Wellen
+Zahnräder im Einsatz
+Mit einem großen Zahnrad lässt sich die Bewegung im Antrieb gezielt weitergeben.
+Fertige ein großes Zahnrad
+Mechanische Presse
+Die mechanische Presse verarbeitet Materialien mit gleichmäßigem Druck.
+Baue eine mechanische Presse
+Das Becken
+Im Becken lassen sich Zutaten sammeln und für weitere Verarbeitungsschritte vorbereiten.
+Baue ein Becken
+Mechanischer Mischer
+Der mechanische Mischer verbindet Zutaten im Becken und eröffnet neue Rezepte.
+Baue einen mechanischen Mischer
+Der Deployer
+Der Deployer führt mit austauschbaren Werkzeugen bestimmte Handgriffe automatisch aus.
+Baue einen Deployer
+Luftstrom gezielt nutzen
+Der Encased Fan erzeugt einen Luftstrom, der Gegenstände bewegen und Prozesse unterstützen kann.
+Die Verdant Flame neigt sich im Wind – ein seltener Hinweis, dass die Richtung stimmt.
+Baue einen Encased Fan
+Mechanischer Bohrer
+Ein mechanischer Bohrer übernimmt den Abbau und lässt sich in größere Anlagen einbauen.
+Baue einen mechanischen Bohrer
+Mechanische Säge
+Die mechanische Säge verarbeitet Holz und kann Teil einer automatisierten Anlage werden.
+Baue eine mechanische Säge
+Rezepte zusammensetzen
+Mechanical Crafters führen einzelne Arbeitsschritte zu einem Rezept zusammen.
+Verbinde mehrere Crafter, um komplexere Gegenstände automatisch herzustellen.
+Baue einen Mechanical Crafter
+Baupläne umsetzen
+Die Schematicannon baut Strukturen anhand eines gespeicherten Bauplans.
+Vielleicht lässt sich auch der seltsame grüne Kreis auf der alten Karte damit nachzeichnen.
+Baue eine Schematicannon
+Osmium sammeln
+Osmium ist ein wichtiger Werkstoff für den Einstieg in Mekanism.
+Einige Erzadern schimmern im Licht ungewöhnlich grün.
+Sammle 8 Osmiumbarren
+Metalle anreichern
+Der Metallurgische Infuser verbindet Metalle mit angereicherten Materialien.
+Er bildet die Grundlage für verschiedene Legierungen und Komponenten.
+Baue einen Metallurgischen Infuser
+Einfache Steuerkreise
+Einfache Steuerkreise werden für viele Maschinen und Bauteile benötigt.
+Fertige 4 einfache Steuerkreise
+Erze anreichern
+Die Enrichment Chamber verarbeitet Erze effizienter als ein gewöhnlicher Ofen.
+Sie ist ein guter nächster Schritt für deine Materialverarbeitung.
+Baue eine Enrichment Chamber
+Materialien zerkleinern
+Der Crusher zerkleinert Erze und andere Materialien für die weitere Verarbeitung.
+Baue einen Crusher
+Mit Energie schmelzen
+Der Energized Smelter nutzt Energie zum Schmelzen und lässt sich in deine Produktionslinie einbinden.
+Baue einen Energized Smelter
+Gase trennen
+Der Electrolytic Separator trennt Flüssigkeiten in ihre Bestandteile.
+Die gewonnenen Gase werden in weiteren Mekanism-Rezepten gebraucht.
+Baue einen Electrolytic Separator
+Chemikalien lagern
+Chemikalientanks speichern Gase und andere Stoffe für deine Anlagen.
+Baue einen einfachen Chemikalientank
+Das Steel Casing
+Das Steel Casing ist ein zentrales Bauteil für fortgeschrittene Mekanism-Maschinen.
+Mit ihm wird aus einer Werkbank langsam eine richtige Anlage.
+Baue ein Steel Casing
+Holz präzise verarbeiten
+Die Precision Sawmill verarbeitet Holz effizient und liefert zusätzliche Materialien.
+Baue eine Precision Sawmill
+Energie für den Aufstieg
+Ein Jetpack erleichtert die Bewegung und bringt dich über Hindernisse hinweg.
+Prüfe vor dem ersten Flug den Ladezustand.
+Fertige ein Jetpack
+Räumliche Verbindung
+Teleporter verbinden entfernte Orte ohne den langen Weg dazwischen.
+Als das Gerät anspringt, zeichnet grünes Licht kurz eine Linie durch den Raum.
+Baue einen Teleporter
+Uranium aufbereiten
+Yellow Cake Uranium ist ein Zwischenprodukt für die Herstellung von Fissile Fuel.
+Der Name klingt harmloser als der Verwendungszweck.
+Sammle 4 Yellow Cake Uranium
+Chemikalien verbinden
+Der Chemical Infuser kombiniert Gase zu neuen Stoffen, darunter wichtige Bestandteile für den Reaktorbetrieb.
+Baue einen Chemical Infuser
+Isotope trennen
+Die Isotopic Centrifuge verarbeitet radioaktive Stoffe und ermöglicht weitere Schritte der Brennstoffherstellung.
+Baue eine Isotopic Centrifuge
+Das Reaktorgehäuse
+Fission Reactor Casings bilden die Außenhülle des Reaktors.
+Beginne mit den Gehäuseteilen, bevor du die inneren Komponenten einsetzt.
+Fertige 8 Fission Reactor Casings
+Brennelemente einsetzen
+Fission Fuel Assemblies nehmen den Brennstoff auf und gehören ins Innere des Reaktors.
+Fertige eine Fission Fuel Assembly
+Reaktorleistung steuern
+Control Rod Assemblies helfen dabei, die Reaktorleistung zu regulieren.
+Bei dieser Anlage lohnt sich ein sorgfältiger Aufbau.
+Fertige eine Control Rod Assembly
+Redstone-Steuerung
+Der Fission Reactor Logic Adapter verbindet den Reaktor mit Redstone-Signalen.
+So lässt sich der Betrieb in deine Steuerung einbinden.
+Fertige einen Fission Reactor Logic Adapter
+Reaktoranschlüsse
+Reactor Ports dienen als Ein- und Ausgänge des Reaktors.
+Plane ihre Position beim Aufbau mit ein.
+Fertige einen Fission Reactor Port
+Radioaktive Abfälle sichern
+Radioaktiver Abfall muss sicher gelagert werden.
+Ein Radioactive Waste Barrel gehört deshalb an einen gut gewählten Platz.
+Baue ein Radioactive Waste Barrel
+Der nächste Energieschritt
+Der Fusion Reactor Frame ist ein erster Baustein für Fusionsenergie.
+Die Verdant Flame leuchtet auf, als erkenne sie die Kraft, die hier entstehen könnte.
+Fertige einen Fusion Reactor Frame
+Dielektrische Paste
+Dielektrische Paste wird für die Gehäuse und Komponenten von Powah benötigt.
+Sie ist der erste Schritt zu einer eigenen Energieversorgung.
+Fertige 8 dielektrische Pasten
+Dielectric Casings
+Dielectric Casings bilden die Grundlage für viele Powah-Geräte.
+Fertige 4 Dielectric Casings
+Der Energizing Orb
+Im Energizing Orb werden ausgewählte Materialien zu Powah-Komponenten verarbeitet.
+Seine Energie erinnert an das grüne Leuchten, das die Wanderer begleitet.
+Baue einen Energizing Orb
+Energiekabel
+Starter-Energiekabel verbinden Geräte mit deiner Energieversorgung.
+Fertige 4 Starter-Energiekabel
+Energie speichern
+Die Starter-Energiezelle speichert Strom und gibt ihn bei Bedarf wieder ab.
+Fertige eine Starter-Energiezelle
+Wärme nutzen
+Der Starter-Thermogenerator wandelt Wärme in Energie um.
+Eine passende Wärmequelle hält ihn zuverlässig in Betrieb.
+Fertige einen Starter-Thermogenerator
+Sonnenenergie
+Das Starter-Solarpanel gewinnt am Tag Energie aus Sonnenlicht.
+Fertige ein Starter-Solarpanel
+Der Starter-Reaktor
+Der Starter-Reaktor liefert eine kompakte Energiequelle für deine Anlage.
+Beachte seine Anforderungen, bevor du ihn in Betrieb nimmst.
+Fertige einen Starter-Reaktor
+Blazing-Kristall
+Blazing-Kristalle werden für leistungsfähigere Powah-Komponenten benötigt.
+Im Licht des Kristalls scheint die Verdant Flame für einen Moment heller.
+Sammle einen Blazing-Kristall
+Nitro-Kristall
+Der Nitro-Kristall gehört zu den fortgeschrittenen Materialien von Powah.
+Mit ihm rückt eine leistungsfähigere Energieversorgung näher.
+Sammle einen Nitro-Kristall
+Der Controller
+Der Controller bildet das Zentrum eines Refined-Storage-Netzwerks.
+Von hier aus werden die angeschlossenen Geräte verwaltet.
+Baue einen Controller
+Netzwerkkabel
+Kabel verbinden die Geräte und erweitern das Netzwerk.
+Fertige 8 Kabel
+Zugriff auf das Lager
+Ein Grid zeigt den Inhalt deines Netzwerks und ermöglicht den Zugriff auf gelagerte Gegenstände.
+Baue ein Grid
+Die erste Speicherplatte
+Ein 1k-Speicherteil bietet Platz für die ersten Gegenstände im Netzwerk.
+Fertige ein 1k-Speicherteil
+Speicher organisieren
+Das Disk Drive nimmt Speicherplatten auf und macht ihre Inhalte im Netzwerk verfügbar.
+Baue ein Disk Drive
+Gegenstände importieren
+Der Importer überträgt Gegenstände aus benachbarten Inventaren in dein Netzwerk.
+Baue einen Importer
+Gegenstände exportieren
+Mit einem Exporter lassen sich Gegenstände gezielt aus dem Netzwerk in andere Inventare bewegen.
+Baue einen Exporter
+Lager und Werkbank verbinden
+Das Crafting Grid vereint den Zugriff auf dein Lager mit einer Werkbank.
+Ein nützliches Werkzeug, wenn die Kisten langsam überhandnehmen.
+Baue ein Crafting Grid
+Herstellungsmuster
+Patterns speichern Rezepte, die das Netzwerk für automatisierte Herstellung verwenden kann.
+Fertige ein Pattern
+Automatisch herstellen
+Der Autocrafter setzt gespeicherte Patterns um und stellt Gegenstände im Netzwerk her.
+Achte darauf, dass die benötigten Materialien verfügbar sind.
+Baue einen Autocrafter
+Kabelloser Zugriff
+Das Wireless Grid ermöglicht den Zugriff auf dein Lager, auch wenn du nicht direkt am Netzwerk stehst.
+Baue ein Wireless Grid
+Netzwerke verbinden
+Network Transmitter und Receiver verbinden getrennte Netzwerke über größere Entfernungen.
+Ein grüner Lichtfaden zeichnet für einen Augenblick die neue Verbindung nach.
+Baue einen Network Transmitter
+Baue einen Network Receiver
+Die Dämmerung kommt früh. Die Wanderer brauchen einen Ort, an dem sie ihre Karten ausbreiten und die erste Nacht überstehen können.
+
+Fälle ein paar Bäume und fertige einen Werktisch. Es ist nicht viel – aber jede große Reise beginnt mit einem sicheren Platz zum Arbeiten.
+Ein Lager für die Nacht
+Ein paar Bretter verwandeln den Werktisch in eine richtige Werkstatt. Die Wanderer notieren: Holz ist nicht bloß Brennstoff – es ist Schutz, Werkzeug und ein Versprechen auf morgen.
+
+Stelle einen kleinen Vorrat an Eichenholzbrettern her.
+Bretter, Seile und Ideen
+Die Vorräte sind fast aufgebraucht. Die Wanderer beschließen, unterwegs essbare Pflanzen zu sammeln und einen kleinen Garten anzulegen.
+
+Lege einen Vorrat an pflanzlicher Nahrung an. Jede Mahlzeit zählt, wenn der nächste Wegpunkt unbekannt ist.
+Proviant für zwei
+Zwischen gewöhnlichen Steinen blitzt etwas Metallisches auf. Die Wanderer erkennen: Ohne bessere Werkzeuge werden sie die Geheimnisse dieser Gegend nicht finden.
+
+Finde Eisen und schmelze es zu Barren.
+Was im Gestein verborgen liegt
+Am Fuß des Hügels entdecken sie freiliegenden Stein. In der Tiefe warten Erz, Kohle und vielleicht Antworten auf das grüne Leuchten.
+
+Baue Stein ab und sichere dir einen Vorrat für bessere Werkzeuge.
+Tiefer hinab
+Die Nacht im Freien ist lang. Mit einem Ofen können die Wanderer Erze schmelzen, Stein brennen und Wärme in ihr Lager bringen.
+
+Fertige einen Ofen und sammle etwas Kohle oder Holzkohle als Brennstoff.
+Ein Feuer, das bleibt
+Der Wind trägt den Geruch von Tannenharz und kalter Erde über die Hügel. Zwei Wanderer sind schon lange unterwegs. Ihre Karten enden hier, ihre Vorräte werden knapp – und doch zieht ein seltsames grünes Leuchten sie weiter nach Norden.
+
+Vielleicht ist dies kein Ort, an dem man ankommt. Vielleicht ist es ein Ort, an dem man neu beginnt.
+
+**Kapitel I – Der Anfang einer Reise**
+Ein Weg durch den Schnee
+Am Morgen finden die Wanderer auf ihrer Karte eine neue Markierung. Sie war gestern noch nicht da: ein Kreis aus grünen Linien, dort, wo der Wald besonders dicht wird.
+
+Sie packen ihre Vorräte. Der erste Rastplatz liegt hinter ihnen – vor ihnen wartet der Wald.
+
+**Ende des Prologs**
+
+Die eigentliche Reise beginnt erst jetzt.
+Der Ruf des grünen Lichts
+Als sie den Ofen entzünden, flackert für einen Augenblick ein grüner Funke in der Glut. Einer der Wanderer schwört, eine Stimme gehört zu haben.
+
+Vielleicht war es nur das Feuer. Vielleicht beginnt hier etwas, das weit älter ist als ihre Reise.
+Ein Licht in der Dunkelheit
+Der erste Unterschlupf ist kaum mehr als eine Hütte. Trotzdem fühlt sich der Wind hinter einer Wand schon weniger scharf an.
+
+Baue einen kleinen sicheren Schlafplatz. Die Wanderer wollen bei Tageslicht weiterziehen.
+Ein Dach über dem Kopf
+Im Unterholz knackt es. Die Wanderer wissen nicht, was dort lauert. Eine einfache Steinklinge ist kein Heldenschwert, aber besser als leere Hände.
+
+Fertige ein Steinschwert. Die übrigen Werkzeuge im Bündel sollen den Aufbruch erleichtern.
+Nicht wehrlos
+Ein Garten ist ein Versprechen: Wer heute sät, kann morgen ernten. Die Wanderer wollen nicht länger nur von Fundstücken leben.
+
+Sammle Samen und beginne mit einem kleinen Feld.
+Samen für morgen
+Welcome
+Die Straße nach Norden
+Die Wanderer folgen der Markierung auf ihrer Karte. Der Wald wird dichter, der Schnee tiefer. Seltsam ist nur, dass selbst die kleinen Feuerstellen am Wegesrand in einem unnatürlichen Grün brennen.
+
+Auf der Karte scheint sich eine neue Linie abzuzeichnen. Vielleicht ist es ein alter Handelsweg, vielleicht etwas ganz anderes.
+
+Fertige eine Karte an und halte den Weg nach Norden fest. Wer sich in einem fremden Land verirrt, findet selten von allein wieder heraus.
+Augen im Frost
+Am Horizont ragen dunkle Türme zwischen den Baumwipfeln hervor. Mit bloßem Auge sind sie kaum zu erkennen.
+
+Die Wanderer entdecken merkwürdige Lichtpunkte auf den Türmen. Sie bewegen sich nicht wie Fackeln. Eher wie etwas, das auf sie wartet.
+
+Ein Fernrohr könnte helfen, die Umgebung genauer zu untersuchen.
+Nicht ohne Schutz
+Der Wald ist nicht mehr still. In der Ferne knackt Holz, und zwischen den Bäumen huschen Schatten umher. Die Wanderer wissen nicht, ob sie beobachtet werden.
+
+Sie beschließen, sich besser auszurüsten. Eine Reise durch unbekanntes Gebiet ist kein guter Zeitpunkt, um sich auf Glück zu verlassen.
+
+Fertige einen Schild. Man muss nicht jeden Kampf gewinnen, wenn man den ersten Schlag übersteht.
+Proviant für den langen Weg
+Der Weg führt sie weiter in den Norden. Die Nächte werden länger und die Abstände zwischen den verlassenen Rastplätzen größer.
+
+Die Wanderer sammeln essbare Pflanzen und bereiten haltbare Mahlzeiten vor. Der nächste Ort könnte weiter entfernt sein, als ihre Karte vermuten lässt.
+
+Bereite etwas Nahrung für die weitere Reise zu.
+Kupfer unter dem Schnee
+Durch das Fernrohr erkennen die Wanderer etwas Seltsames: An einem Berghang glimmt ein schwaches grünes Licht, obwohl dort kein Feuer brennt.
+
+Der Weg dorthin führt über steiniges Gelände. In den Felsen finden sie kupferhaltiges Gestein. Auf einigen Brocken sind feine Linien zu erkennen, die fast wie Schriftzeichen aussehen.
+
+Sichere dir einen Vorrat an Kupfer. Vielleicht lässt sich damit mehr anfangen als nur ein paar neue Werkzeuge herzustellen.
+Eisen für den langen Weg
+Je weiter die Wanderer kommen, desto deutlicher wird, dass sie nicht allein in diesem Wald unterwegs sind. Spuren im Schnee verschwinden plötzlich, obwohl kein Wind weht.
+
+Die alten Geschichten über Kreaturen, die in den Wäldern leben, erscheinen plötzlich weniger lächerlich.
+
+Eine bessere Rüstung könnte sich als nützlich erweisen. Die Wanderer sollten auf das vorbereitet sein, was vor ihnen liegt.
+Das Fragment im Fels
+Am Berghang finden die Wanderer eine verborgene Höhle. Im Inneren liegen violett schimmernde Kristalle. Einige davon sind in den Fels eingelassen, andere scheinen regelrecht zu schweben.
+
+Als einer der Wanderer einen Kristallsplitter berührt, flackert für einen Augenblick eine grüne Flamme in der Höhle auf. Diesmal ist sie nicht kalt. Sie scheint auf den Kristall zu reagieren.
+
+Die Wanderer nehmen einige Splitter mit. Vielleicht sind sie der Schlüssel zu dem Geheimnis, das diese Welt umgibt.
+
+Sammle Amethystscherben. Sie könnten sich als wichtiger erweisen, als zunächst gedacht.
+Der Takt der Welt
+Die Kristalle werfen ein schwaches Licht auf die alte Karte. Zwischen den eingezeichneten Wegen erscheinen plötzlich weitere Linien. Sie bilden einen Kreis, der weit über die Grenzen dieser Region hinausgeht.
+
+Auf der Rückseite der Karte entdecken die Wanderer eine Inschrift. Sie ist alt, aber noch lesbar:
+
+**Wenn das letzte Grün erlischt, werden die Grenzen fallen. Wenn die letzte Stunde schlägt, bleibt kein Morgen.**
+
+Daneben ist eine Darstellung einer Uhr zu sehen. Die Wanderer ahnen, dass die Zeit eine größere Rolle spielt, als ihnen lieb ist.
+
+Fertige eine Uhr an. Sie müssen herausfinden, wie viel Zeit ihnen noch bleibt.
+Vor dem letzten Glockenschlag
+Die Wanderer setzen die Karte, die Kristalle und die Inschrift zusammen. Zum ersten Mal erkennen sie das Muster hinter dem grünen Feuer.
+
+Es ist kein gewöhnliches Feuer. Es ist ein Siegel. Überall auf der Welt brennt es, weil etwas unter der Oberfläche zusammengehalten werden muss.
+
+Die alten Aufzeichnungen sprechen von mehreren Welten, die einst durch eine gemeinsame Flamme verbunden waren. Doch das Siegel wird schwächer. Wenn es vollständig erlischt, werden die Welten auseinanderbrechen.
+
+Es gibt einen Weg, das zu verhindern. Aber die Wanderer finden nur einen Hinweis auf den Zeitpunkt:
+
+**Vor der Weihnachtsnacht muss die ursprüngliche Flamme wieder entzündet werden.**
+
+Was genau dafür benötigt wird, bleibt verborgen. Die Karte zeigt jedoch einen neuen Ort weit im Norden. Dort beginnt die nächste Spur.
+
+Die Reise ist noch lange nicht vorbei.
+
+**Ende von Kapitel II**
+Fertige eine Karte
+Fertige ein Fernrohr
+Fertige einen Schild
+Bereite 8 gebackene Kartoffeln zu
+Sammle 8 Kupferbarren
+Fertige einen Eisenbrustpanzer
+Sammle 4 Amethystscherben
+Fertige eine Uhr
+Setze deine Reise fort
