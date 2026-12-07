@@ -19,10 +19,7 @@
 		{
 			dependencies: ["C401000000000001"]
 			id: "C402000000000001"
-			rewards: [
-				{ id: "C402000000000002", item: { count: 1, id: "verdant_flame:first_seal_piece" }, type: "item" }
-				{ id: "C402000000000003", type: "xp", xp: 125 }
-			]
+			rewards: [{ id: "C402000000000003", type: "xp", xp: 125 }]
 			tasks: [{ id: "C402000000000004", type: "checkmark" }]
 			x: -2.0d
 			y: 0.0d
@@ -30,10 +27,7 @@
 		{
 			dependencies: ["C401000000000001"]
 			id: "C403000000000001"
-			rewards: [
-				{ id: "C403000000000002", item: { count: 1, id: "verdant_flame:crystal_key" }, type: "item" }
-				{ id: "C403000000000003", type: "xp", xp: 125 }
-			]
+			rewards: [{ id: "C403000000000003", type: "xp", xp: 125 }]
 			tasks: [{ id: "C403000000000004", type: "checkmark" }]
 			x: 2.0d
 			y: 0.0d
@@ -42,7 +36,11 @@
 			dependencies: ["C402000000000001"]
 			id: "C404000000000001"
 			rewards: [{ count: 8, id: "C404000000000002", item: { count: 1, id: "minecraft:diamond" }, type: "item" }]
-			tasks: [{ id: "C404000000000003", type: "checkmark" }]
+			tasks: [{
+				id: "C404000000000003"
+				item: { count: 1, id: "verdant_flame:first_seal_piece" }
+				type: "item"
+			}]
 			x: -2.0d
 			y: 1.5d
 		}
@@ -50,7 +48,11 @@
 			dependencies: ["C403000000000001"]
 			id: "C405000000000001"
 			rewards: [{ count: 8, id: "C405000000000002", item: { count: 1, id: "ae2:certus_quartz_crystal" }, type: "item" }]
-			tasks: [{ id: "C405000000000003", type: "checkmark" }]
+			tasks: [{
+				id: "C405000000000003"
+				item: { count: 1, id: "verdant_flame:crystal_key" }
+				type: "item"
+			}]
 			x: 2.0d
 			y: 1.5d
 		}

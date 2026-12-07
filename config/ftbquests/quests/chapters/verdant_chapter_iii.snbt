@@ -27,11 +27,12 @@
 		{
 			dependencies: ["C302000000000001"]
 			id: "C303000000000001"
-			rewards: [
-				{ id: "C303000000000002", item: { count: 1, id: "verdant_flame:chronicle_fragment_i" }, type: "item" }
-				{ id: "C303000000000003", type: "xp", xp: 100 }
-			]
-			tasks: [{ id: "C303000000000004", type: "checkmark" }]
+			rewards: [{ id: "C303000000000003", type: "xp", xp: 100 }]
+			tasks: [{
+				id: "C303000000000004"
+				item: { count: 1, id: "verdant_flame:chronicle_fragment_i" }
+				type: "item"
+			}]
 			x: -2.0d
 			y: 1.5d
 		}

@@ -21,9 +21,9 @@
 	task.C502000000000004.title: "Explore the Plague Asylum"
 	task.C503000000000004.title: "Explore the Shiraz Palace"
 	task.C504000000000004.title: "Explore Keep Kayra"
-	task.C505000000000003.title: "Gather notes from the Researcher's Journal"
-	task.C506000000000003.title: "Compare Star Map and dragon signs"
-	task.C507000000000003.title: "Secure the wardens' records"
+	task.C505000000000003.title: "Secure the Researcher's Journal"
+	task.C506000000000003.title: "Secure the Star Map"
+	task.C507000000000003.title: "Secure the Warden Banner"
 	task.C508000000000003.title: "Connect research and old maps"
 	task.C509000000000003.title: "Find the trace of the ancient machines"
 }

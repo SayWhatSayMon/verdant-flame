@@ -21,9 +21,9 @@
 	task.C602000000000004.title: "Erkunde die Foundry"
 	task.C603000000000004.title: "Erkunde den Mining Complex"
 	task.C604000000000004.title: "Erkunde das Mechanical Nest"
-	task.C605000000000003.title: "Baue oder untersuche eine aktuelle Energieanlage"
-	task.C606000000000003.title: "Prüfe einen Certus-Quarz-Kristall"
-	task.C607000000000003.title: "Lese die Spuren des Kontrollkerns"
+	task.C605000000000003.title: "Sichere den Energie-Kern"
+	task.C606000000000003.title: "Sichere den reinen Certus-Kern"
+	task.C607000000000003.title: "Sichere den Kontrollkern"
 	task.C608000000000003.title: "Beobachte einen Drachen an der alten Anlage"
 	task.C609000000000003.title: "Verbinde alle technischen Hinweise"
 }

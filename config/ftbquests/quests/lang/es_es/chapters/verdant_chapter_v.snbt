@@ -21,9 +21,9 @@
 	task.C502000000000004.title: "Explora el Plague Asylum"
 	task.C503000000000004.title: "Explora el Shiraz Palace"
 	task.C504000000000004.title: "Explora Keep Kayra"
-	task.C505000000000003.title: "Reúne notas del Diario del investigador"
-	task.C506000000000003.title: "Compara el Mapa estelar y las marcas"
-	task.C507000000000003.title: "Asegura los registros de los guardianes"
+	task.C505000000000003.title: "Asegura el Diario del investigador"
+	task.C506000000000003.title: "Asegura el Mapa estelar"
+	task.C507000000000003.title: "Asegura el Emblema de los guardianes"
 	task.C508000000000003.title: "Une investigación y mapas antiguos"
 	task.C509000000000003.title: "Encuentra el rastro de las máquinas antiguas"
 }

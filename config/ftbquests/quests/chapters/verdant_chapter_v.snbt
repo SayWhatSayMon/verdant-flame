@@ -19,10 +19,7 @@
 		{
 			dependencies: ["C501000000000001"]
 			id: "C502000000000001"
-			rewards: [
-				{ id: "C502000000000002", item: { count: 1, id: "verdant_flame:researchers_journal" }, type: "item" }
-				{ id: "C502000000000003", type: "xp", xp: 150 }
-			]
+			rewards: [{ id: "C502000000000003", type: "xp", xp: 150 }]
 			tasks: [{ id: "C502000000000004", type: "checkmark" }]
 			x: -3.0d
 			y: 0.0d
@@ -30,10 +27,7 @@
 		{
 			dependencies: ["C501000000000001"]
 			id: "C503000000000001"
-			rewards: [
-				{ id: "C503000000000002", item: { count: 1, id: "verdant_flame:star_map" }, type: "item" }
-				{ id: "C503000000000003", type: "xp", xp: 150 }
-			]
+			rewards: [{ id: "C503000000000003", type: "xp", xp: 150 }]
 			tasks: [{ id: "C503000000000004", type: "checkmark" }]
 			x: 0.0d
 			y: 0.0d
@@ -41,10 +35,7 @@
 		{
 			dependencies: ["C501000000000001"]
 			id: "C504000000000001"
-			rewards: [
-				{ id: "C504000000000002", item: { count: 1, id: "verdant_flame:warden_banner" }, type: "item" }
-				{ id: "C504000000000003", type: "xp", xp: 150 }
-			]
+			rewards: [{ id: "C504000000000003", type: "xp", xp: 150 }]
 			tasks: [{ id: "C504000000000004", type: "checkmark" }]
 			x: 3.0d
 			y: 0.0d
@@ -53,7 +44,11 @@
 			dependencies: ["C502000000000001"]
 			id: "C505000000000001"
 			rewards: [{ count: 4, id: "C505000000000002", item: { count: 1, id: "minecraft:glowstone_dust" }, type: "item" }]
-			tasks: [{ id: "C505000000000003", type: "checkmark" }]
+			tasks: [{
+				id: "C505000000000003"
+				item: { count: 1, id: "verdant_flame:researchers_journal" }
+				type: "item"
+			}]
 			x: -3.0d
 			y: 1.5d
 		}
@@ -61,7 +56,11 @@
 			dependencies: ["C503000000000001"]
 			id: "C506000000000001"
 			rewards: [{ count: 1, id: "C506000000000002", item: { count: 1, id: "minecraft:spyglass" }, type: "item" }]
-			tasks: [{ id: "C506000000000003", type: "checkmark" }]
+			tasks: [{
+				id: "C506000000000003"
+				item: { count: 1, id: "verdant_flame:star_map" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 1.5d
 		}
@@ -69,7 +68,11 @@
 			dependencies: ["C504000000000001"]
 			id: "C507000000000001"
 			rewards: [{ id: "C507000000000002", type: "xp", xp: 125 }]
-			tasks: [{ id: "C507000000000003", type: "checkmark" }]
+			tasks: [{
+				id: "C507000000000003"
+				item: { count: 1, id: "verdant_flame:warden_banner" }
+				type: "item"
+			}]
 			x: 3.0d
 			y: 1.5d
 		}

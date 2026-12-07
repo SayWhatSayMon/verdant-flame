@@ -19,10 +19,7 @@
 		{
 			dependencies: ["C601000000000001"]
 			id: "C602000000000001"
-			rewards: [
-				{ id: "C602000000000002", item: { count: 1, id: "verdant_flame:energy_core" }, type: "item" }
-				{ id: "C602000000000003", type: "xp", xp: 175 }
-			]
+			rewards: [{ id: "C602000000000003", type: "xp", xp: 175 }]
 			tasks: [{ id: "C602000000000004", type: "checkmark" }]
 			x: -3.0d
 			y: 0.0d
@@ -30,10 +27,7 @@
 		{
 			dependencies: ["C601000000000001"]
 			id: "C603000000000001"
-			rewards: [
-				{ id: "C603000000000002", item: { count: 1, id: "verdant_flame:pure_certus_core" }, type: "item" }
-				{ id: "C603000000000003", type: "xp", xp: 175 }
-			]
+			rewards: [{ id: "C603000000000003", type: "xp", xp: 175 }]
 			tasks: [{ id: "C603000000000004", type: "checkmark" }]
 			x: 0.0d
 			y: 0.0d
@@ -41,10 +35,7 @@
 		{
 			dependencies: ["C601000000000001"]
 			id: "C604000000000001"
-			rewards: [
-				{ id: "C604000000000002", item: { count: 1, id: "verdant_flame:control_core" }, type: "item" }
-				{ id: "C604000000000003", type: "xp", xp: 175 }
-			]
+			rewards: [{ id: "C604000000000003", type: "xp", xp: 175 }]
 			tasks: [{ id: "C604000000000004", type: "checkmark" }]
 			x: 3.0d
 			y: 0.0d
@@ -53,7 +44,11 @@
 			dependencies: ["C602000000000001"]
 			id: "C605000000000001"
 			rewards: [{ count: 4, id: "C605000000000002", item: { count: 1, id: "powah:charged_snowball" }, type: "item" }]
-			tasks: [{ id: "C605000000000003", type: "checkmark" }]
+			tasks: [{
+				id: "C605000000000003"
+				item: { count: 1, id: "verdant_flame:energy_core" }
+				type: "item"
+			}]
 			x: -3.0d
 			y: 1.5d
 		}
@@ -61,7 +56,11 @@
 			dependencies: ["C603000000000001"]
 			id: "C606000000000001"
 			rewards: [{ count: 4, id: "C606000000000002", item: { count: 1, id: "ae2:certus_quartz_crystal" }, type: "item" }]
-			tasks: [{ id: "C606000000000003", type: "checkmark" }]
+			tasks: [{
+				id: "C606000000000003"
+				item: { count: 1, id: "verdant_flame:pure_certus_core" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 1.5d
 		}
@@ -69,7 +68,11 @@
 			dependencies: ["C604000000000001"]
 			id: "C607000000000001"
 			rewards: [{ id: "C607000000000002", type: "xp", xp: 150 }]
-			tasks: [{ id: "C607000000000003", type: "checkmark" }]
+			tasks: [{
+				id: "C607000000000003"
+				item: { count: 1, id: "verdant_flame:control_core" }
+				type: "item"
+			}]
 			x: 3.0d
 			y: 1.5d
 		}

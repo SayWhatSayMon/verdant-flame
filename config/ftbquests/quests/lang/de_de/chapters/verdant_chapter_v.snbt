@@ -21,9 +21,9 @@
 	task.C502000000000004.title: "Erkunde das Plague Asylum"
 	task.C503000000000004.title: "Erkunde das Shiraz Palace"
 	task.C504000000000004.title: "Erkunde Keep Kayra"
-	task.C505000000000003.title: "Sammle Hinweise aus dem Forscher-Tagebuch"
-	task.C506000000000003.title: "Vergleiche Sternenkarte und Drachenzeichen"
-	task.C507000000000003.title: "Sichere die Aufzeichnungen der Hüter"
+	task.C505000000000003.title: "Sichere das Forscher-Tagebuch"
+	task.C506000000000003.title: "Sichere die Sternenkarte"
+	task.C507000000000003.title: "Sichere das Wappen der Hüter"
 	task.C508000000000003.title: "Verbinde Forschung und alte Karten"
 	task.C509000000000003.title: "Finde die Spur der alten Maschinen"
 }
